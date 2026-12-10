@@ -4,7 +4,7 @@ forkの既定ブランチ`master`を親リポジトリの`ba74668080484d92da0d37
 
 ## 生成方式
 
-`ox-native-islands`を本番のビルドへ移植した。Ox Content 3.4.3の公式Vite Plugin / Custom Hostがルート・Markdown・HTML出力を所有する。通常のMarkdown本文は静的HTMLにし、既存のVue部品・固定ページ・操作UIを補助的に使う。ViteがクライアントJS/CSSを生成し、`pnpm build` / `pnpm generate`の出力は`.output/public/`になる。
+`ox-native-islands`を本番のビルドへ移植した。Ox Content 3.15.0の公式Vite Plugin / Custom Hostがルート・Markdown・HTML出力を所有する。通常のMarkdown本文は静的HTMLにし、既存のVue部品・固定ページ・操作UIを補助的に使う。ViteがクライアントJS/CSSを生成し、`pnpm build` / `pnpm generate`の出力は`.output/public/`になる。
 
 - Markdown 1,440件、YAML 156件を処理し、公開2,003 URLを生成する。内訳はdocs 1,365、ブログ112、固定287、言語エントリー239。404フォールバックは別途生成する。
 - Markdown 1,402件はOxで解析する。元MDCと構造・属性が異なる旧記法38件は`nuxt-compat/legacy-markdown.ts`で明示し、既存MDCで解析する。生成処理は共通のOx Hostを使う。
@@ -191,6 +191,34 @@ Nuxtの`Lazy`接頭辞の登録が抜けていたため、デスクトップ版�
 19テスト（全1,440 Markdownの構造比較とLazy/SSR/client-onlyの回帰テストを含む）、追加ファイルの型チェック、公開2,003 URLと404のfull SSGが成功した。修正前のPR #3生成物に対する代表30ページのPC・ライトVRTは30/30完全一致。トップページはこの30ページに含まれないため別途ブラウザーで確認し、2つのcanvas、3Dモデル、背景パーティクルの描画を確認した。Nuxt/masterとの全件VRTの再計測ではない。
 
 今回のVRTと修正前生成物は`.vrt/lazy-components-vrt/`、`.vrt/lazy-components-before/`に保存。画像・生成物はGit管理外。
+
+## Ox Content 3.15.0への更新（2026-12-10）
+
+`@ox-content/napi`と`@ox-content/vite-plugin`を3.4.3から[公開最新版3.15.0](https://github.com/ubugeeei-prod/ox-content/releases/tag/v3.15.0)へ更新した。Custom Host APIはそのまま利用でき、サイトの接続コードの変更は不要だった。
+
+基準はLazy修正済みのPR #3 `a23eb117`。Apple M1 Pro / macOS arm64、Node.js 22.22.2、pnpm 10.27.0で、同じcheckoutパスにて更新前後を各3回、新しいPNPMプロセスで順次計測した。OSキャッシュは保持し、他のビルド・VRTとは並行実行していない。計測範囲はPNPM起動、Crowdin準備、クライアントJS/CSS、全Markdown/YAML、公開2,003 URLと404、public資産、旧URL転送。インストールと生成物の検証はタイマー外。
+
+Contributors APIはベンチ開始前に一度取得し、本文のSHA-256を検証するpreloadで両版・全6回に同じ応答を渡した。このAPIのネットワーク待ちは今回の計測に含まれない。
+
+| Ox Content | Full SSG 3回 | 中央値 |
+| --- | --- | ---: |
+| 3.4.3 | 25.558秒 / 24.726秒 / 24.573秒 | **24.726秒** |
+| 3.15.0 | 23.885秒 / 23.986秒 / 23.538秒 | **23.885秒** |
+
+今回の条件では中央値が0.841秒、約3.4%短縮した。全6回で公開2,003 URL・404・クライアントJS/CSSの生成検証が成功した。
+
+| 検証 | 結果 |
+| --- | --- |
+| `pnpm test` | 更新前後とも19/19成功。全1,440 Markdownの構造比較を含む |
+| 更新前#3との部分VRT | **33/33完全一致**。既存の代表30ページ＋`/it/about-us/team/`・`/ja/tools/share-link-generator/`・`/ja/brand-assets/` |
+| Nuxt基準との部分VRT | **30/30完全一致**。比較元は既存のmaster `ba746680`の保存済み生成物 |
+| VRT条件 | macOS / Chromium 145.0.7632.6、1440×900・ライト、RGBA全画素・寸法の完全一致。マスク・許容差なし |
+| HTML全件の比較 | **3,005/3,005一致**。実際のクライアントentry script URLだけを同じ文字列に置換して比較。本文・属性・CSS等は正規化しない |
+| 公開アセット | **754/754がバイト単位で一致** |
+| クライアント動作 | トップページの3Dモデル・2つのcanvas、PC→スマホ→PCの再マウント、共有リンク生成ツールの入力をPlaywrightで確認。実行時例外・ローカル資源の読み込み失敗なし |
+| lockfile | `pnpm install --frozen-lockfile`成功 |
+
+生成物・ベンチ全6回・API入力・VRT全結果・操作確認ログは`.vrt/ox-3.15.0-2026-12-10/`に保存した。全件VRTは再実行しておらず、旧全件表の97.00%という集計は今回の部分検証で書き換えていない。画像・生成物はGit管理外。
 
 ## クレジット
 
