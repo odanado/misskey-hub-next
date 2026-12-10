@@ -1,0 +1,676 @@
+{
+  "schemaVersion": 1,
+  "corpusSha256": "942fec27decd0c12f66f6a1a60fd55bf31adbafb357c93883e920a0948ae9976",
+  "featureDefinitionSha256": "d21c9a8bd17434b685a70637a3e7eb0b768791efece95fbfd20dc1723d5fed6a",
+  "markdownFiles": 1440,
+  "publicMarkdownFiles": 1337,
+  "unpublishedSources": [
+    "ca/contact-faq/0.cannot-create-account.md",
+    "ca/contact-faq/1.cannot-login-to-the-account.md",
+    "ca/contact-faq/2.delete-account.md",
+    "ca/contact-faq/3.server-wide-content-mod.md",
+    "ca/contact-faq/4.copyright-infringement.md",
+    "ca/contact-faq/5.client-not-working.md",
+    "ca/contact-faq/6.mention-spam.md",
+    "ca/docs/1.about-misskey.md",
+    "ca/docs/2.for-users/1.index.md",
+    "ca/docs/2.for-users/2.onboarding/0.index.md",
+    "ca/docs/2.for-users/2.onboarding/1.warning.md",
+    "ca/docs/2.for-users/2.onboarding/2.get-started.md",
+    "ca/docs/2.for-users/2.onboarding/3.join-server.md",
+    "ca/docs/2.for-users/2.onboarding/4.things-to-know.md",
+    "ca/docs/2.for-users/3.features/1.index.md",
+    "ca/docs/2.for-users/3.features/ads.md",
+    "ca/docs/2.for-users/3.features/antenna.md",
+    "ca/docs/2.for-users/3.features/charts.md",
+    "ca/docs/2.for-users/3.features/clip.md",
+    "ca/docs/2.for-users/3.features/custom-emoji.md",
+    "ca/docs/2.for-users/3.features/deck.md",
+    "ca/docs/2.for-users/3.features/dev-mode.md",
+    "ca/docs/2.for-users/3.features/drive.md",
+    "ca/docs/2.for-users/3.features/embed.md",
+    "ca/docs/2.for-users/3.features/favorite.md",
+    "ca/docs/2.for-users/3.features/follow.md",
+    "ca/docs/2.for-users/3.features/hashtag.md",
+    "ca/docs/2.for-users/3.features/mention.md",
+    "ca/docs/2.for-users/3.features/mfm.md",
+    "ca/docs/2.for-users/3.features/mute-and-block.md",
+    "ca/docs/2.for-users/3.features/note.md",
+    "ca/docs/2.for-users/3.features/online-status.md",
+    "ca/docs/2.for-users/3.features/pages.md",
+    "ca/docs/2.for-users/3.features/plugin.md",
+    "ca/docs/2.for-users/3.features/poll.md",
+    "ca/docs/2.for-users/3.features/reaction.md",
+    "ca/docs/2.for-users/3.features/safemode.md",
+    "ca/docs/2.for-users/3.features/share-form.md",
+    "ca/docs/2.for-users/3.features/silence.md",
+    "ca/docs/2.for-users/3.features/theme.md",
+    "ca/docs/2.for-users/3.features/thread-mute.md",
+    "ca/docs/2.for-users/3.features/timeline.md",
+    "ca/docs/2.for-users/3.features/webhook.md",
+    "ca/docs/2.for-users/3.features/widgets.md",
+    "ca/docs/2.for-users/3.features/word-mute.md",
+    "ca/docs/2.for-users/4.resources/1.troubleshooting.md",
+    "ca/docs/2.for-users/4.resources/apps.md",
+    "ca/docs/2.for-users/4.resources/faq.md",
+    "ca/docs/2.for-users/4.resources/glossary.md",
+    "ca/docs/2.for-users/4.resources/misskey-hub.md",
+    "ca/docs/2.for-users/4.resources/self-xss.md",
+    "ca/docs/2.for-users/5.stepped-guides/1.index.md",
+    "ca/docs/3.for-admin/features/1.index.md",
+    "ca/docs/3.for-admin/features/abuse-report.md",
+    "ca/docs/3.for-admin/features/announcement.md",
+    "ca/docs/3.for-admin/features/cli.md",
+    "ca/docs/3.for-admin/features/federation.md",
+    "ca/docs/3.for-admin/features/ftt.md",
+    "ca/docs/3.for-admin/features/managing-emojis.md",
+    "ca/docs/3.for-admin/features/role.md",
+    "ca/docs/3.for-admin/features/search.md",
+    "ca/docs/3.for-admin/install/guides/1.index.md",
+    "ca/docs/3.for-admin/install/guides/2.service.md",
+    "ca/docs/3.for-admin/install/guides/bash.md",
+    "ca/docs/3.for-admin/install/guides/docker.md",
+    "ca/docs/3.for-admin/install/guides/kubernetes.md",
+    "ca/docs/3.for-admin/install/guides/manual.md",
+    "ca/docs/3.for-admin/install/guides/ubuntu-manual.md",
+    "ca/docs/3.for-admin/install/resources/cdn.md",
+    "ca/docs/3.for-admin/install/resources/forking.md",
+    "ca/docs/3.for-admin/install/resources/nginx.md",
+    "ca/docs/3.for-admin/install/resources/push-docker-hub.md",
+    "ca/docs/3.for-admin/install/resources/scale-out.md",
+    "ca/docs/3.for-admin/install/resources/troubleshooting.md",
+    "ca/docs/3.for-admin/moderation-tips/disable-timelines.md",
+    "ca/docs/4.for-developers/aiscript.md",
+    "ca/docs/4.for-developers/api/1.index.md",
+    "ca/docs/4.for-developers/api/endpoints.md",
+    "ca/docs/4.for-developers/api/libraries.md",
+    "ca/docs/4.for-developers/api/permission.md",
+    "ca/docs/4.for-developers/api/streaming/1.index.md",
+    "ca/docs/4.for-developers/api/streaming/channel/1.index.md",
+    "ca/docs/4.for-developers/api/streaming/channel/global-timeline.md",
+    "ca/docs/4.for-developers/api/streaming/channel/home-timeline.md",
+    "ca/docs/4.for-developers/api/streaming/channel/hybrid-timeline.md",
+    "ca/docs/4.for-developers/api/streaming/channel/index.md",
+    "ca/docs/4.for-developers/api/streaming/channel/local-timeline.md",
+    "ca/docs/4.for-developers/api/streaming/channel/main.md",
+    "ca/docs/4.for-developers/api/streaming/note-capture-events.md",
+    "ca/docs/4.for-developers/api/token/1.index.md",
+    "ca/docs/4.for-developers/api/token/2.miauth.md",
+    "ca/docs/4.for-developers/api/token/3.oauth.md",
+    "ca/docs/4.for-developers/api/token/50.app.md",
+    "ca/docs/4.for-developers/bot/1.index.md",
+    "ca/docs/4.for-developers/plugin/create-play.md",
+    "ca/docs/4.for-developers/plugin/create-plugin.md",
+    "ca/docs/4.for-developers/plugin/plugin-api-reference.md",
+    "ca/docs/4.for-developers/publish-on-your-website.md",
+    "ca/docs/5.releases.md",
+    "ca/docs/6.donate.md",
+    "ca/docs/7.become-a-sponsor.md",
+    "ca/docs/8.mi-card.md",
+    "ca/docs/9.misskey-and-misskey-servers.md"
+  ],
+  "allFeatures": 446,
+  "publicFeatures": 446,
+  "unavailableFeatures": [],
+  "distinctCandidateSignatures": 533,
+  "minimumSourceFiles": 42,
+  "minimumPublicUrls": 42,
+  "selectedPublicUrls": 42,
+  "optimality": {
+    "solver": "highs@1.16.0",
+    "cardinalityStatus": "Optimal",
+    "urlCardinalityStatus": "Optimal",
+    "costStatus": "Optimal",
+    "mipRelativeGap": 0,
+    "mipAbsoluteGap": 0,
+    "primaryObjective": "minimum number of Markdown source files",
+    "secondaryObjective": "minimum estimated node/byte capture cost at the proven minimum count"
+  },
+  "selected": [
+    {
+      "source": "blog/2021-12-01-inside-misskey-hub.md",
+      "url": "/ja/blog/2021-12-01-inside-misskey-hub/",
+      "features": 91,
+      "estimatedCost": 21925,
+      "exclusivelyCovered": [
+        "code-language:md",
+        "component-content:g-details>blockquote",
+        "html-tag:blockquote",
+        "html-tag:del",
+        "markdown:blockquote",
+        "markdown:delete",
+        "structure:blockquote>p",
+        "structure:g-details>blockquote",
+        "structure:p>del"
+      ]
+    },
+    {
+      "source": "blog/2023-12-03-inside-misskey-hub-next.md",
+      "url": "/ja/blog/2023-12-03-inside-misskey-hub-next/",
+      "features": 108,
+      "estimatedCost": 25040,
+      "exclusivelyCovered": [
+        "component-content:g-details>ul",
+        "component-content:tip>img",
+        "html-tag:rt",
+        "html-tag:ruby",
+        "image-format:webp",
+        "structure:a>img",
+        "structure:g-details>h3",
+        "structure:g-details>h4",
+        "structure:g-details>ul",
+        "structure:p>ruby",
+        "structure:ruby>rt"
+      ]
+    },
+    {
+      "source": "blog/2023-12-19-mac202319.md",
+      "url": "/ja/blog/2023-12-19-mac202319/",
+      "features": 85,
+      "estimatedCost": 49293,
+      "exclusivelyCovered": [
+        "attribute:figcaption@className",
+        "authored-class:figcaption.pt-4",
+        "authored-class:figcaption.text-center",
+        "code-language:css",
+        "code-language:jsx",
+        "code-language:vue",
+        "code:vue-route-block",
+        "component:x--blog--2023-12-19-mac202319--figure1",
+        "html-tag:figcaption",
+        "html-tag:figure",
+        "rendered-attribute:figcaption@className",
+        "structure:figure>figcaption",
+        "structure:figure>pre",
+        "structure:figure>x--blog--2023-12-19-mac202319--figure1"
+      ]
+    },
+    {
+      "source": "blog/2024-12-31-2024recap.md",
+      "url": "/ja/blog/2024-12-31-2024recap/",
+      "features": 40,
+      "estimatedCost": 6458,
+      "exclusivelyCovered": [
+        "image-format:jpg"
+      ]
+    },
+    {
+      "source": "blog/2026-07-31-release.md",
+      "url": "/ja/blog/2026-07-31-release/",
+      "features": 47,
+      "estimatedCost": 5864,
+      "exclusivelyCovered": [
+        "structure:em>a"
+      ]
+    },
+    {
+      "source": "cn/docs/2.for-users/3.features/embed.md",
+      "url": "/cn/docs/for-users/features/embed/",
+      "features": 82,
+      "estimatedCost": 46472,
+      "exclusivelyCovered": [
+        "attribute:mi-web-embed@src",
+        "component:mi-web-embed",
+        "rendered-attribute:mi-web-embed@src",
+        "structure:td>b",
+        "structure:td>br",
+        "structure:td>ul"
+      ]
+    },
+    {
+      "source": "cn/docs/2.for-users/3.features/note.md",
+      "url": "/cn/docs/for-users/features/note/",
+      "features": 43,
+      "estimatedCost": 7342,
+      "exclusivelyCovered": [
+        "attribute:kbd@className",
+        "authored-class:kbd.key",
+        "html-tag:kbd",
+        "rendered-attribute:kbd@className",
+        "structure:p>kbd"
+      ]
+    },
+    {
+      "source": "cn/docs/2.for-users/3.features/timeline.md",
+      "url": "/cn/docs/for-users/features/timeline/",
+      "features": 42,
+      "estimatedCost": 8832,
+      "exclusivelyCovered": [
+        "attribute:th@colSpan",
+        "attribute:th@rowSpan",
+        "attribute:th@scope",
+        "rendered-attribute:th@colSpan",
+        "rendered-attribute:th@rowSpan",
+        "rendered-attribute:th@scope",
+        "variant:th@colSpan=4",
+        "variant:th@rowSpan=2",
+        "variant:th@rowSpan=3",
+        "variant:th@scope=col",
+        "variant:th@scope=row"
+      ]
+    },
+    {
+      "source": "cn/docs/2.for-users/4.resources/faq.md",
+      "url": "/cn/docs/for-users/resources/faq/",
+      "features": 42,
+      "estimatedCost": 6972,
+      "exclusivelyCovered": [
+        "structure:b>br",
+        "structure:b>h2",
+        "structure:b>h3",
+        "structure:b>p"
+      ]
+    },
+    {
+      "source": "cn/docs/3.for-admin/features/announcement.md",
+      "url": "/cn/docs/for-admin/features/announcement/",
+      "features": 44,
+      "estimatedCost": 3819,
+      "exclusivelyCovered": [
+        "component-content:warning>ul",
+        "list:non-one-start",
+        "rendered-attribute:ol@start",
+        "structure:warning>ul"
+      ]
+    },
+    {
+      "source": "cn/docs/3.for-admin/install/guides/docker.md",
+      "url": "/cn/docs/for-admin/install/guides/docker/",
+      "features": 61,
+      "estimatedCost": 12721,
+      "exclusivelyCovered": [
+        "code-language:shell"
+      ]
+    },
+    {
+      "source": "cn/docs/4.for-developers/api/streaming/channel/main.md",
+      "url": "/cn/docs/for-developers/api/streaming/channel/main/",
+      "features": 32,
+      "estimatedCost": 6417,
+      "exclusivelyCovered": [
+        "attribute:mk-schema-viewer@:schema",
+        "binding:mk-schema-viewer@:schema",
+        "component-content:mk-schema-viewer>code",
+        "component:mk-schema-viewer",
+        "rendered-attribute:mk-schema-viewer@:schema",
+        "structure:mk-schema-viewer>h2",
+        "structure:mk-schema-viewer>h3",
+        "structure:mk-schema-viewer>mk-schema-viewer",
+        "structure:mk-schema-viewer>p"
+      ]
+    },
+    {
+      "source": "de/docs/1.about-misskey.md",
+      "url": "/de/docs/about-misskey/",
+      "features": 61,
+      "estimatedCost": 8000,
+      "exclusivelyCovered": [
+        "attribute:fukidashi@direction",
+        "frontmatter:ignoreDirBasedNav=true",
+        "html:comment",
+        "rendered-attribute:fukidashi@direction",
+        "variant:fukidashi@direction=right"
+      ]
+    },
+    {
+      "source": "de/docs/2.for-users/3.features/mfm.md",
+      "url": "/de/docs/for-users/features/mfm/",
+      "features": 131,
+      "estimatedCost": 20197,
+      "exclusivelyCovered": [
+        "component-content:mfm-preview>code",
+        "component-content:mfm-preview>pre",
+        "structure:mfm-preview>h3",
+        "structure:mfm-preview>mfm-preview",
+        "structure:mfm-preview>p",
+        "structure:mfm-preview>pre"
+      ]
+    },
+    {
+      "source": "de/docs/2.for-users/3.features/share-form.md",
+      "url": "/de/docs/for-users/features/share-form/",
+      "features": 67,
+      "estimatedCost": 12454,
+      "exclusivelyCovered": [
+        "attribute:a@id",
+        "attribute:a@name",
+        "markdown:table",
+        "markdown:tableCell",
+        "markdown:tableRow",
+        "rendered-attribute:a@name",
+        "structure:td>a",
+        "structure:td>span",
+        "table-align:default"
+      ]
+    },
+    {
+      "source": "de/docs/2.for-users/3.features/theme.md",
+      "url": "/de/docs/for-users/features/theme/",
+      "features": 65,
+      "estimatedCost": 20149,
+      "exclusivelyCovered": [
+        "code-language:js",
+        "heading:h5",
+        "html-tag:h5",
+        "markdown:definition",
+        "markdown:linkReference",
+        "rendered-attribute:h5@id"
+      ]
+    },
+    {
+      "source": "de/docs/2.for-users/4.resources/self-xss.md",
+      "url": "/de/docs/for-users/resources/self-xss/",
+      "features": 33,
+      "estimatedCost": 1718,
+      "exclusivelyCovered": [
+        "structure:u>strong"
+      ]
+    },
+    {
+      "source": "de/docs/3.for-admin/install/guides/2.service.md",
+      "url": "/de/docs/for-admin/install/guides/service/",
+      "features": 36,
+      "estimatedCost": 2824,
+      "exclusivelyCovered": [
+        "structure:h1>a"
+      ]
+    },
+    {
+      "source": "de/docs/4.for-developers/plugin/create-plugin.md",
+      "url": "/de/docs/for-developers/plugin/create-plugin/",
+      "features": 53,
+      "estimatedCost": 16234,
+      "exclusivelyCovered": [
+        "code-language:ais"
+      ]
+    },
+    {
+      "source": "en/docs/2.for-users/3.features/webhook.md",
+      "url": "/en/docs/for-users/features/webhook/",
+      "features": 41,
+      "estimatedCost": 3831,
+      "exclusivelyCovered": [
+        "attribute:mk-schema-viewer-item-object@:schema",
+        "binding:mk-schema-viewer-item-object@:schema",
+        "component-content:mk-schema-viewer-item-object>code",
+        "component:mk-schema-viewer-item-object",
+        "rendered-attribute:mk-schema-viewer-item-object@:schema",
+        "structure:mk-schema-viewer-item-object>h2",
+        "structure:mk-schema-viewer-item-object>h3",
+        "structure:mk-schema-viewer-item-object>mk-schema-viewer-item-object",
+        "structure:mk-schema-viewer-item-object>p"
+      ]
+    },
+    {
+      "source": "en/docs/3.for-admin/install/resources/troubleshooting.md",
+      "url": "/en/docs/for-admin/install/resources/troubleshooting/",
+      "features": 81,
+      "estimatedCost": 19082,
+      "exclusivelyCovered": [
+        "html-tag:small",
+        "structure:em>strong",
+        "structure:p>small",
+        "structure:strong>code",
+        "structure:strong>strong"
+      ]
+    },
+    {
+      "source": "en/docs/4.for-developers/api/token/50.app.md",
+      "url": "/en/docs/for-developers/api/token/app/",
+      "features": 45,
+      "estimatedCost": 19725,
+      "exclusivelyCovered": [
+        "code-language:javascript",
+        "code-language:json"
+      ]
+    },
+    {
+      "source": "en/docs/5.releases.md",
+      "url": "/en/docs/releases/",
+      "features": 67,
+      "estimatedCost": 450308,
+      "exclusivelyCovered": [
+        "structure:li>em",
+        "structure:strong>span"
+      ]
+    },
+    {
+      "source": "es/contact-faq/6.mention-spam.md",
+      "url": "/es/contact/",
+      "features": 13,
+      "estimatedCost": 815,
+      "exclusivelyCovered": [
+        "frontmatter:question:present",
+        "page-kind:static",
+        "render-location:embedded-faq",
+        "structure:strong>u"
+      ]
+    },
+    {
+      "source": "es/docs/2.for-users/3.features/mfm.md",
+      "url": "/es/docs/for-users/features/mfm/",
+      "features": 124,
+      "estimatedCost": 20701,
+      "exclusivelyCovered": [
+        "html-tag:center"
+      ]
+    },
+    {
+      "source": "es/docs/3.for-admin/features/cli.md",
+      "url": "/es/docs/for-admin/features/cli/",
+      "features": 23,
+      "estimatedCost": 704,
+      "exclusivelyCovered": [
+        "html-tag:comando",
+        "structure:p>comando"
+      ]
+    },
+    {
+      "source": "es/docs/3.for-admin/features/managing-emojis.md",
+      "url": "/es/docs/for-admin/features/managing-emojis/",
+      "features": 59,
+      "estimatedCost": 16551,
+      "exclusivelyCovered": [
+        "code-language:typescript"
+      ]
+    },
+    {
+      "source": "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "url": "/es/docs/for-admin/install/guides/ubuntu-manual/",
+      "features": 87,
+      "estimatedCost": 100193,
+      "exclusivelyCovered": [
+        "code-language:sql",
+        "link-target:protocol:mailto",
+        "structure:a>span"
+      ]
+    },
+    {
+      "source": "es/docs/9.misskey-and-misskey-servers.md",
+      "url": "/es/docs/misskey-and-misskey-servers/",
+      "features": 40,
+      "estimatedCost": 5866,
+      "exclusivelyCovered": [
+        "structure:h2>span"
+      ]
+    },
+    {
+      "source": "id/docs/3.for-admin/install/guides/1.index.md",
+      "url": "/id/docs/for-admin/install/guides/",
+      "features": 34,
+      "estimatedCost": 1813,
+      "exclusivelyCovered": [
+        "structure:a>em"
+      ]
+    },
+    {
+      "source": "ko/docs/2.for-users/2.onboarding/2.get-started.md",
+      "url": "/ko/docs/for-users/onboarding/get-started/",
+      "features": 34,
+      "estimatedCost": 1713,
+      "exclusivelyCovered": [
+        "component-nesting:g-details>g-details",
+        "component-nesting:tip>g-details",
+        "structure:g-details>g-details",
+        "structure:tip>g-details"
+      ]
+    },
+    {
+      "source": "ko/docs/2.for-users/3.features/mfm.md",
+      "url": "/ko/docs/for-users/features/mfm/",
+      "features": 123,
+      "estimatedCost": 20305,
+      "exclusivelyCovered": [
+        "mfm-node:quote"
+      ]
+    },
+    {
+      "source": "ko/docs/3.for-admin/features/search.md",
+      "url": "/ko/docs/for-admin/features/search/",
+      "features": 66,
+      "estimatedCost": 18441,
+      "exclusivelyCovered": [
+        "list:loose"
+      ]
+    },
+    {
+      "source": "ko/docs/3.for-admin/install/guides/2.service.md",
+      "url": "/ko/docs/for-admin/install/guides/service/",
+      "features": 42,
+      "estimatedCost": 2926,
+      "exclusivelyCovered": [
+        "structure:u>h2",
+        "structure:u>h3",
+        "structure:u>p",
+        "structure:u>ul"
+      ]
+    },
+    {
+      "source": "ko/docs/3.for-admin/install/guides/manual.md",
+      "url": "/ko/docs/for-admin/install/guides/manual/",
+      "features": 86,
+      "estimatedCost": 25540,
+      "exclusivelyCovered": [
+        "component-content:warning>code",
+        "component-nesting:g-details>tip",
+        "component-nesting:g-details>warning",
+        "structure:g-details>h2",
+        "structure:g-details>tip",
+        "structure:g-details>warning",
+        "structure:tip>h4"
+      ]
+    },
+    {
+      "source": "ko/docs/4.for-developers/api/permission.md",
+      "url": "/ko/docs/for-developers/api/permission/",
+      "features": 15,
+      "estimatedCost": 403,
+      "exclusivelyCovered": [
+        "component:api-permissions",
+        "structure:tip>api-permissions"
+      ]
+    },
+    {
+      "source": "ko/docs/4.for-developers/plugin/plugin-api-reference.md",
+      "url": "/ko/docs/for-developers/plugin/plugin-api-reference/",
+      "features": 64,
+      "estimatedCost": 123845,
+      "exclusivelyCovered": [
+        "code-language:ts",
+        "structure:h2>code",
+        "structure:h4>code"
+      ]
+    },
+    {
+      "source": "ko/docs/5.releases.md",
+      "url": "/ko/docs/releases/",
+      "features": 73,
+      "estimatedCost": 407239,
+      "exclusivelyCovered": [
+        "attribute:emoji@name",
+        "attribute:instance@host",
+        "html-tag:emoji",
+        "html-tag:instance",
+        "rendered-attribute:emoji@name",
+        "rendered-attribute:instance@host",
+        "structure:instance>emoji",
+        "structure:li>instance"
+      ]
+    },
+    {
+      "source": "th/docs/3.for-admin/features/1.index.md",
+      "url": "/th/docs/for-admin/features/",
+      "features": 16,
+      "estimatedCost": 306,
+      "exclusivelyCovered": [
+        "attribute:mk-index@:sort",
+        "binding:mk-index@:sort",
+        "rendered-attribute:mk-index@:sort",
+        "text-script:thai"
+      ]
+    },
+    {
+      "source": "tw/docs/3.for-admin/install/guides/bash.md",
+      "url": "/tw/docs/for-admin/install/guides/bash/",
+      "features": 77,
+      "estimatedCost": 31988,
+      "exclusivelyCovered": [
+        "attribute:binding@defaultValue",
+        "attribute:binding@value",
+        "mdc-runtime:binding",
+        "rendered-attribute:binding@value",
+        "structure:p>binding"
+      ]
+    },
+    {
+      "source": "tw/docs/3.for-admin/install/resources/nginx.md",
+      "url": "/tw/docs/for-admin/install/resources/nginx/",
+      "features": 76,
+      "estimatedCost": 28845,
+      "exclusivelyCovered": [
+        "code-language:nginx",
+        "html-tag:section",
+        "html-tag:sup",
+        "markdown:footnoteDefinition",
+        "rendered-attribute:a@ariaDescribedBy",
+        "rendered-attribute:a@ariaLabel",
+        "rendered-attribute:a@className",
+        "rendered-attribute:a@dataFootnoteBackref",
+        "rendered-attribute:a@dataFootnoteRef",
+        "rendered-attribute:h2@className",
+        "rendered-attribute:li@id",
+        "rendered-attribute:section@className",
+        "rendered-attribute:section@dataFootnotes",
+        "structure:li>sup",
+        "structure:section>h2",
+        "structure:section>ol",
+        "structure:sup>a"
+      ]
+    },
+    {
+      "source": "tw/docs/8.mi-card.md",
+      "url": "/tw/docs/mi-card/",
+      "features": 63,
+      "estimatedCost": 6941,
+      "exclusivelyCovered": [
+        "attribute:video@autoPlay",
+        "attribute:video@loop",
+        "attribute:video@muted",
+        "attribute:video@src",
+        "component-nesting:g-details>x--docs--mi-card--calculator",
+        "component:x--docs--mi-card--calculator",
+        "component:x--docs--mi-card--interactive-view",
+        "html-tag:video",
+        "rendered-attribute:video@autoPlay",
+        "rendered-attribute:video@loop",
+        "rendered-attribute:video@muted",
+        "rendered-attribute:video@src",
+        "structure:g-details>x--docs--mi-card--calculator",
+        "structure:p>video",
+        "variant:video@autoPlay=true",
+        "variant:video@loop=true",
+        "variant:video@muted=true"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,345 @@
+[
+  {
+    "source": "blog/2021-12-01-inside-misskey-hub.md",
+    "url": "/ja/blog/2021-12-01-inside-misskey-hub/",
+    "states": [
+      "initial",
+      "details-open"
+    ],
+    "pauseVideoAtSeconds": null
+  },
+  {
+    "source": "blog/2023-12-03-inside-misskey-hub-next.md",
+    "url": "/ja/blog/2023-12-03-inside-misskey-hub-next/",
+    "states": [
+      "initial",
+      "details-open"
+    ],
+    "pauseVideoAtSeconds": null
+  },
+  {
+    "source": "blog/2023-12-19-mac202319.md",
+    "url": "/ja/blog/2023-12-19-mac202319/",
+    "states": [
+      "initial"
+    ],
+    "pauseVideoAtSeconds": null
+  },
+  {
+    "source": "blog/2024-12-31-2024recap.md",
+    "url": "/ja/blog/2024-12-31-2024recap/",
+    "states": [
+      "initial"
+    ],
+    "pauseVideoAtSeconds": null
+  },
+  {
+    "source": "blog/2026-07-31-release.md",
+    "url": "/ja/blog/2026-07-31-release/",
+    "states": [
+      "initial"
+    ],
+    "pauseVideoAtSeconds": null
+  },
+  {
+    "source": "cn/docs/2.for-users/3.features/embed.md",
+    "url": "/cn/docs/for-users/features/embed/",
+    "states": [
+      "initial",
+      "details-open"
+    ],
+    "pauseVideoAtSeconds": null
+  },
+  {
+    "source": "cn/docs/2.for-users/3.features/note.md",
+    "url": "/cn/docs/for-users/features/note/",
+    "states": [
+      "initial"
+    ],
+    "pauseVideoAtSeconds": null
+  },
+  {
+    "source": "cn/docs/2.for-users/3.features/timeline.md",
+    "url": "/cn/docs/for-users/features/timeline/",
+    "states": [
+      "initial"
+    ],
+    "pauseVideoAtSeconds": null
+  },
+  {
+    "source": "cn/docs/2.for-users/4.resources/faq.md",
+    "url": "/cn/docs/for-users/resources/faq/",
+    "states": [
+      "initial"
+    ],
+    "pauseVideoAtSeconds": null
+  },
+  {
+    "source": "cn/docs/3.for-admin/features/announcement.md",
+    "url": "/cn/docs/for-admin/features/announcement/",
+    "states": [
+      "initial"
+    ],
+    "pauseVideoAtSeconds": null
+  },
+  {
+    "source": "cn/docs/3.for-admin/install/guides/docker.md",
+    "url": "/cn/docs/for-admin/install/guides/docker/",
+    "states": [
+      "initial"
+    ],
+    "pauseVideoAtSeconds": null
+  },
+  {
+    "source": "cn/docs/4.for-developers/api/streaming/channel/main.md",
+    "url": "/cn/docs/for-developers/api/streaming/channel/main/",
+    "states": [
+      "initial"
+    ],
+    "pauseVideoAtSeconds": null
+  },
+  {
+    "source": "de/docs/1.about-misskey.md",
+    "url": "/de/docs/about-misskey/",
+    "states": [
+      "initial"
+    ],
+    "pauseVideoAtSeconds": null
+  },
+  {
+    "source": "de/docs/2.for-users/3.features/mfm.md",
+    "url": "/de/docs/for-users/features/mfm/",
+    "states": [
+      "initial"
+    ],
+    "pauseVideoAtSeconds": null
+  },
+  {
+    "source": "de/docs/2.for-users/3.features/share-form.md",
+    "url": "/de/docs/for-users/features/share-form/",
+    "states": [
+      "initial"
+    ],
+    "pauseVideoAtSeconds": null
+  },
+  {
+    "source": "de/docs/2.for-users/3.features/theme.md",
+    "url": "/de/docs/for-users/features/theme/",
+    "states": [
+      "initial"
+    ],
+    "pauseVideoAtSeconds": null
+  },
+  {
+    "source": "de/docs/2.for-users/4.resources/self-xss.md",
+    "url": "/de/docs/for-users/resources/self-xss/",
+    "states": [
+      "initial"
+    ],
+    "pauseVideoAtSeconds": null
+  },
+  {
+    "source": "de/docs/3.for-admin/install/guides/2.service.md",
+    "url": "/de/docs/for-admin/install/guides/service/",
+    "states": [
+      "initial"
+    ],
+    "pauseVideoAtSeconds": null
+  },
+  {
+    "source": "de/docs/4.for-developers/plugin/create-plugin.md",
+    "url": "/de/docs/for-developers/plugin/create-plugin/",
+    "states": [
+      "initial"
+    ],
+    "pauseVideoAtSeconds": null
+  },
+  {
+    "source": "en/docs/2.for-users/3.features/webhook.md",
+    "url": "/en/docs/for-users/features/webhook/",
+    "states": [
+      "initial"
+    ],
+    "pauseVideoAtSeconds": null
+  },
+  {
+    "source": "en/docs/3.for-admin/install/resources/troubleshooting.md",
+    "url": "/en/docs/for-admin/install/resources/troubleshooting/",
+    "states": [
+      "initial"
+    ],
+    "pauseVideoAtSeconds": null
+  },
+  {
+    "source": "en/docs/4.for-developers/api/token/50.app.md",
+    "url": "/en/docs/for-developers/api/token/app/",
+    "states": [
+      "initial"
+    ],
+    "pauseVideoAtSeconds": null
+  },
+  {
+    "source": "en/docs/5.releases.md",
+    "url": "/en/docs/releases/",
+    "states": [
+      "initial"
+    ],
+    "pauseVideoAtSeconds": null
+  },
+  {
+    "source": "es/contact-faq/6.mention-spam.md",
+    "url": "/es/contact/",
+    "states": [
+      "initial",
+      "details-open"
+    ],
+    "pauseVideoAtSeconds": null
+  },
+  {
+    "source": "es/docs/2.for-users/3.features/mfm.md",
+    "url": "/es/docs/for-users/features/mfm/",
+    "states": [
+      "initial"
+    ],
+    "pauseVideoAtSeconds": null
+  },
+  {
+    "source": "es/docs/3.for-admin/features/cli.md",
+    "url": "/es/docs/for-admin/features/cli/",
+    "states": [
+      "initial"
+    ],
+    "pauseVideoAtSeconds": null
+  },
+  {
+    "source": "es/docs/3.for-admin/features/managing-emojis.md",
+    "url": "/es/docs/for-admin/features/managing-emojis/",
+    "states": [
+      "initial"
+    ],
+    "pauseVideoAtSeconds": null
+  },
+  {
+    "source": "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+    "url": "/es/docs/for-admin/install/guides/ubuntu-manual/",
+    "states": [
+      "initial"
+    ],
+    "pauseVideoAtSeconds": null
+  },
+  {
+    "source": "es/docs/9.misskey-and-misskey-servers.md",
+    "url": "/es/docs/misskey-and-misskey-servers/",
+    "states": [
+      "initial"
+    ],
+    "pauseVideoAtSeconds": null
+  },
+  {
+    "source": "id/docs/3.for-admin/install/guides/1.index.md",
+    "url": "/id/docs/for-admin/install/guides/",
+    "states": [
+      "initial"
+    ],
+    "pauseVideoAtSeconds": null
+  },
+  {
+    "source": "ko/docs/2.for-users/2.onboarding/2.get-started.md",
+    "url": "/ko/docs/for-users/onboarding/get-started/",
+    "states": [
+      "initial",
+      "details-open"
+    ],
+    "pauseVideoAtSeconds": null
+  },
+  {
+    "source": "ko/docs/2.for-users/3.features/mfm.md",
+    "url": "/ko/docs/for-users/features/mfm/",
+    "states": [
+      "initial"
+    ],
+    "pauseVideoAtSeconds": null
+  },
+  {
+    "source": "ko/docs/3.for-admin/features/search.md",
+    "url": "/ko/docs/for-admin/features/search/",
+    "states": [
+      "initial"
+    ],
+    "pauseVideoAtSeconds": null
+  },
+  {
+    "source": "ko/docs/3.for-admin/install/guides/2.service.md",
+    "url": "/ko/docs/for-admin/install/guides/service/",
+    "states": [
+      "initial"
+    ],
+    "pauseVideoAtSeconds": null
+  },
+  {
+    "source": "ko/docs/3.for-admin/install/guides/manual.md",
+    "url": "/ko/docs/for-admin/install/guides/manual/",
+    "states": [
+      "initial",
+      "details-open"
+    ],
+    "pauseVideoAtSeconds": null
+  },
+  {
+    "source": "ko/docs/4.for-developers/api/permission.md",
+    "url": "/ko/docs/for-developers/api/permission/",
+    "states": [
+      "initial"
+    ],
+    "pauseVideoAtSeconds": null
+  },
+  {
+    "source": "ko/docs/4.for-developers/plugin/plugin-api-reference.md",
+    "url": "/ko/docs/for-developers/plugin/plugin-api-reference/",
+    "states": [
+      "initial"
+    ],
+    "pauseVideoAtSeconds": null
+  },
+  {
+    "source": "ko/docs/5.releases.md",
+    "url": "/ko/docs/releases/",
+    "states": [
+      "initial"
+    ],
+    "pauseVideoAtSeconds": null
+  },
+  {
+    "source": "th/docs/3.for-admin/features/1.index.md",
+    "url": "/th/docs/for-admin/features/",
+    "states": [
+      "initial"
+    ],
+    "pauseVideoAtSeconds": null
+  },
+  {
+    "source": "tw/docs/3.for-admin/install/guides/bash.md",
+    "url": "/tw/docs/for-admin/install/guides/bash/",
+    "states": [
+      "initial"
+    ],
+    "pauseVideoAtSeconds": null
+  },
+  {
+    "source": "tw/docs/3.for-admin/install/resources/nginx.md",
+    "url": "/tw/docs/for-admin/install/resources/nginx/",
+    "states": [
+      "initial"
+    ],
+    "pauseVideoAtSeconds": null
+  },
+  {
+    "source": "tw/docs/8.mi-card.md",
+    "url": "/tw/docs/mi-card/",
+    "states": [
+      "initial",
+      "details-open"
+    ],
+    "pauseVideoAtSeconds": 0
+  }
+]
