@@ -31,6 +31,7 @@ const allPages = await loadPages();
 const sampleFiles = {
 	"30": "tests/vrt/pages.json",
 	markdown: "tests/vrt/markdown-coverage/pages.json",
+	vue: "tests/vrt/vue-pages.json",
 };
 if (sample !== "all" && !Object.hasOwn(sampleFiles, sample))
 	throw Error("Unknown VRT sample: " + sample);
@@ -61,24 +62,39 @@ const rank = (page) => {
 pages.sort((a, b) => rank(a) - rank(b));
 const limit = Number(option("limit", String(pages.length)));
 pages = pages.slice(0, limit);
+const captureProfiles = sample === "markdown"
+	? JSON.parse(await readFile("tests/vrt/markdown-coverage/cases.json", "utf8"))
+	: [];
+pages = pages.flatMap((entry) => {
+	const profile = captureProfiles.find((item) => item.url === entry.path);
+	return (profile?.states ?? ["initial"]).map((state) => ({
+		...entry,
+		caseId: profile ? entry.path + "::" + state : entry.path,
+		state,
+		pauseVideoAtSeconds: profile?.pauseVideoAtSeconds,
+	}));
+});
 await mkdir(outputDirectory, { recursive: true });
 const rowFile = resolve(outputDirectory, "vrt-rows.jsonl");
 const summaryFile = resolve(outputDirectory, "vrt.json");
 const manifestFile = resolve(outputDirectory, "vrt-run.json");
 const startedAt = new Date().toISOString();
 const sourceBefore = await sourceFingerprint();
-const benchmarkFile = resolve(".vrt/baseline-build.json");
+const benchmarkFile = resolve(option("reference-metadata", ".vrt/baseline-build.json"));
 const benchmark = JSON.parse(await readFile(benchmarkFile, "utf8"));
 const scriptHash = createHash("sha256")
 	.update(await readFile(new URL(import.meta.url)))
 	.update(await readFile(new URL("./capture.mjs", import.meta.url)))
 	.update(await readFile(new URL("./snapshot.mjs", import.meta.url)))
+	.update(await readFile(new URL("./prepare-case.ts", import.meta.url)))
 	.digest("hex");
 const manifest = {
 	startedAt,
 	sourceFingerprint: sourceBefore,
 	sample,
 	pages: pages.map((page) => page.path),
+	cases: pages.map(({ caseId, path, state, pauseVideoAtSeconds }) => ({ caseId, path, state, pauseVideoAtSeconds })),
+	uniqueUrls: new Set(pages.map((page) => page.path)).size,
 	modes,
 	workers,
 	scriptHash,
@@ -111,6 +127,7 @@ if (process.argv.includes("--resume")) {
 		JSON.stringify(previous.viewport) !== JSON.stringify(manifest.viewport) ||
 		previous.colorScheme !== manifest.colorScheme ||
 		JSON.stringify(previous.pages) !== JSON.stringify(manifest.pages)
+		|| JSON.stringify(previous.cases) !== JSON.stringify(manifest.cases)
 	)
 		throw new Error("Cannot resume with changed capture code or URL scope");
 	manifest.startedAt = previous.startedAt;
@@ -124,8 +141,8 @@ if (process.argv.includes("--resume")) {
 	await writeFile(rowFile, "");
 	await writeFile(manifestFile, JSON.stringify(manifest, null, 2) + "\n");
 }
-const completed = new Set(rows.map((row) => row.path));
-const remaining = pages.filter((page) => !completed.has(page.path));
+const completed = new Set(rows.map((row) => row.caseId ?? row.path));
+const remaining = pages.filter((page) => !completed.has(page.caseId));
 const mime = {
 	".html": "text/html; charset=utf-8",
 	".js": "text/javascript",
@@ -209,7 +226,7 @@ async function saveSamples(mode, entry, reference, candidate, comparison) {
 		outputDirectory,
 		"samples",
 		mode,
-		createHash("sha256").update(entry.path).digest("hex").slice(0, 12),
+		createHash("sha256").update(entry.caseId).digest("hex").slice(0, 12),
 	);
 	await mkdir(dir, { recursive: true });
 	await writeFile(dir + "/baseline.png", referenceBytes);
@@ -255,7 +272,7 @@ try {
 	manifest.browserVersion = browser.version();
 	await writeFile(manifestFile, JSON.stringify(manifest, null, 2) + "\n");
 	console.log(
-		`[full-vrt] ${pages.length} URLs, ${modes.length} modes, ${workers} workers; ${remaining.length} URLs remaining`,
+		`[full-vrt] ${pages.length} cases / ${manifest.uniqueUrls} URLs, ${modes.length} modes, ${workers} workers; ${remaining.length} cases remaining`,
 	);
 	await Promise.all(
 		Array.from({ length: workers }, async (_, worker) => {
@@ -272,6 +289,8 @@ try {
 						return await Promise.race([
 							capturePage(page, origins[mode] + entry.path, {
 								clockTime: manifest.clockTime,
+								detailsOpen: entry.state === "details-open",
+								pauseVideoAtSeconds: entry.pauseVideoAtSeconds,
 							}),
 							new Promise((accept) => {
 								timer = setTimeout(
@@ -306,6 +325,7 @@ try {
 							status: "reference-unavailable",
 							candidateStatus: candidate.status,
 							errors: candidate.errors,
+							prepared: candidate.prepared,
 						};
 						continue;
 					}
@@ -314,6 +334,7 @@ try {
 						results[mode] = {
 							status: candidate.status,
 							errors: candidate.errors,
+							prepared: candidate.prepared,
 						};
 						continue;
 					}
@@ -322,6 +343,7 @@ try {
 						status: pixels.equal ? "passed" : "different",
 						...pixels,
 						finalPath: candidate.finalPath,
+						prepared: candidate.prepared,
 					};
 					if (!pixels.equal)
 						results[mode].sampleDirectory = await saveSamples(
@@ -333,12 +355,15 @@ try {
 						);
 				}
 				const row = {
+					caseId: entry.caseId,
 					path: entry.path,
+					state: entry.state,
 					kind: entry.kind,
 					reference: {
 						status: reference.status,
 						errors: reference.errors,
 						finalPath: reference.finalPath,
+						prepared: reference.prepared,
 					},
 					results,
 				};
@@ -347,7 +372,7 @@ try {
 				if (rows.length % 10 === 0 || rows.length === pages.length) {
 					await saveSummary();
 					console.log(
-						`[full-vrt] ${rows.length}/${pages.length} URLs complete; baseline unavailable ${rows.filter((row) => row.reference.status !== "captured").length}; worker ${worker}`,
+						`[full-vrt] ${rows.length}/${pages.length} cases complete; baseline unavailable ${rows.filter((row) => row.reference.status !== "captured").length}; worker ${worker}`,
 					);
 				}
 			}

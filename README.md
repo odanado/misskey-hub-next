@@ -73,7 +73,9 @@ pnpm test:vrt:select
 pnpm test:vrt --sample=markdown --workers=2 --output-dir=.vrt/markdown-initial
 ```
 
-このコマンドは初期表示の対象を選びます。折りたたみを開く状態や動画の固定など、追加の撮影条件・選定理由・網羅範囲は[最小セットの説明](tests/vrt/markdown-coverage/README.md)を参照してください。選定だけで各URLのVRT合格を意味するものではありません。
+このコマンドは42 URLの初期表示と折りたたみ展開の計49ケースを撮影し、動画の時刻も固定します。撮影条件・選定理由・網羅範囲は[最小セットの説明](tests/vrt/markdown-coverage/README.md)を参照してください。選定だけで各URLのVRT合格を意味するものではありません。
+
+固定Vueページは23実装・287 URLあり、各実装1 URLの基本セットは`--sample=vue`で選択できます。[言語・操作状態を含む確認方針](docs/vue-page-vrt.md)を参照してください。
 
 集計・URL別結果・代表差分画像は`.vrt/`へ保存します。基準が成立しないURLでも移行側の実行状態を記録します。外部サービス、アニメーション自体や全フォーム操作の保証とは分けて扱います。
 

@@ -61,6 +61,18 @@ test("Vue highlight preserves the original MDC grammar order", async () => {
  assert.ok(tokens.some(node => node.children?.some(child => child.value === " :class") && node.props?.style?.includes("--shiki-default:#DF8E1D")));
 });
 
+test("Custom Host video transforms retain MDC paragraph flow", async () => {
+	const source = '<video src="/video/example.mp4" muted autoplay loop></video>\n\nFollowing paragraph.';
+	const reference = await parseMdc(source, "video.md");
+	const migrated = await nativeDocument(
+		{ body: source, source: "video.md", path: "/video", frontmatter: {} },
+		(snippet) => parseMdc(snippet, "snippet.md"),
+		{ compileHast, generateToc, generatePath, mdcIslands: true,
+			renderedHtml: '<video src="/video/example.mp4" muted autoplay loop></video>\n<p>Following paragraph.</p>' },
+	);
+	assert.deepEqual(migrated.body.children.map(semantic), reference.body.children.map(semantic));
+});
+
 test("Vue route examples retain the original plain foreground", async () => {
  const parsed = await parseMdc('```vue\n<route lang="yaml">\nname: note\npath: /notes/:noteId\n</route>\n```', "route.md");
  const spans = [];

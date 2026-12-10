@@ -71,3 +71,16 @@ test("The saved minimum suite matches the corpus and covers every declared featu
 	assert.equal(report.optimality.cardinalityStatus, "Optimal");
 	assert.equal(report.optimality.urlCardinalityStatus, "Optimal");
 });
+
+test("The Vue sample contains one public URL for every fixed-page implementation", async () => {
+	const urls = JSON.parse(await readFile(new URL("./vue-pages.json", import.meta.url), "utf8"));
+	const pages = (await loadPages()).filter((page) => page.kind === "static");
+	const expected = new Set(pages.map((page) => page.pageFile));
+	const selected = urls.map((url: string) => {
+		const page = pages.find((page) => page.path === url);
+		assert.ok(page, "Unknown Vue page: " + url);
+		return page.pageFile;
+	});
+	assert.equal(new Set(selected).size, selected.length, "Duplicate Vue implementation");
+	assert.deepEqual(new Set(selected), expected);
+});

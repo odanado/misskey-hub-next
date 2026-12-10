@@ -1,5 +1,6 @@
 import { PNG } from "pngjs";
 import { takeSnapshot } from "./snapshot.mjs";
+import { prepareCase } from "./prepare-case.ts";
 
 // Identical PNG bytes necessarily contain identical pixels. Decode only when
 // encoded bytes differ; metadata/compression differences still use strict RGBA.
@@ -59,7 +60,7 @@ export function comparePixels(reference, candidate) {
 	};
 }
 
-export async function capturePage(page, url, { clockTime } = {}) {
+export async function capturePage(page, url, { clockTime, detailsOpen = false, pauseVideoAtSeconds } = {}) {
 	const clock = /\/features\/mfm\//.test(url) || !/\/(docs|blog)\//.test(url);
 	const errors = [];
 	const pendingLocalRequests = new Set();
@@ -106,6 +107,7 @@ export async function capturePage(page, url, { clockTime } = {}) {
 		const requestDeadline = Date.now() + 5000;
 		while (pendingLocalRequests.size && Date.now() < requestDeadline)
 			await page.waitForTimeout(50);
+		const prepared = await prepareCase(page, { detailsOpen, pauseVideoAtSeconds });
 		await page.evaluate(async () => {
 			document.querySelectorAll("img").forEach((img) => {
 				img.loading = "eager";
@@ -159,6 +161,7 @@ export async function capturePage(page, url, { clockTime } = {}) {
 			return {
 				status: "runtime-error",
 				errors,
+				prepared,
 				finalPath: new URL(page.url()).pathname,
 			};
 		const started = Date.now();
@@ -177,6 +180,7 @@ export async function capturePage(page, url, { clockTime } = {}) {
 		return {
 			status: errors.length ? "runtime-error" : "captured",
 			errors,
+			prepared,
 			...previous,
 			finalPath: new URL(page.url()).pathname,
 		};

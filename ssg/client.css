@@ -1,6 +1,12 @@
 .scroll-hint-icon {
 	height: 85px;
 }
+/* A display:contents island receives sibling-spacing margins on its invisible
+   wrapper. Give the rendered root the same margins as Nuxt's direct child. */
+.space-y-2 > :not([hidden]) ~ ox-island:not([hidden]) > :first-child {
+	margin-top: inherit;
+	margin-bottom: inherit;
+}
 .ox-scroll-top {
 	display: grid;
 	place-content: center;

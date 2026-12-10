@@ -84,6 +84,12 @@ export async function nativeDocument(
 
 	const tree = fromHtml(rendered.html, { fragment: true });
 	normalizeTree?.(tree);
+	// The Custom Host's media transform unwraps standalone videos, while MDC
+	// keeps their paragraph. Restore that structure instead of patching margins.
+	if (mdcIslands)
+		tree.children = tree.children.map((node) => node.tagName === "video"
+			? { type: "element", tagName: "p", properties: {}, children: [node] }
+			: node);
 	function adapt(node, parent) {
 		if (
 			node.type === "text" &&
