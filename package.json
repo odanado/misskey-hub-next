@@ -8,8 +8,9 @@
 		"preview": "vite preview",
 		"test:vrt": "node --experimental-strip-types tests/vrt/run.mjs",
 		"test:vrt:baseline": "node --experimental-strip-types tests/vrt/build-main.mjs",
+		"test:vrt:select": "node --experimental-strip-types tests/vrt/select-markdown.ts",
 		"benchmark": "node --experimental-strip-types tests/vrt/measure.mjs",
-		"test": "node --experimental-strip-types --test tests/markdown.test.mjs tests/corpus.test.mjs tests/vrt/pixels.test.mjs tests/components.test.ts"
+		"test": "node --experimental-strip-types --test tests/markdown.test.mjs tests/corpus.test.mjs tests/vrt/pixels.test.mjs tests/components.test.ts tests/vrt/markdown-selection.test.ts"
 	},
 	"devDependencies": {
 		"@google/model-viewer": "^4.1.0",
@@ -35,6 +36,7 @@
 		"github-markdown-css": "^5.8.1",
 		"github-slugger": "2.0.0",
 		"hast-util-from-html": "2.0.3",
+		"highs": "1.16.0",
 		"js-yaml": "^4.1.1",
 		"mfm-js": "^0.25.0",
 		"misskey-hub-markdown-fixer": "file:scripts\\markdown-fixer",

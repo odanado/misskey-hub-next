@@ -66,6 +66,15 @@ pnpm test:vrt --sample=30 --output-dir=.vrt/30
 pnpm test:vrt --sample=30 --viewport=mobile --theme=dark --output-dir=.vrt/mobile-dark
 ```
 
+Markdown本文の機能から選定したセットもあります。全1,440原稿のタグ・コンポーネント・属性・入れ子・コード言語・MFM等446項目に対し、42ファイル・42 URLが最小であることを整数計画で確認しました。
+
+```sh
+pnpm test:vrt:select
+pnpm test:vrt --sample=markdown --workers=2 --output-dir=.vrt/markdown-initial
+```
+
+このコマンドは初期表示の対象を選びます。折りたたみを開く状態や動画の固定など、追加の撮影条件・選定理由・網羅範囲は[最小セットの説明](tests/vrt/markdown-coverage/README.md)を参照してください。選定だけで各URLのVRT合格を意味するものではありません。
+
 集計・URL別結果・代表差分画像は`.vrt/`へ保存します。基準が成立しないURLでも移行側の実行状態を記録します。外部サービス、アニメーション自体や全フォーム操作の保証とは分けて扱います。
 
 ## SSG計測

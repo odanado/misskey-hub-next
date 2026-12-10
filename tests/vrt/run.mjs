@@ -28,10 +28,15 @@ const workers = Number(option("workers", "6"));
 if (![1, 2, 4, 6, 8].includes(workers)) throw Error("Invalid worker count");
 const modes = ["baseline", "migrated"];
 const allPages = await loadPages();
-const selected =
-	sample === "30"
-		? JSON.parse(await readFile("tests/vrt/pages.json", "utf8"))
-		: null;
+const sampleFiles = {
+	"30": "tests/vrt/pages.json",
+	markdown: "tests/vrt/markdown-coverage/pages.json",
+};
+if (sample !== "all" && !Object.hasOwn(sampleFiles, sample))
+	throw Error("Unknown VRT sample: " + sample);
+const selected = sampleFiles[sample]
+	? JSON.parse(await readFile(sampleFiles[sample], "utf8"))
+	: null;
 let pages = selected
 	? allPages.filter((page) => selected.includes(page.path))
 	: allPages;

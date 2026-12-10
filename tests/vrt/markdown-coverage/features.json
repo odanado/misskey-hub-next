@@ -1,0 +1,5190 @@
+[
+  {
+    "feature": "attribute:a@id",
+    "sourceCount": 12,
+    "selected": [
+      "de/docs/2.for-users/3.features/share-form.md"
+    ]
+  },
+  {
+    "feature": "attribute:a@name",
+    "sourceCount": 12,
+    "selected": [
+      "de/docs/2.for-users/3.features/share-form.md"
+    ]
+  },
+  {
+    "feature": "attribute:binding@defaultValue",
+    "sourceCount": 1,
+    "selected": [
+      "tw/docs/3.for-admin/install/guides/bash.md"
+    ]
+  },
+  {
+    "feature": "attribute:binding@value",
+    "sourceCount": 1,
+    "selected": [
+      "tw/docs/3.for-admin/install/guides/bash.md"
+    ]
+  },
+  {
+    "feature": "attribute:emoji@name",
+    "sourceCount": 1,
+    "selected": [
+      "ko/docs/5.releases.md"
+    ]
+  },
+  {
+    "feature": "attribute:figcaption@className",
+    "sourceCount": 1,
+    "selected": [
+      "blog/2023-12-19-mac202319.md"
+    ]
+  },
+  {
+    "feature": "attribute:fukidashi@chara",
+    "sourceCount": 15,
+    "selected": [
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "blog/2023-12-19-mac202319.md",
+      "de/docs/1.about-misskey.md"
+    ]
+  },
+  {
+    "feature": "attribute:fukidashi@chara-name",
+    "sourceCount": 15,
+    "selected": [
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "blog/2023-12-19-mac202319.md",
+      "de/docs/1.about-misskey.md"
+    ]
+  },
+  {
+    "feature": "attribute:fukidashi@direction",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/1.about-misskey.md"
+    ]
+  },
+  {
+    "feature": "attribute:g-details@summary",
+    "sourceCount": 53,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "cn/docs/2.for-users/3.features/embed.md",
+      "ko/docs/2.for-users/2.onboarding/2.get-started.md",
+      "ko/docs/3.for-admin/install/guides/manual.md",
+      "tw/docs/8.mi-card.md"
+    ]
+  },
+  {
+    "feature": "attribute:instance@host",
+    "sourceCount": 1,
+    "selected": [
+      "ko/docs/5.releases.md"
+    ]
+  },
+  {
+    "feature": "attribute:kbd@className",
+    "sourceCount": 12,
+    "selected": [
+      "cn/docs/2.for-users/3.features/note.md"
+    ]
+  },
+  {
+    "feature": "attribute:mfm-preview@text",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "attribute:mi-web-embed@src",
+    "sourceCount": 13,
+    "selected": [
+      "cn/docs/2.for-users/3.features/embed.md"
+    ]
+  },
+  {
+    "feature": "attribute:mk-index@:sort",
+    "sourceCount": 27,
+    "selected": [
+      "th/docs/3.for-admin/features/1.index.md"
+    ]
+  },
+  {
+    "feature": "attribute:mk-schema-viewer-item-object@:schema",
+    "sourceCount": 13,
+    "selected": [
+      "en/docs/2.for-users/3.features/webhook.md"
+    ]
+  },
+  {
+    "feature": "attribute:mk-schema-viewer@:schema",
+    "sourceCount": 76,
+    "selected": [
+      "cn/docs/4.for-developers/api/streaming/channel/main.md"
+    ]
+  },
+  {
+    "feature": "attribute:th@colSpan",
+    "sourceCount": 13,
+    "selected": [
+      "cn/docs/2.for-users/3.features/timeline.md"
+    ]
+  },
+  {
+    "feature": "attribute:th@rowSpan",
+    "sourceCount": 13,
+    "selected": [
+      "cn/docs/2.for-users/3.features/timeline.md"
+    ]
+  },
+  {
+    "feature": "attribute:th@scope",
+    "sourceCount": 13,
+    "selected": [
+      "cn/docs/2.for-users/3.features/timeline.md"
+    ]
+  },
+  {
+    "feature": "attribute:tip@label",
+    "sourceCount": 66,
+    "selected": [
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "cn/docs/3.for-admin/install/guides/docker.md",
+      "ko/docs/3.for-admin/install/guides/manual.md"
+    ]
+  },
+  {
+    "feature": "attribute:video@autoPlay",
+    "sourceCount": 14,
+    "selected": [
+      "tw/docs/8.mi-card.md"
+    ]
+  },
+  {
+    "feature": "attribute:video@loop",
+    "sourceCount": 14,
+    "selected": [
+      "tw/docs/8.mi-card.md"
+    ]
+  },
+  {
+    "feature": "attribute:video@muted",
+    "sourceCount": 14,
+    "selected": [
+      "tw/docs/8.mi-card.md"
+    ]
+  },
+  {
+    "feature": "attribute:video@src",
+    "sourceCount": 14,
+    "selected": [
+      "tw/docs/8.mi-card.md"
+    ]
+  },
+  {
+    "feature": "authored-class:figcaption.pt-4",
+    "sourceCount": 1,
+    "selected": [
+      "blog/2023-12-19-mac202319.md"
+    ]
+  },
+  {
+    "feature": "authored-class:figcaption.text-center",
+    "sourceCount": 1,
+    "selected": [
+      "blog/2023-12-19-mac202319.md"
+    ]
+  },
+  {
+    "feature": "authored-class:kbd.key",
+    "sourceCount": 12,
+    "selected": [
+      "cn/docs/2.for-users/3.features/note.md"
+    ]
+  },
+  {
+    "feature": "binding:mk-index@:sort",
+    "sourceCount": 27,
+    "selected": [
+      "th/docs/3.for-admin/features/1.index.md"
+    ]
+  },
+  {
+    "feature": "binding:mk-schema-viewer-item-object@:schema",
+    "sourceCount": 13,
+    "selected": [
+      "en/docs/2.for-users/3.features/webhook.md"
+    ]
+  },
+  {
+    "feature": "binding:mk-schema-viewer@:schema",
+    "sourceCount": 76,
+    "selected": [
+      "cn/docs/4.for-developers/api/streaming/channel/main.md"
+    ]
+  },
+  {
+    "feature": "code-language:ais",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/4.for-developers/plugin/create-plugin.md"
+    ]
+  },
+  {
+    "feature": "code-language:aiscript",
+    "sourceCount": 27,
+    "selected": [
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "de/docs/4.for-developers/plugin/create-plugin.md",
+      "ko/docs/4.for-developers/plugin/plugin-api-reference.md"
+    ]
+  },
+  {
+    "feature": "code-language:css",
+    "sourceCount": 1,
+    "selected": [
+      "blog/2023-12-19-mac202319.md"
+    ]
+  },
+  {
+    "feature": "code-language:html",
+    "sourceCount": 28,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "blog/2023-12-19-mac202319.md",
+      "cn/docs/2.for-users/3.features/embed.md"
+    ]
+  },
+  {
+    "feature": "code-language:ini",
+    "sourceCount": 26,
+    "selected": [
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "ko/docs/3.for-admin/install/guides/manual.md"
+    ]
+  },
+  {
+    "feature": "code-language:javascript",
+    "sourceCount": 13,
+    "selected": [
+      "en/docs/4.for-developers/api/token/50.app.md"
+    ]
+  },
+  {
+    "feature": "code-language:js",
+    "sourceCount": 53,
+    "selected": [
+      "de/docs/2.for-users/3.features/theme.md"
+    ]
+  },
+  {
+    "feature": "code-language:json",
+    "sourceCount": 52,
+    "selected": [
+      "en/docs/4.for-developers/api/token/50.app.md"
+    ]
+  },
+  {
+    "feature": "code-language:jsx",
+    "sourceCount": 1,
+    "selected": [
+      "blog/2023-12-19-mac202319.md"
+    ]
+  },
+  {
+    "feature": "code-language:md",
+    "sourceCount": 1,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md"
+    ]
+  },
+  {
+    "feature": "code-language:nginx",
+    "sourceCount": 13,
+    "selected": [
+      "tw/docs/3.for-admin/install/resources/nginx.md"
+    ]
+  },
+  {
+    "feature": "code-language:plain",
+    "sourceCount": 79,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "code-language:sh",
+    "sourceCount": 65,
+    "selected": [
+      "cn/docs/3.for-admin/install/guides/docker.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "ko/docs/3.for-admin/features/search.md",
+      "ko/docs/3.for-admin/install/guides/manual.md",
+      "tw/docs/3.for-admin/install/guides/bash.md"
+    ]
+  },
+  {
+    "feature": "code-language:shell",
+    "sourceCount": 13,
+    "selected": [
+      "cn/docs/3.for-admin/install/guides/docker.md"
+    ]
+  },
+  {
+    "feature": "code-language:sql",
+    "sourceCount": 13,
+    "selected": [
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md"
+    ]
+  },
+  {
+    "feature": "code-language:ts",
+    "sourceCount": 13,
+    "selected": [
+      "ko/docs/4.for-developers/plugin/plugin-api-reference.md"
+    ]
+  },
+  {
+    "feature": "code-language:typescript",
+    "sourceCount": 13,
+    "selected": [
+      "es/docs/3.for-admin/features/managing-emojis.md"
+    ]
+  },
+  {
+    "feature": "code-language:vue",
+    "sourceCount": 1,
+    "selected": [
+      "blog/2023-12-19-mac202319.md"
+    ]
+  },
+  {
+    "feature": "code-language:yml",
+    "sourceCount": 39,
+    "selected": [
+      "en/docs/3.for-admin/install/resources/troubleshooting.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md"
+    ]
+  },
+  {
+    "feature": "code:long-fence",
+    "sourceCount": 9,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md",
+      "es/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "code:vue-route-block",
+    "sourceCount": 1,
+    "selected": [
+      "blog/2023-12-19-mac202319.md"
+    ]
+  },
+  {
+    "feature": "component-content:fukidashi>img",
+    "sourceCount": 2,
+    "selected": [
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "blog/2023-12-19-mac202319.md"
+    ]
+  },
+  {
+    "feature": "component-content:g-details>blockquote",
+    "sourceCount": 1,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md"
+    ]
+  },
+  {
+    "feature": "component-content:g-details>code",
+    "sourceCount": 25,
+    "selected": [
+      "cn/docs/2.for-users/3.features/embed.md",
+      "ko/docs/3.for-admin/install/guides/manual.md"
+    ]
+  },
+  {
+    "feature": "component-content:g-details>pre",
+    "sourceCount": 25,
+    "selected": [
+      "cn/docs/2.for-users/3.features/embed.md",
+      "ko/docs/3.for-admin/install/guides/manual.md"
+    ]
+  },
+  {
+    "feature": "component-content:g-details>ul",
+    "sourceCount": 1,
+    "selected": [
+      "blog/2023-12-03-inside-misskey-hub-next.md"
+    ]
+  },
+  {
+    "feature": "component-content:mfm-preview>code",
+    "sourceCount": 1,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "component-content:mfm-preview>pre",
+    "sourceCount": 1,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "component-content:mk-schema-viewer-item-object>code",
+    "sourceCount": 1,
+    "selected": [
+      "en/docs/2.for-users/3.features/webhook.md"
+    ]
+  },
+  {
+    "feature": "component-content:mk-schema-viewer>code",
+    "sourceCount": 26,
+    "selected": [
+      "cn/docs/4.for-developers/api/streaming/channel/main.md"
+    ]
+  },
+  {
+    "feature": "component-content:tip>code",
+    "sourceCount": 121,
+    "selected": [
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "de/docs/2.for-users/3.features/mfm.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "ko/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/3.for-admin/install/guides/manual.md"
+    ]
+  },
+  {
+    "feature": "component-content:tip>img",
+    "sourceCount": 1,
+    "selected": [
+      "blog/2023-12-03-inside-misskey-hub-next.md"
+    ]
+  },
+  {
+    "feature": "component-content:tip>pre",
+    "sourceCount": 39,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "component-content:tip>ul",
+    "sourceCount": 104,
+    "selected": [
+      "cn/docs/3.for-admin/install/guides/docker.md",
+      "ko/docs/3.for-admin/install/guides/manual.md"
+    ]
+  },
+  {
+    "feature": "component-content:warning>code",
+    "sourceCount": 58,
+    "selected": [
+      "ko/docs/3.for-admin/install/guides/manual.md"
+    ]
+  },
+  {
+    "feature": "component-content:warning>ul",
+    "sourceCount": 26,
+    "selected": [
+      "cn/docs/3.for-admin/features/announcement.md"
+    ]
+  },
+  {
+    "feature": "component-nesting:g-details>g-details",
+    "sourceCount": 1,
+    "selected": [
+      "ko/docs/2.for-users/2.onboarding/2.get-started.md"
+    ]
+  },
+  {
+    "feature": "component-nesting:g-details>tip",
+    "sourceCount": 13,
+    "selected": [
+      "ko/docs/3.for-admin/install/guides/manual.md"
+    ]
+  },
+  {
+    "feature": "component-nesting:g-details>warning",
+    "sourceCount": 13,
+    "selected": [
+      "ko/docs/3.for-admin/install/guides/manual.md"
+    ]
+  },
+  {
+    "feature": "component-nesting:g-details>x--docs--mi-card--calculator",
+    "sourceCount": 13,
+    "selected": [
+      "tw/docs/8.mi-card.md"
+    ]
+  },
+  {
+    "feature": "component-nesting:tip>g-details",
+    "sourceCount": 13,
+    "selected": [
+      "ko/docs/2.for-users/2.onboarding/2.get-started.md"
+    ]
+  },
+  {
+    "feature": "component:ai-mode-b",
+    "sourceCount": 2,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "blog/2023-12-03-inside-misskey-hub-next.md"
+    ]
+  },
+  {
+    "feature": "component:api-permissions",
+    "sourceCount": 13,
+    "selected": [
+      "ko/docs/4.for-developers/api/permission.md"
+    ]
+  },
+  {
+    "feature": "component:danger",
+    "sourceCount": 131,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "cn/docs/3.for-admin/install/guides/docker.md",
+      "es/docs/3.for-admin/features/managing-emojis.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "id/docs/3.for-admin/install/guides/1.index.md",
+      "ko/docs/3.for-admin/install/guides/manual.md",
+      "tw/docs/3.for-admin/install/guides/bash.md"
+    ]
+  },
+  {
+    "feature": "component:fukidashi",
+    "sourceCount": 15,
+    "selected": [
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "blog/2023-12-19-mac202319.md",
+      "de/docs/1.about-misskey.md"
+    ]
+  },
+  {
+    "feature": "component:g-details",
+    "sourceCount": 53,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "cn/docs/2.for-users/3.features/embed.md",
+      "ko/docs/2.for-users/2.onboarding/2.get-started.md",
+      "ko/docs/3.for-admin/install/guides/manual.md",
+      "tw/docs/8.mi-card.md"
+    ]
+  },
+  {
+    "feature": "component:mfm-preview",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "component:mi-web-embed",
+    "sourceCount": 13,
+    "selected": [
+      "cn/docs/2.for-users/3.features/embed.md"
+    ]
+  },
+  {
+    "feature": "component:mk-index",
+    "sourceCount": 118,
+    "selected": [
+      "id/docs/3.for-admin/install/guides/1.index.md",
+      "th/docs/3.for-admin/features/1.index.md"
+    ]
+  },
+  {
+    "feature": "component:mk-schema-viewer",
+    "sourceCount": 76,
+    "selected": [
+      "cn/docs/4.for-developers/api/streaming/channel/main.md"
+    ]
+  },
+  {
+    "feature": "component:mk-schema-viewer-item-object",
+    "sourceCount": 13,
+    "selected": [
+      "en/docs/2.for-users/3.features/webhook.md"
+    ]
+  },
+  {
+    "feature": "component:tip",
+    "sourceCount": 554,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "blog/2023-12-19-mac202319.md",
+      "blog/2024-12-31-2024recap.md",
+      "cn/docs/2.for-users/3.features/embed.md",
+      "cn/docs/2.for-users/3.features/note.md",
+      "cn/docs/3.for-admin/install/guides/docker.md",
+      "de/docs/1.about-misskey.md",
+      "de/docs/2.for-users/3.features/mfm.md",
+      "de/docs/2.for-users/3.features/share-form.md",
+      "de/docs/4.for-developers/plugin/create-plugin.md",
+      "en/docs/2.for-users/3.features/webhook.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "es/docs/9.misskey-and-misskey-servers.md",
+      "ko/docs/2.for-users/2.onboarding/2.get-started.md",
+      "ko/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/3.for-admin/features/search.md",
+      "ko/docs/3.for-admin/install/guides/manual.md",
+      "ko/docs/4.for-developers/api/permission.md",
+      "ko/docs/4.for-developers/plugin/plugin-api-reference.md",
+      "tw/docs/8.mi-card.md"
+    ]
+  },
+  {
+    "feature": "component:warning",
+    "sourceCount": 372,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "blog/2024-12-31-2024recap.md",
+      "cn/docs/2.for-users/3.features/embed.md",
+      "cn/docs/2.for-users/3.features/note.md",
+      "cn/docs/3.for-admin/features/announcement.md",
+      "cn/docs/3.for-admin/install/guides/docker.md",
+      "de/docs/2.for-users/3.features/share-form.md",
+      "de/docs/3.for-admin/install/guides/2.service.md",
+      "en/docs/2.for-users/3.features/webhook.md",
+      "es/docs/3.for-admin/features/managing-emojis.md",
+      "es/docs/9.misskey-and-misskey-servers.md",
+      "id/docs/3.for-admin/install/guides/1.index.md",
+      "ko/docs/3.for-admin/features/search.md",
+      "ko/docs/3.for-admin/install/guides/2.service.md",
+      "ko/docs/3.for-admin/install/guides/manual.md",
+      "ko/docs/4.for-developers/plugin/plugin-api-reference.md",
+      "tw/docs/8.mi-card.md"
+    ]
+  },
+  {
+    "feature": "component:x--blog--2023-12-19-mac202319--figure1",
+    "sourceCount": 1,
+    "selected": [
+      "blog/2023-12-19-mac202319.md"
+    ]
+  },
+  {
+    "feature": "component:x--docs--mi-card--calculator",
+    "sourceCount": 13,
+    "selected": [
+      "tw/docs/8.mi-card.md"
+    ]
+  },
+  {
+    "feature": "component:x--docs--mi-card--interactive-view",
+    "sourceCount": 13,
+    "selected": [
+      "tw/docs/8.mi-card.md"
+    ]
+  },
+  {
+    "feature": "frontmatter:date:present",
+    "sourceCount": 112,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "blog/2023-12-19-mac202319.md",
+      "blog/2024-12-31-2024recap.md",
+      "blog/2026-07-31-release.md"
+    ]
+  },
+  {
+    "feature": "frontmatter:description:present",
+    "sourceCount": 449,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "blog/2024-12-31-2024recap.md",
+      "blog/2026-07-31-release.md",
+      "cn/docs/2.for-users/4.resources/faq.md",
+      "cn/docs/3.for-admin/install/guides/docker.md",
+      "cn/docs/4.for-developers/api/streaming/channel/main.md",
+      "de/docs/1.about-misskey.md",
+      "de/docs/2.for-users/3.features/mfm.md",
+      "de/docs/3.for-admin/install/guides/2.service.md",
+      "en/docs/4.for-developers/api/token/50.app.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "id/docs/3.for-admin/install/guides/1.index.md",
+      "ko/docs/2.for-users/2.onboarding/2.get-started.md",
+      "ko/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/3.for-admin/install/guides/2.service.md",
+      "ko/docs/3.for-admin/install/guides/manual.md",
+      "ko/docs/4.for-developers/api/permission.md",
+      "th/docs/3.for-admin/features/1.index.md"
+    ]
+  },
+  {
+    "feature": "frontmatter:ignoreDirBasedNav=true",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/1.about-misskey.md"
+    ]
+  },
+  {
+    "feature": "frontmatter:maxTocDepth=2",
+    "sourceCount": 13,
+    "selected": [
+      "en/docs/5.releases.md",
+      "ko/docs/5.releases.md"
+    ]
+  },
+  {
+    "feature": "frontmatter:question:present",
+    "sourceCount": 91,
+    "selected": [
+      "es/contact-faq/6.mention-spam.md"
+    ]
+  },
+  {
+    "feature": "heading:duplicate-slug",
+    "sourceCount": 48,
+    "selected": [
+      "de/docs/2.for-users/3.features/theme.md",
+      "de/docs/4.for-developers/plugin/create-plugin.md",
+      "en/docs/5.releases.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "ko/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/5.releases.md"
+    ]
+  },
+  {
+    "feature": "heading:h1",
+    "sourceCount": 1349,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "blog/2023-12-19-mac202319.md",
+      "blog/2024-12-31-2024recap.md",
+      "blog/2026-07-31-release.md",
+      "cn/docs/2.for-users/3.features/embed.md",
+      "cn/docs/2.for-users/3.features/note.md",
+      "cn/docs/2.for-users/3.features/timeline.md",
+      "cn/docs/2.for-users/4.resources/faq.md",
+      "cn/docs/3.for-admin/features/announcement.md",
+      "cn/docs/3.for-admin/install/guides/docker.md",
+      "cn/docs/4.for-developers/api/streaming/channel/main.md",
+      "de/docs/1.about-misskey.md",
+      "de/docs/2.for-users/3.features/mfm.md",
+      "de/docs/2.for-users/3.features/share-form.md",
+      "de/docs/2.for-users/3.features/theme.md",
+      "de/docs/2.for-users/4.resources/self-xss.md",
+      "de/docs/3.for-admin/install/guides/2.service.md",
+      "de/docs/4.for-developers/plugin/create-plugin.md",
+      "en/docs/2.for-users/3.features/webhook.md",
+      "en/docs/3.for-admin/install/resources/troubleshooting.md",
+      "en/docs/4.for-developers/api/token/50.app.md",
+      "en/docs/5.releases.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "es/docs/3.for-admin/features/cli.md",
+      "es/docs/3.for-admin/features/managing-emojis.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "es/docs/9.misskey-and-misskey-servers.md",
+      "id/docs/3.for-admin/install/guides/1.index.md",
+      "ko/docs/2.for-users/2.onboarding/2.get-started.md",
+      "ko/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/3.for-admin/features/search.md",
+      "ko/docs/3.for-admin/install/guides/2.service.md",
+      "ko/docs/3.for-admin/install/guides/manual.md",
+      "ko/docs/4.for-developers/api/permission.md",
+      "ko/docs/4.for-developers/plugin/plugin-api-reference.md",
+      "ko/docs/5.releases.md",
+      "th/docs/3.for-admin/features/1.index.md",
+      "tw/docs/3.for-admin/install/guides/bash.md",
+      "tw/docs/3.for-admin/install/resources/nginx.md",
+      "tw/docs/8.mi-card.md"
+    ]
+  },
+  {
+    "feature": "heading:h2",
+    "sourceCount": 899,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "blog/2023-12-19-mac202319.md",
+      "blog/2024-12-31-2024recap.md",
+      "blog/2026-07-31-release.md",
+      "cn/docs/2.for-users/3.features/embed.md",
+      "cn/docs/2.for-users/3.features/note.md",
+      "cn/docs/2.for-users/3.features/timeline.md",
+      "cn/docs/2.for-users/4.resources/faq.md",
+      "cn/docs/3.for-admin/features/announcement.md",
+      "cn/docs/3.for-admin/install/guides/docker.md",
+      "cn/docs/4.for-developers/api/streaming/channel/main.md",
+      "de/docs/1.about-misskey.md",
+      "de/docs/2.for-users/3.features/mfm.md",
+      "de/docs/2.for-users/3.features/share-form.md",
+      "de/docs/2.for-users/3.features/theme.md",
+      "de/docs/2.for-users/4.resources/self-xss.md",
+      "de/docs/3.for-admin/install/guides/2.service.md",
+      "de/docs/4.for-developers/plugin/create-plugin.md",
+      "en/docs/2.for-users/3.features/webhook.md",
+      "en/docs/3.for-admin/install/resources/troubleshooting.md",
+      "en/docs/4.for-developers/api/token/50.app.md",
+      "en/docs/5.releases.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "es/docs/3.for-admin/features/managing-emojis.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "es/docs/9.misskey-and-misskey-servers.md",
+      "id/docs/3.for-admin/install/guides/1.index.md",
+      "ko/docs/2.for-users/2.onboarding/2.get-started.md",
+      "ko/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/3.for-admin/features/search.md",
+      "ko/docs/3.for-admin/install/guides/2.service.md",
+      "ko/docs/3.for-admin/install/guides/manual.md",
+      "ko/docs/4.for-developers/plugin/plugin-api-reference.md",
+      "ko/docs/5.releases.md",
+      "tw/docs/3.for-admin/install/guides/bash.md",
+      "tw/docs/3.for-admin/install/resources/nginx.md",
+      "tw/docs/8.mi-card.md"
+    ]
+  },
+  {
+    "feature": "heading:h3",
+    "sourceCount": 448,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "blog/2024-12-31-2024recap.md",
+      "blog/2026-07-31-release.md",
+      "cn/docs/2.for-users/3.features/note.md",
+      "cn/docs/2.for-users/4.resources/faq.md",
+      "cn/docs/3.for-admin/features/announcement.md",
+      "cn/docs/4.for-developers/api/streaming/channel/main.md",
+      "de/docs/1.about-misskey.md",
+      "de/docs/2.for-users/3.features/mfm.md",
+      "de/docs/2.for-users/3.features/share-form.md",
+      "de/docs/2.for-users/3.features/theme.md",
+      "de/docs/3.for-admin/install/guides/2.service.md",
+      "de/docs/4.for-developers/plugin/create-plugin.md",
+      "en/docs/2.for-users/3.features/webhook.md",
+      "en/docs/3.for-admin/install/resources/troubleshooting.md",
+      "en/docs/5.releases.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "es/docs/3.for-admin/features/managing-emojis.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "es/docs/9.misskey-and-misskey-servers.md",
+      "ko/docs/2.for-users/2.onboarding/2.get-started.md",
+      "ko/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/3.for-admin/features/search.md",
+      "ko/docs/3.for-admin/install/guides/2.service.md",
+      "ko/docs/4.for-developers/plugin/plugin-api-reference.md",
+      "ko/docs/5.releases.md",
+      "tw/docs/3.for-admin/install/guides/bash.md",
+      "tw/docs/8.mi-card.md"
+    ]
+  },
+  {
+    "feature": "heading:h4",
+    "sourceCount": 131,
+    "selected": [
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "de/docs/2.for-users/3.features/share-form.md",
+      "de/docs/2.for-users/3.features/theme.md",
+      "de/docs/4.for-developers/plugin/create-plugin.md",
+      "en/docs/5.releases.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "es/docs/9.misskey-and-misskey-servers.md",
+      "ko/docs/3.for-admin/features/search.md",
+      "ko/docs/3.for-admin/install/guides/manual.md",
+      "ko/docs/4.for-developers/plugin/plugin-api-reference.md",
+      "ko/docs/5.releases.md"
+    ]
+  },
+  {
+    "feature": "heading:h5",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/2.for-users/3.features/theme.md"
+    ]
+  },
+  {
+    "feature": "html-tag:a",
+    "sourceCount": 900,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "blog/2023-12-19-mac202319.md",
+      "blog/2024-12-31-2024recap.md",
+      "blog/2026-07-31-release.md",
+      "cn/docs/2.for-users/3.features/note.md",
+      "cn/docs/2.for-users/3.features/timeline.md",
+      "cn/docs/2.for-users/4.resources/faq.md",
+      "cn/docs/3.for-admin/features/announcement.md",
+      "cn/docs/3.for-admin/install/guides/docker.md",
+      "de/docs/1.about-misskey.md",
+      "de/docs/2.for-users/3.features/mfm.md",
+      "de/docs/2.for-users/3.features/share-form.md",
+      "de/docs/2.for-users/3.features/theme.md",
+      "de/docs/3.for-admin/install/guides/2.service.md",
+      "de/docs/4.for-developers/plugin/create-plugin.md",
+      "en/docs/2.for-users/3.features/webhook.md",
+      "en/docs/3.for-admin/install/resources/troubleshooting.md",
+      "en/docs/4.for-developers/api/token/50.app.md",
+      "en/docs/5.releases.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "id/docs/3.for-admin/install/guides/1.index.md",
+      "ko/docs/2.for-users/2.onboarding/2.get-started.md",
+      "ko/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/3.for-admin/features/search.md",
+      "ko/docs/3.for-admin/install/guides/2.service.md",
+      "ko/docs/3.for-admin/install/guides/manual.md",
+      "ko/docs/4.for-developers/plugin/plugin-api-reference.md",
+      "ko/docs/5.releases.md",
+      "tw/docs/3.for-admin/install/guides/bash.md",
+      "tw/docs/3.for-admin/install/resources/nginx.md",
+      "tw/docs/8.mi-card.md"
+    ]
+  },
+  {
+    "feature": "html-tag:b",
+    "sourceCount": 62,
+    "selected": [
+      "cn/docs/2.for-users/3.features/embed.md",
+      "cn/docs/2.for-users/4.resources/faq.md",
+      "en/docs/5.releases.md",
+      "es/docs/9.misskey-and-misskey-servers.md",
+      "ko/docs/5.releases.md"
+    ]
+  },
+  {
+    "feature": "html-tag:blockquote",
+    "sourceCount": 3,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md"
+    ]
+  },
+  {
+    "feature": "html-tag:br",
+    "sourceCount": 252,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "cn/docs/2.for-users/3.features/embed.md",
+      "cn/docs/2.for-users/4.resources/faq.md",
+      "cn/docs/3.for-admin/install/guides/docker.md",
+      "de/docs/1.about-misskey.md",
+      "de/docs/2.for-users/3.features/share-form.md",
+      "en/docs/3.for-admin/install/resources/troubleshooting.md",
+      "en/docs/4.for-developers/api/token/50.app.md",
+      "en/docs/5.releases.md",
+      "es/docs/3.for-admin/features/managing-emojis.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "ko/docs/3.for-admin/features/search.md",
+      "ko/docs/4.for-developers/plugin/plugin-api-reference.md",
+      "ko/docs/5.releases.md",
+      "tw/docs/3.for-admin/install/guides/bash.md",
+      "tw/docs/3.for-admin/install/resources/nginx.md"
+    ]
+  },
+  {
+    "feature": "html-tag:center",
+    "sourceCount": 1,
+    "selected": [
+      "es/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "html-tag:code",
+    "sourceCount": 576,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "blog/2023-12-19-mac202319.md",
+      "cn/docs/2.for-users/3.features/embed.md",
+      "cn/docs/2.for-users/4.resources/faq.md",
+      "cn/docs/3.for-admin/install/guides/docker.md",
+      "cn/docs/4.for-developers/api/streaming/channel/main.md",
+      "de/docs/2.for-users/3.features/mfm.md",
+      "de/docs/2.for-users/3.features/share-form.md",
+      "de/docs/2.for-users/3.features/theme.md",
+      "de/docs/4.for-developers/plugin/create-plugin.md",
+      "en/docs/2.for-users/3.features/webhook.md",
+      "en/docs/3.for-admin/install/resources/troubleshooting.md",
+      "en/docs/4.for-developers/api/token/50.app.md",
+      "en/docs/5.releases.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "es/docs/3.for-admin/features/cli.md",
+      "es/docs/3.for-admin/features/managing-emojis.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "ko/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/3.for-admin/features/search.md",
+      "ko/docs/3.for-admin/install/guides/manual.md",
+      "ko/docs/4.for-developers/plugin/plugin-api-reference.md",
+      "ko/docs/5.releases.md",
+      "tw/docs/3.for-admin/install/guides/bash.md",
+      "tw/docs/3.for-admin/install/resources/nginx.md"
+    ]
+  },
+  {
+    "feature": "html-tag:comando",
+    "sourceCount": 1,
+    "selected": [
+      "es/docs/3.for-admin/features/cli.md"
+    ]
+  },
+  {
+    "feature": "html-tag:del",
+    "sourceCount": 1,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md"
+    ]
+  },
+  {
+    "feature": "html-tag:em",
+    "sourceCount": 34,
+    "selected": [
+      "blog/2026-07-31-release.md",
+      "en/docs/3.for-admin/install/resources/troubleshooting.md",
+      "en/docs/5.releases.md",
+      "id/docs/3.for-admin/install/guides/1.index.md"
+    ]
+  },
+  {
+    "feature": "html-tag:emoji",
+    "sourceCount": 1,
+    "selected": [
+      "ko/docs/5.releases.md"
+    ]
+  },
+  {
+    "feature": "html-tag:figcaption",
+    "sourceCount": 1,
+    "selected": [
+      "blog/2023-12-19-mac202319.md"
+    ]
+  },
+  {
+    "feature": "html-tag:figure",
+    "sourceCount": 1,
+    "selected": [
+      "blog/2023-12-19-mac202319.md"
+    ]
+  },
+  {
+    "feature": "html-tag:h1",
+    "sourceCount": 1349,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "blog/2023-12-19-mac202319.md",
+      "blog/2024-12-31-2024recap.md",
+      "blog/2026-07-31-release.md",
+      "cn/docs/2.for-users/3.features/embed.md",
+      "cn/docs/2.for-users/3.features/note.md",
+      "cn/docs/2.for-users/3.features/timeline.md",
+      "cn/docs/2.for-users/4.resources/faq.md",
+      "cn/docs/3.for-admin/features/announcement.md",
+      "cn/docs/3.for-admin/install/guides/docker.md",
+      "cn/docs/4.for-developers/api/streaming/channel/main.md",
+      "de/docs/1.about-misskey.md",
+      "de/docs/2.for-users/3.features/mfm.md",
+      "de/docs/2.for-users/3.features/share-form.md",
+      "de/docs/2.for-users/3.features/theme.md",
+      "de/docs/2.for-users/4.resources/self-xss.md",
+      "de/docs/3.for-admin/install/guides/2.service.md",
+      "de/docs/4.for-developers/plugin/create-plugin.md",
+      "en/docs/2.for-users/3.features/webhook.md",
+      "en/docs/3.for-admin/install/resources/troubleshooting.md",
+      "en/docs/4.for-developers/api/token/50.app.md",
+      "en/docs/5.releases.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "es/docs/3.for-admin/features/cli.md",
+      "es/docs/3.for-admin/features/managing-emojis.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "es/docs/9.misskey-and-misskey-servers.md",
+      "id/docs/3.for-admin/install/guides/1.index.md",
+      "ko/docs/2.for-users/2.onboarding/2.get-started.md",
+      "ko/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/3.for-admin/features/search.md",
+      "ko/docs/3.for-admin/install/guides/2.service.md",
+      "ko/docs/3.for-admin/install/guides/manual.md",
+      "ko/docs/4.for-developers/api/permission.md",
+      "ko/docs/4.for-developers/plugin/plugin-api-reference.md",
+      "ko/docs/5.releases.md",
+      "th/docs/3.for-admin/features/1.index.md",
+      "tw/docs/3.for-admin/install/guides/bash.md",
+      "tw/docs/3.for-admin/install/resources/nginx.md",
+      "tw/docs/8.mi-card.md"
+    ]
+  },
+  {
+    "feature": "html-tag:h2",
+    "sourceCount": 899,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "blog/2023-12-19-mac202319.md",
+      "blog/2024-12-31-2024recap.md",
+      "blog/2026-07-31-release.md",
+      "cn/docs/2.for-users/3.features/embed.md",
+      "cn/docs/2.for-users/3.features/note.md",
+      "cn/docs/2.for-users/3.features/timeline.md",
+      "cn/docs/2.for-users/4.resources/faq.md",
+      "cn/docs/3.for-admin/features/announcement.md",
+      "cn/docs/3.for-admin/install/guides/docker.md",
+      "cn/docs/4.for-developers/api/streaming/channel/main.md",
+      "de/docs/1.about-misskey.md",
+      "de/docs/2.for-users/3.features/mfm.md",
+      "de/docs/2.for-users/3.features/share-form.md",
+      "de/docs/2.for-users/3.features/theme.md",
+      "de/docs/2.for-users/4.resources/self-xss.md",
+      "de/docs/3.for-admin/install/guides/2.service.md",
+      "de/docs/4.for-developers/plugin/create-plugin.md",
+      "en/docs/2.for-users/3.features/webhook.md",
+      "en/docs/3.for-admin/install/resources/troubleshooting.md",
+      "en/docs/4.for-developers/api/token/50.app.md",
+      "en/docs/5.releases.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "es/docs/3.for-admin/features/managing-emojis.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "es/docs/9.misskey-and-misskey-servers.md",
+      "id/docs/3.for-admin/install/guides/1.index.md",
+      "ko/docs/2.for-users/2.onboarding/2.get-started.md",
+      "ko/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/3.for-admin/features/search.md",
+      "ko/docs/3.for-admin/install/guides/2.service.md",
+      "ko/docs/3.for-admin/install/guides/manual.md",
+      "ko/docs/4.for-developers/plugin/plugin-api-reference.md",
+      "ko/docs/5.releases.md",
+      "tw/docs/3.for-admin/install/guides/bash.md",
+      "tw/docs/3.for-admin/install/resources/nginx.md",
+      "tw/docs/8.mi-card.md"
+    ]
+  },
+  {
+    "feature": "html-tag:h3",
+    "sourceCount": 448,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "blog/2024-12-31-2024recap.md",
+      "blog/2026-07-31-release.md",
+      "cn/docs/2.for-users/3.features/note.md",
+      "cn/docs/2.for-users/4.resources/faq.md",
+      "cn/docs/3.for-admin/features/announcement.md",
+      "cn/docs/4.for-developers/api/streaming/channel/main.md",
+      "de/docs/1.about-misskey.md",
+      "de/docs/2.for-users/3.features/mfm.md",
+      "de/docs/2.for-users/3.features/share-form.md",
+      "de/docs/2.for-users/3.features/theme.md",
+      "de/docs/3.for-admin/install/guides/2.service.md",
+      "de/docs/4.for-developers/plugin/create-plugin.md",
+      "en/docs/2.for-users/3.features/webhook.md",
+      "en/docs/3.for-admin/install/resources/troubleshooting.md",
+      "en/docs/5.releases.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "es/docs/3.for-admin/features/managing-emojis.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "es/docs/9.misskey-and-misskey-servers.md",
+      "ko/docs/2.for-users/2.onboarding/2.get-started.md",
+      "ko/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/3.for-admin/features/search.md",
+      "ko/docs/3.for-admin/install/guides/2.service.md",
+      "ko/docs/4.for-developers/plugin/plugin-api-reference.md",
+      "ko/docs/5.releases.md",
+      "tw/docs/3.for-admin/install/guides/bash.md",
+      "tw/docs/8.mi-card.md"
+    ]
+  },
+  {
+    "feature": "html-tag:h4",
+    "sourceCount": 131,
+    "selected": [
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "de/docs/2.for-users/3.features/share-form.md",
+      "de/docs/2.for-users/3.features/theme.md",
+      "de/docs/4.for-developers/plugin/create-plugin.md",
+      "en/docs/5.releases.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "es/docs/9.misskey-and-misskey-servers.md",
+      "ko/docs/3.for-admin/features/search.md",
+      "ko/docs/3.for-admin/install/guides/manual.md",
+      "ko/docs/4.for-developers/plugin/plugin-api-reference.md",
+      "ko/docs/5.releases.md"
+    ]
+  },
+  {
+    "feature": "html-tag:h5",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/2.for-users/3.features/theme.md"
+    ]
+  },
+  {
+    "feature": "html-tag:hr",
+    "sourceCount": 39,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "en/docs/3.for-admin/install/resources/troubleshooting.md"
+    ]
+  },
+  {
+    "feature": "html-tag:img",
+    "sourceCount": 87,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "blog/2023-12-19-mac202319.md",
+      "blog/2024-12-31-2024recap.md",
+      "blog/2026-07-31-release.md",
+      "cn/docs/2.for-users/3.features/embed.md",
+      "de/docs/1.about-misskey.md",
+      "de/docs/2.for-users/4.resources/self-xss.md",
+      "es/docs/9.misskey-and-misskey-servers.md"
+    ]
+  },
+  {
+    "feature": "html-tag:instance",
+    "sourceCount": 1,
+    "selected": [
+      "ko/docs/5.releases.md"
+    ]
+  },
+  {
+    "feature": "html-tag:kbd",
+    "sourceCount": 12,
+    "selected": [
+      "cn/docs/2.for-users/3.features/note.md"
+    ]
+  },
+  {
+    "feature": "html-tag:li",
+    "sourceCount": 611,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "blog/2023-12-19-mac202319.md",
+      "blog/2026-07-31-release.md",
+      "cn/docs/2.for-users/3.features/embed.md",
+      "cn/docs/3.for-admin/features/announcement.md",
+      "cn/docs/3.for-admin/install/guides/docker.md",
+      "de/docs/1.about-misskey.md",
+      "de/docs/2.for-users/3.features/mfm.md",
+      "de/docs/2.for-users/3.features/theme.md",
+      "de/docs/2.for-users/4.resources/self-xss.md",
+      "de/docs/3.for-admin/install/guides/2.service.md",
+      "en/docs/3.for-admin/install/resources/troubleshooting.md",
+      "en/docs/5.releases.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "es/docs/3.for-admin/features/cli.md",
+      "es/docs/3.for-admin/features/managing-emojis.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "ko/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/3.for-admin/features/search.md",
+      "ko/docs/3.for-admin/install/guides/2.service.md",
+      "ko/docs/3.for-admin/install/guides/manual.md",
+      "ko/docs/5.releases.md",
+      "tw/docs/3.for-admin/install/guides/bash.md",
+      "tw/docs/3.for-admin/install/resources/nginx.md",
+      "tw/docs/8.mi-card.md"
+    ]
+  },
+  {
+    "feature": "html-tag:ol",
+    "sourceCount": 110,
+    "selected": [
+      "cn/docs/3.for-admin/features/announcement.md",
+      "en/docs/3.for-admin/install/resources/troubleshooting.md",
+      "en/docs/5.releases.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "ko/docs/5.releases.md",
+      "tw/docs/3.for-admin/install/guides/bash.md",
+      "tw/docs/3.for-admin/install/resources/nginx.md"
+    ]
+  },
+  {
+    "feature": "html-tag:p",
+    "sourceCount": 1412,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "blog/2023-12-19-mac202319.md",
+      "blog/2024-12-31-2024recap.md",
+      "blog/2026-07-31-release.md",
+      "cn/docs/2.for-users/3.features/embed.md",
+      "cn/docs/2.for-users/3.features/note.md",
+      "cn/docs/2.for-users/3.features/timeline.md",
+      "cn/docs/2.for-users/4.resources/faq.md",
+      "cn/docs/3.for-admin/features/announcement.md",
+      "cn/docs/3.for-admin/install/guides/docker.md",
+      "cn/docs/4.for-developers/api/streaming/channel/main.md",
+      "de/docs/1.about-misskey.md",
+      "de/docs/2.for-users/3.features/mfm.md",
+      "de/docs/2.for-users/3.features/share-form.md",
+      "de/docs/2.for-users/3.features/theme.md",
+      "de/docs/2.for-users/4.resources/self-xss.md",
+      "de/docs/3.for-admin/install/guides/2.service.md",
+      "de/docs/4.for-developers/plugin/create-plugin.md",
+      "en/docs/2.for-users/3.features/webhook.md",
+      "en/docs/3.for-admin/install/resources/troubleshooting.md",
+      "en/docs/4.for-developers/api/token/50.app.md",
+      "en/docs/5.releases.md",
+      "es/contact-faq/6.mention-spam.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "es/docs/3.for-admin/features/cli.md",
+      "es/docs/3.for-admin/features/managing-emojis.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "es/docs/9.misskey-and-misskey-servers.md",
+      "id/docs/3.for-admin/install/guides/1.index.md",
+      "ko/docs/2.for-users/2.onboarding/2.get-started.md",
+      "ko/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/3.for-admin/features/search.md",
+      "ko/docs/3.for-admin/install/guides/2.service.md",
+      "ko/docs/3.for-admin/install/guides/manual.md",
+      "ko/docs/4.for-developers/plugin/plugin-api-reference.md",
+      "ko/docs/5.releases.md",
+      "th/docs/3.for-admin/features/1.index.md",
+      "tw/docs/3.for-admin/install/guides/bash.md",
+      "tw/docs/3.for-admin/install/resources/nginx.md",
+      "tw/docs/8.mi-card.md"
+    ]
+  },
+  {
+    "feature": "html-tag:pre",
+    "sourceCount": 278,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "blog/2023-12-19-mac202319.md",
+      "cn/docs/2.for-users/3.features/embed.md",
+      "cn/docs/3.for-admin/install/guides/docker.md",
+      "de/docs/2.for-users/3.features/mfm.md",
+      "de/docs/2.for-users/3.features/theme.md",
+      "de/docs/4.for-developers/plugin/create-plugin.md",
+      "en/docs/3.for-admin/install/resources/troubleshooting.md",
+      "en/docs/4.for-developers/api/token/50.app.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "es/docs/3.for-admin/features/managing-emojis.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "ko/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/3.for-admin/features/search.md",
+      "ko/docs/3.for-admin/install/guides/manual.md",
+      "ko/docs/4.for-developers/plugin/plugin-api-reference.md",
+      "tw/docs/3.for-admin/install/guides/bash.md",
+      "tw/docs/3.for-admin/install/resources/nginx.md"
+    ]
+  },
+  {
+    "feature": "html-tag:rt",
+    "sourceCount": 1,
+    "selected": [
+      "blog/2023-12-03-inside-misskey-hub-next.md"
+    ]
+  },
+  {
+    "feature": "html-tag:ruby",
+    "sourceCount": 1,
+    "selected": [
+      "blog/2023-12-03-inside-misskey-hub-next.md"
+    ]
+  },
+  {
+    "feature": "html-tag:s",
+    "sourceCount": 13,
+    "selected": [
+      "en/docs/5.releases.md",
+      "ko/docs/5.releases.md"
+    ]
+  },
+  {
+    "feature": "html-tag:section",
+    "sourceCount": 13,
+    "selected": [
+      "tw/docs/3.for-admin/install/resources/nginx.md"
+    ]
+  },
+  {
+    "feature": "html-tag:small",
+    "sourceCount": 19,
+    "selected": [
+      "en/docs/3.for-admin/install/resources/troubleshooting.md"
+    ]
+  },
+  {
+    "feature": "html-tag:span",
+    "sourceCount": 274,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "blog/2023-12-19-mac202319.md",
+      "cn/docs/2.for-users/3.features/embed.md",
+      "cn/docs/3.for-admin/install/guides/docker.md",
+      "de/docs/2.for-users/3.features/mfm.md",
+      "de/docs/2.for-users/3.features/share-form.md",
+      "de/docs/2.for-users/3.features/theme.md",
+      "de/docs/4.for-developers/plugin/create-plugin.md",
+      "en/docs/3.for-admin/install/resources/troubleshooting.md",
+      "en/docs/4.for-developers/api/token/50.app.md",
+      "en/docs/5.releases.md",
+      "es/docs/3.for-admin/features/managing-emojis.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "es/docs/9.misskey-and-misskey-servers.md",
+      "ko/docs/3.for-admin/features/search.md",
+      "ko/docs/3.for-admin/install/guides/manual.md",
+      "ko/docs/4.for-developers/plugin/plugin-api-reference.md",
+      "ko/docs/5.releases.md",
+      "tw/docs/3.for-admin/install/guides/bash.md",
+      "tw/docs/3.for-admin/install/resources/nginx.md"
+    ]
+  },
+  {
+    "feature": "html-tag:strong",
+    "sourceCount": 463,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "blog/2026-07-31-release.md",
+      "cn/docs/2.for-users/4.resources/faq.md",
+      "cn/docs/3.for-admin/features/announcement.md",
+      "de/docs/2.for-users/3.features/share-form.md",
+      "de/docs/2.for-users/4.resources/self-xss.md",
+      "en/docs/3.for-admin/install/resources/troubleshooting.md",
+      "en/docs/5.releases.md",
+      "es/contact-faq/6.mention-spam.md",
+      "es/docs/3.for-admin/features/managing-emojis.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "ko/docs/3.for-admin/install/guides/manual.md",
+      "ko/docs/4.for-developers/plugin/plugin-api-reference.md",
+      "ko/docs/5.releases.md",
+      "tw/docs/3.for-admin/install/guides/bash.md",
+      "tw/docs/8.mi-card.md"
+    ]
+  },
+  {
+    "feature": "html-tag:style",
+    "sourceCount": 238,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "blog/2023-12-19-mac202319.md",
+      "cn/docs/2.for-users/3.features/embed.md",
+      "cn/docs/3.for-admin/install/guides/docker.md",
+      "de/docs/2.for-users/3.features/theme.md",
+      "de/docs/4.for-developers/plugin/create-plugin.md",
+      "en/docs/3.for-admin/install/resources/troubleshooting.md",
+      "en/docs/4.for-developers/api/token/50.app.md",
+      "es/docs/3.for-admin/features/managing-emojis.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "ko/docs/3.for-admin/features/search.md",
+      "ko/docs/3.for-admin/install/guides/manual.md",
+      "ko/docs/4.for-developers/plugin/plugin-api-reference.md",
+      "tw/docs/3.for-admin/install/guides/bash.md",
+      "tw/docs/3.for-admin/install/resources/nginx.md"
+    ]
+  },
+  {
+    "feature": "html-tag:sup",
+    "sourceCount": 13,
+    "selected": [
+      "tw/docs/3.for-admin/install/resources/nginx.md"
+    ]
+  },
+  {
+    "feature": "html-tag:table",
+    "sourceCount": 91,
+    "selected": [
+      "cn/docs/2.for-users/3.features/embed.md",
+      "cn/docs/2.for-users/3.features/note.md",
+      "cn/docs/2.for-users/3.features/timeline.md",
+      "de/docs/2.for-users/3.features/share-form.md"
+    ]
+  },
+  {
+    "feature": "html-tag:tbody",
+    "sourceCount": 91,
+    "selected": [
+      "cn/docs/2.for-users/3.features/embed.md",
+      "cn/docs/2.for-users/3.features/note.md",
+      "cn/docs/2.for-users/3.features/timeline.md",
+      "de/docs/2.for-users/3.features/share-form.md"
+    ]
+  },
+  {
+    "feature": "html-tag:td",
+    "sourceCount": 91,
+    "selected": [
+      "cn/docs/2.for-users/3.features/embed.md",
+      "cn/docs/2.for-users/3.features/note.md",
+      "cn/docs/2.for-users/3.features/timeline.md",
+      "de/docs/2.for-users/3.features/share-form.md"
+    ]
+  },
+  {
+    "feature": "html-tag:th",
+    "sourceCount": 91,
+    "selected": [
+      "cn/docs/2.for-users/3.features/embed.md",
+      "cn/docs/2.for-users/3.features/note.md",
+      "cn/docs/2.for-users/3.features/timeline.md",
+      "de/docs/2.for-users/3.features/share-form.md"
+    ]
+  },
+  {
+    "feature": "html-tag:thead",
+    "sourceCount": 52,
+    "selected": [
+      "cn/docs/2.for-users/3.features/timeline.md",
+      "de/docs/2.for-users/3.features/share-form.md"
+    ]
+  },
+  {
+    "feature": "html-tag:tr",
+    "sourceCount": 91,
+    "selected": [
+      "cn/docs/2.for-users/3.features/embed.md",
+      "cn/docs/2.for-users/3.features/note.md",
+      "cn/docs/2.for-users/3.features/timeline.md",
+      "de/docs/2.for-users/3.features/share-form.md"
+    ]
+  },
+  {
+    "feature": "html-tag:u",
+    "sourceCount": 37,
+    "selected": [
+      "de/docs/2.for-users/4.resources/self-xss.md",
+      "es/contact-faq/6.mention-spam.md",
+      "ko/docs/3.for-admin/install/guides/2.service.md"
+    ]
+  },
+  {
+    "feature": "html-tag:ul",
+    "sourceCount": 597,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "blog/2023-12-19-mac202319.md",
+      "blog/2026-07-31-release.md",
+      "cn/docs/2.for-users/3.features/embed.md",
+      "cn/docs/3.for-admin/features/announcement.md",
+      "cn/docs/3.for-admin/install/guides/docker.md",
+      "de/docs/1.about-misskey.md",
+      "de/docs/2.for-users/3.features/mfm.md",
+      "de/docs/2.for-users/3.features/theme.md",
+      "de/docs/2.for-users/4.resources/self-xss.md",
+      "de/docs/3.for-admin/install/guides/2.service.md",
+      "en/docs/3.for-admin/install/resources/troubleshooting.md",
+      "en/docs/5.releases.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "es/docs/3.for-admin/features/cli.md",
+      "es/docs/3.for-admin/features/managing-emojis.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "ko/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/3.for-admin/features/search.md",
+      "ko/docs/3.for-admin/install/guides/2.service.md",
+      "ko/docs/3.for-admin/install/guides/manual.md",
+      "ko/docs/5.releases.md",
+      "tw/docs/3.for-admin/install/guides/bash.md",
+      "tw/docs/3.for-admin/install/resources/nginx.md",
+      "tw/docs/8.mi-card.md"
+    ]
+  },
+  {
+    "feature": "html-tag:video",
+    "sourceCount": 14,
+    "selected": [
+      "tw/docs/8.mi-card.md"
+    ]
+  },
+  {
+    "feature": "html:comment",
+    "sourceCount": 26,
+    "selected": [
+      "de/docs/1.about-misskey.md"
+    ]
+  },
+  {
+    "feature": "image-format:jpg",
+    "sourceCount": 2,
+    "selected": [
+      "blog/2024-12-31-2024recap.md"
+    ]
+  },
+  {
+    "feature": "image-format:png",
+    "sourceCount": 86,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "blog/2023-12-19-mac202319.md",
+      "blog/2026-07-31-release.md",
+      "cn/docs/2.for-users/3.features/embed.md",
+      "de/docs/1.about-misskey.md",
+      "de/docs/2.for-users/4.resources/self-xss.md",
+      "es/docs/9.misskey-and-misskey-servers.md"
+    ]
+  },
+  {
+    "feature": "image-format:webp",
+    "sourceCount": 3,
+    "selected": [
+      "blog/2023-12-03-inside-misskey-hub-next.md"
+    ]
+  },
+  {
+    "feature": "image-target:external",
+    "sourceCount": 4,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "blog/2023-12-19-mac202319.md",
+      "blog/2024-12-31-2024recap.md"
+    ]
+  },
+  {
+    "feature": "image-target:root-relative",
+    "sourceCount": 85,
+    "selected": [
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "blog/2024-12-31-2024recap.md",
+      "blog/2026-07-31-release.md",
+      "cn/docs/2.for-users/3.features/embed.md",
+      "de/docs/1.about-misskey.md",
+      "de/docs/2.for-users/4.resources/self-xss.md",
+      "es/docs/9.misskey-and-misskey-servers.md"
+    ]
+  },
+  {
+    "feature": "link-target:external",
+    "sourceCount": 460,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "blog/2023-12-19-mac202319.md",
+      "blog/2024-12-31-2024recap.md",
+      "blog/2026-07-31-release.md",
+      "cn/docs/2.for-users/4.resources/faq.md",
+      "cn/docs/3.for-admin/install/guides/docker.md",
+      "de/docs/1.about-misskey.md",
+      "de/docs/2.for-users/3.features/mfm.md",
+      "de/docs/2.for-users/3.features/theme.md",
+      "de/docs/3.for-admin/install/guides/2.service.md",
+      "en/docs/3.for-admin/install/resources/troubleshooting.md",
+      "en/docs/5.releases.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "id/docs/3.for-admin/install/guides/1.index.md",
+      "ko/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/3.for-admin/features/search.md",
+      "ko/docs/3.for-admin/install/guides/2.service.md",
+      "ko/docs/3.for-admin/install/guides/manual.md",
+      "ko/docs/4.for-developers/plugin/plugin-api-reference.md",
+      "ko/docs/5.releases.md",
+      "tw/docs/3.for-admin/install/guides/bash.md",
+      "tw/docs/3.for-admin/install/resources/nginx.md",
+      "tw/docs/8.mi-card.md"
+    ]
+  },
+  {
+    "feature": "link-target:fragment",
+    "sourceCount": 48,
+    "selected": [
+      "cn/docs/2.for-users/4.resources/faq.md",
+      "en/docs/3.for-admin/install/resources/troubleshooting.md",
+      "tw/docs/3.for-admin/install/guides/bash.md",
+      "tw/docs/8.mi-card.md"
+    ]
+  },
+  {
+    "feature": "link-target:protocol:mailto",
+    "sourceCount": 16,
+    "selected": [
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md"
+    ]
+  },
+  {
+    "feature": "link-target:protocol:x-mi-web",
+    "sourceCount": 181,
+    "selected": [
+      "cn/docs/3.for-admin/features/announcement.md",
+      "de/docs/2.for-users/3.features/theme.md",
+      "en/docs/2.for-users/3.features/webhook.md"
+    ]
+  },
+  {
+    "feature": "link-target:relative",
+    "sourceCount": 299,
+    "selected": [
+      "cn/docs/2.for-users/3.features/note.md",
+      "cn/docs/2.for-users/4.resources/faq.md",
+      "de/docs/1.about-misskey.md",
+      "de/docs/2.for-users/3.features/mfm.md",
+      "de/docs/2.for-users/3.features/share-form.md",
+      "de/docs/2.for-users/3.features/theme.md",
+      "de/docs/3.for-admin/install/guides/2.service.md",
+      "de/docs/4.for-developers/plugin/create-plugin.md",
+      "en/docs/3.for-admin/install/resources/troubleshooting.md",
+      "en/docs/4.for-developers/api/token/50.app.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "ko/docs/2.for-users/3.features/mfm.md",
+      "tw/docs/3.for-admin/install/guides/bash.md"
+    ]
+  },
+  {
+    "feature": "link-target:root-relative",
+    "sourceCount": 306,
+    "selected": [
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "blog/2023-12-19-mac202319.md",
+      "blog/2024-12-31-2024recap.md",
+      "blog/2026-07-31-release.md",
+      "cn/docs/2.for-users/3.features/timeline.md",
+      "cn/docs/2.for-users/4.resources/faq.md",
+      "de/docs/1.about-misskey.md",
+      "de/docs/2.for-users/3.features/share-form.md",
+      "de/docs/4.for-developers/plugin/create-plugin.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "id/docs/3.for-admin/install/guides/1.index.md",
+      "ko/docs/2.for-users/2.onboarding/2.get-started.md",
+      "ko/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/4.for-developers/plugin/plugin-api-reference.md",
+      "tw/docs/8.mi-card.md"
+    ]
+  },
+  {
+    "feature": "link:markdown-rewrite",
+    "sourceCount": 172,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "cn/docs/3.for-admin/install/guides/docker.md",
+      "de/docs/1.about-misskey.md",
+      "de/docs/2.for-users/3.features/mfm.md",
+      "de/docs/4.for-developers/plugin/create-plugin.md",
+      "en/docs/4.for-developers/api/token/50.app.md",
+      "en/docs/5.releases.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/3.for-admin/install/guides/manual.md",
+      "ko/docs/5.releases.md",
+      "tw/docs/3.for-admin/install/guides/bash.md"
+    ]
+  },
+  {
+    "feature": "list:loose",
+    "sourceCount": 13,
+    "selected": [
+      "ko/docs/3.for-admin/features/search.md"
+    ]
+  },
+  {
+    "feature": "list:nested",
+    "sourceCount": 158,
+    "selected": [
+      "blog/2023-12-19-mac202319.md",
+      "cn/docs/3.for-admin/features/announcement.md",
+      "de/docs/2.for-users/3.features/theme.md",
+      "en/docs/3.for-admin/install/resources/troubleshooting.md",
+      "en/docs/5.releases.md",
+      "es/docs/3.for-admin/features/managing-emojis.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "ko/docs/3.for-admin/features/search.md",
+      "ko/docs/5.releases.md",
+      "tw/docs/3.for-admin/install/resources/nginx.md"
+    ]
+  },
+  {
+    "feature": "list:non-one-start",
+    "sourceCount": 18,
+    "selected": [
+      "cn/docs/3.for-admin/features/announcement.md"
+    ]
+  },
+  {
+    "feature": "list:ordered",
+    "sourceCount": 110,
+    "selected": [
+      "cn/docs/3.for-admin/features/announcement.md",
+      "en/docs/3.for-admin/install/resources/troubleshooting.md",
+      "en/docs/5.releases.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "ko/docs/5.releases.md",
+      "tw/docs/3.for-admin/install/guides/bash.md",
+      "tw/docs/3.for-admin/install/resources/nginx.md"
+    ]
+  },
+  {
+    "feature": "list:tight",
+    "sourceCount": 611,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "blog/2023-12-19-mac202319.md",
+      "blog/2026-07-31-release.md",
+      "cn/docs/2.for-users/3.features/embed.md",
+      "cn/docs/3.for-admin/features/announcement.md",
+      "cn/docs/3.for-admin/install/guides/docker.md",
+      "de/docs/1.about-misskey.md",
+      "de/docs/2.for-users/3.features/mfm.md",
+      "de/docs/2.for-users/3.features/theme.md",
+      "de/docs/2.for-users/4.resources/self-xss.md",
+      "de/docs/3.for-admin/install/guides/2.service.md",
+      "en/docs/3.for-admin/install/resources/troubleshooting.md",
+      "en/docs/5.releases.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "es/docs/3.for-admin/features/cli.md",
+      "es/docs/3.for-admin/features/managing-emojis.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "ko/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/3.for-admin/features/search.md",
+      "ko/docs/3.for-admin/install/guides/2.service.md",
+      "ko/docs/3.for-admin/install/guides/manual.md",
+      "ko/docs/5.releases.md",
+      "tw/docs/3.for-admin/install/guides/bash.md",
+      "tw/docs/3.for-admin/install/resources/nginx.md",
+      "tw/docs/8.mi-card.md"
+    ]
+  },
+  {
+    "feature": "list:unordered",
+    "sourceCount": 597,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "blog/2023-12-19-mac202319.md",
+      "blog/2026-07-31-release.md",
+      "cn/docs/2.for-users/3.features/embed.md",
+      "cn/docs/3.for-admin/features/announcement.md",
+      "cn/docs/3.for-admin/install/guides/docker.md",
+      "de/docs/1.about-misskey.md",
+      "de/docs/2.for-users/3.features/mfm.md",
+      "de/docs/2.for-users/3.features/theme.md",
+      "de/docs/2.for-users/4.resources/self-xss.md",
+      "de/docs/3.for-admin/install/guides/2.service.md",
+      "en/docs/3.for-admin/install/resources/troubleshooting.md",
+      "en/docs/5.releases.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "es/docs/3.for-admin/features/cli.md",
+      "es/docs/3.for-admin/features/managing-emojis.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "ko/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/3.for-admin/features/search.md",
+      "ko/docs/3.for-admin/install/guides/2.service.md",
+      "ko/docs/3.for-admin/install/guides/manual.md",
+      "ko/docs/5.releases.md",
+      "tw/docs/3.for-admin/install/guides/bash.md",
+      "tw/docs/3.for-admin/install/resources/nginx.md",
+      "tw/docs/8.mi-card.md"
+    ]
+  },
+  {
+    "feature": "markdown:blockquote",
+    "sourceCount": 3,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md"
+    ]
+  },
+  {
+    "feature": "markdown:break",
+    "sourceCount": 204,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "cn/docs/3.for-admin/install/guides/docker.md",
+      "de/docs/1.about-misskey.md",
+      "de/docs/2.for-users/3.features/share-form.md",
+      "en/docs/3.for-admin/install/resources/troubleshooting.md",
+      "en/docs/4.for-developers/api/token/50.app.md",
+      "en/docs/5.releases.md",
+      "es/docs/3.for-admin/features/managing-emojis.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "ko/docs/3.for-admin/features/search.md",
+      "ko/docs/4.for-developers/plugin/plugin-api-reference.md",
+      "ko/docs/5.releases.md",
+      "tw/docs/3.for-admin/install/guides/bash.md",
+      "tw/docs/3.for-admin/install/resources/nginx.md"
+    ]
+  },
+  {
+    "feature": "markdown:code",
+    "sourceCount": 278,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "blog/2023-12-19-mac202319.md",
+      "cn/docs/2.for-users/3.features/embed.md",
+      "cn/docs/3.for-admin/install/guides/docker.md",
+      "de/docs/2.for-users/3.features/mfm.md",
+      "de/docs/2.for-users/3.features/theme.md",
+      "de/docs/4.for-developers/plugin/create-plugin.md",
+      "en/docs/3.for-admin/install/resources/troubleshooting.md",
+      "en/docs/4.for-developers/api/token/50.app.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "es/docs/3.for-admin/features/managing-emojis.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "ko/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/3.for-admin/features/search.md",
+      "ko/docs/3.for-admin/install/guides/manual.md",
+      "ko/docs/4.for-developers/plugin/plugin-api-reference.md",
+      "tw/docs/3.for-admin/install/guides/bash.md",
+      "tw/docs/3.for-admin/install/resources/nginx.md"
+    ]
+  },
+  {
+    "feature": "markdown:containerComponent",
+    "sourceCount": 674,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "blog/2023-12-19-mac202319.md",
+      "blog/2024-12-31-2024recap.md",
+      "cn/docs/2.for-users/3.features/embed.md",
+      "cn/docs/2.for-users/3.features/note.md",
+      "cn/docs/3.for-admin/features/announcement.md",
+      "cn/docs/3.for-admin/install/guides/docker.md",
+      "de/docs/1.about-misskey.md",
+      "de/docs/2.for-users/3.features/mfm.md",
+      "de/docs/2.for-users/3.features/share-form.md",
+      "de/docs/3.for-admin/install/guides/2.service.md",
+      "de/docs/4.for-developers/plugin/create-plugin.md",
+      "en/docs/2.for-users/3.features/webhook.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "es/docs/3.for-admin/features/managing-emojis.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "es/docs/9.misskey-and-misskey-servers.md",
+      "id/docs/3.for-admin/install/guides/1.index.md",
+      "ko/docs/2.for-users/2.onboarding/2.get-started.md",
+      "ko/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/3.for-admin/features/search.md",
+      "ko/docs/3.for-admin/install/guides/2.service.md",
+      "ko/docs/3.for-admin/install/guides/manual.md",
+      "ko/docs/4.for-developers/api/permission.md",
+      "ko/docs/4.for-developers/plugin/plugin-api-reference.md",
+      "tw/docs/3.for-admin/install/guides/bash.md",
+      "tw/docs/8.mi-card.md"
+    ]
+  },
+  {
+    "feature": "markdown:definition",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/2.for-users/3.features/theme.md"
+    ]
+  },
+  {
+    "feature": "markdown:delete",
+    "sourceCount": 1,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md"
+    ]
+  },
+  {
+    "feature": "markdown:emoji-shortcode",
+    "sourceCount": 15,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "ko/docs/5.releases.md"
+    ]
+  },
+  {
+    "feature": "markdown:emphasis",
+    "sourceCount": 34,
+    "selected": [
+      "blog/2026-07-31-release.md",
+      "en/docs/3.for-admin/install/resources/troubleshooting.md",
+      "en/docs/5.releases.md",
+      "id/docs/3.for-admin/install/guides/1.index.md"
+    ]
+  },
+  {
+    "feature": "markdown:footnoteDefinition",
+    "sourceCount": 13,
+    "selected": [
+      "tw/docs/3.for-admin/install/resources/nginx.md"
+    ]
+  },
+  {
+    "feature": "markdown:heading",
+    "sourceCount": 1349,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "blog/2023-12-19-mac202319.md",
+      "blog/2024-12-31-2024recap.md",
+      "blog/2026-07-31-release.md",
+      "cn/docs/2.for-users/3.features/embed.md",
+      "cn/docs/2.for-users/3.features/note.md",
+      "cn/docs/2.for-users/3.features/timeline.md",
+      "cn/docs/2.for-users/4.resources/faq.md",
+      "cn/docs/3.for-admin/features/announcement.md",
+      "cn/docs/3.for-admin/install/guides/docker.md",
+      "cn/docs/4.for-developers/api/streaming/channel/main.md",
+      "de/docs/1.about-misskey.md",
+      "de/docs/2.for-users/3.features/mfm.md",
+      "de/docs/2.for-users/3.features/share-form.md",
+      "de/docs/2.for-users/3.features/theme.md",
+      "de/docs/2.for-users/4.resources/self-xss.md",
+      "de/docs/3.for-admin/install/guides/2.service.md",
+      "de/docs/4.for-developers/plugin/create-plugin.md",
+      "en/docs/2.for-users/3.features/webhook.md",
+      "en/docs/3.for-admin/install/resources/troubleshooting.md",
+      "en/docs/4.for-developers/api/token/50.app.md",
+      "en/docs/5.releases.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "es/docs/3.for-admin/features/cli.md",
+      "es/docs/3.for-admin/features/managing-emojis.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "es/docs/9.misskey-and-misskey-servers.md",
+      "id/docs/3.for-admin/install/guides/1.index.md",
+      "ko/docs/2.for-users/2.onboarding/2.get-started.md",
+      "ko/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/3.for-admin/features/search.md",
+      "ko/docs/3.for-admin/install/guides/2.service.md",
+      "ko/docs/3.for-admin/install/guides/manual.md",
+      "ko/docs/4.for-developers/api/permission.md",
+      "ko/docs/4.for-developers/plugin/plugin-api-reference.md",
+      "ko/docs/5.releases.md",
+      "th/docs/3.for-admin/features/1.index.md",
+      "tw/docs/3.for-admin/install/guides/bash.md",
+      "tw/docs/3.for-admin/install/resources/nginx.md",
+      "tw/docs/8.mi-card.md"
+    ]
+  },
+  {
+    "feature": "markdown:html",
+    "sourceCount": 448,
+    "selected": [
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "blog/2023-12-19-mac202319.md",
+      "cn/docs/2.for-users/3.features/embed.md",
+      "cn/docs/2.for-users/3.features/note.md",
+      "cn/docs/2.for-users/3.features/timeline.md",
+      "cn/docs/2.for-users/4.resources/faq.md",
+      "cn/docs/4.for-developers/api/streaming/channel/main.md",
+      "de/docs/1.about-misskey.md",
+      "de/docs/2.for-users/3.features/mfm.md",
+      "de/docs/2.for-users/3.features/share-form.md",
+      "de/docs/2.for-users/3.features/theme.md",
+      "de/docs/2.for-users/4.resources/self-xss.md",
+      "en/docs/2.for-users/3.features/webhook.md",
+      "en/docs/3.for-admin/install/resources/troubleshooting.md",
+      "en/docs/5.releases.md",
+      "es/contact-faq/6.mention-spam.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "es/docs/3.for-admin/features/cli.md",
+      "es/docs/9.misskey-and-misskey-servers.md",
+      "id/docs/3.for-admin/install/guides/1.index.md",
+      "ko/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/3.for-admin/install/guides/2.service.md",
+      "ko/docs/4.for-developers/api/permission.md",
+      "ko/docs/5.releases.md",
+      "th/docs/3.for-admin/features/1.index.md",
+      "tw/docs/8.mi-card.md"
+    ]
+  },
+  {
+    "feature": "markdown:image",
+    "sourceCount": 87,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "blog/2023-12-19-mac202319.md",
+      "blog/2024-12-31-2024recap.md",
+      "blog/2026-07-31-release.md",
+      "cn/docs/2.for-users/3.features/embed.md",
+      "de/docs/1.about-misskey.md",
+      "de/docs/2.for-users/4.resources/self-xss.md",
+      "es/docs/9.misskey-and-misskey-servers.md"
+    ]
+  },
+  {
+    "feature": "markdown:inlineCode",
+    "sourceCount": 571,
+    "selected": [
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "cn/docs/2.for-users/3.features/embed.md",
+      "cn/docs/2.for-users/4.resources/faq.md",
+      "cn/docs/4.for-developers/api/streaming/channel/main.md",
+      "de/docs/2.for-users/3.features/mfm.md",
+      "de/docs/2.for-users/3.features/share-form.md",
+      "de/docs/2.for-users/3.features/theme.md",
+      "de/docs/4.for-developers/plugin/create-plugin.md",
+      "en/docs/2.for-users/3.features/webhook.md",
+      "en/docs/3.for-admin/install/resources/troubleshooting.md",
+      "en/docs/4.for-developers/api/token/50.app.md",
+      "en/docs/5.releases.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "es/docs/3.for-admin/features/cli.md",
+      "es/docs/3.for-admin/features/managing-emojis.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "ko/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/3.for-admin/features/search.md",
+      "ko/docs/3.for-admin/install/guides/manual.md",
+      "ko/docs/4.for-developers/plugin/plugin-api-reference.md",
+      "ko/docs/5.releases.md",
+      "tw/docs/3.for-admin/install/guides/bash.md",
+      "tw/docs/3.for-admin/install/resources/nginx.md"
+    ]
+  },
+  {
+    "feature": "markdown:link",
+    "sourceCount": 900,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "blog/2023-12-19-mac202319.md",
+      "blog/2024-12-31-2024recap.md",
+      "blog/2026-07-31-release.md",
+      "cn/docs/2.for-users/3.features/note.md",
+      "cn/docs/2.for-users/3.features/timeline.md",
+      "cn/docs/2.for-users/4.resources/faq.md",
+      "cn/docs/3.for-admin/features/announcement.md",
+      "cn/docs/3.for-admin/install/guides/docker.md",
+      "de/docs/1.about-misskey.md",
+      "de/docs/2.for-users/3.features/mfm.md",
+      "de/docs/2.for-users/3.features/share-form.md",
+      "de/docs/2.for-users/3.features/theme.md",
+      "de/docs/3.for-admin/install/guides/2.service.md",
+      "de/docs/4.for-developers/plugin/create-plugin.md",
+      "en/docs/2.for-users/3.features/webhook.md",
+      "en/docs/3.for-admin/install/resources/troubleshooting.md",
+      "en/docs/4.for-developers/api/token/50.app.md",
+      "en/docs/5.releases.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "id/docs/3.for-admin/install/guides/1.index.md",
+      "ko/docs/2.for-users/2.onboarding/2.get-started.md",
+      "ko/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/3.for-admin/features/search.md",
+      "ko/docs/3.for-admin/install/guides/2.service.md",
+      "ko/docs/3.for-admin/install/guides/manual.md",
+      "ko/docs/4.for-developers/plugin/plugin-api-reference.md",
+      "ko/docs/5.releases.md",
+      "tw/docs/3.for-admin/install/guides/bash.md",
+      "tw/docs/3.for-admin/install/resources/nginx.md",
+      "tw/docs/8.mi-card.md"
+    ]
+  },
+  {
+    "feature": "markdown:linkReference",
+    "sourceCount": 12,
+    "selected": [
+      "de/docs/2.for-users/3.features/theme.md"
+    ]
+  },
+  {
+    "feature": "markdown:list",
+    "sourceCount": 611,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "blog/2023-12-19-mac202319.md",
+      "blog/2026-07-31-release.md",
+      "cn/docs/2.for-users/3.features/embed.md",
+      "cn/docs/3.for-admin/features/announcement.md",
+      "cn/docs/3.for-admin/install/guides/docker.md",
+      "de/docs/1.about-misskey.md",
+      "de/docs/2.for-users/3.features/mfm.md",
+      "de/docs/2.for-users/3.features/theme.md",
+      "de/docs/2.for-users/4.resources/self-xss.md",
+      "de/docs/3.for-admin/install/guides/2.service.md",
+      "en/docs/3.for-admin/install/resources/troubleshooting.md",
+      "en/docs/5.releases.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "es/docs/3.for-admin/features/cli.md",
+      "es/docs/3.for-admin/features/managing-emojis.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "ko/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/3.for-admin/features/search.md",
+      "ko/docs/3.for-admin/install/guides/2.service.md",
+      "ko/docs/3.for-admin/install/guides/manual.md",
+      "ko/docs/5.releases.md",
+      "tw/docs/3.for-admin/install/guides/bash.md",
+      "tw/docs/3.for-admin/install/resources/nginx.md",
+      "tw/docs/8.mi-card.md"
+    ]
+  },
+  {
+    "feature": "markdown:listItem",
+    "sourceCount": 611,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "blog/2023-12-19-mac202319.md",
+      "blog/2026-07-31-release.md",
+      "cn/docs/2.for-users/3.features/embed.md",
+      "cn/docs/3.for-admin/features/announcement.md",
+      "cn/docs/3.for-admin/install/guides/docker.md",
+      "de/docs/1.about-misskey.md",
+      "de/docs/2.for-users/3.features/mfm.md",
+      "de/docs/2.for-users/3.features/theme.md",
+      "de/docs/2.for-users/4.resources/self-xss.md",
+      "de/docs/3.for-admin/install/guides/2.service.md",
+      "en/docs/3.for-admin/install/resources/troubleshooting.md",
+      "en/docs/5.releases.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "es/docs/3.for-admin/features/cli.md",
+      "es/docs/3.for-admin/features/managing-emojis.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "ko/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/3.for-admin/features/search.md",
+      "ko/docs/3.for-admin/install/guides/2.service.md",
+      "ko/docs/3.for-admin/install/guides/manual.md",
+      "ko/docs/5.releases.md",
+      "tw/docs/3.for-admin/install/guides/bash.md",
+      "tw/docs/3.for-admin/install/resources/nginx.md",
+      "tw/docs/8.mi-card.md"
+    ]
+  },
+  {
+    "feature": "markdown:paragraph",
+    "sourceCount": 1427,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "blog/2023-12-19-mac202319.md",
+      "blog/2024-12-31-2024recap.md",
+      "blog/2026-07-31-release.md",
+      "cn/docs/2.for-users/3.features/embed.md",
+      "cn/docs/2.for-users/3.features/note.md",
+      "cn/docs/2.for-users/3.features/timeline.md",
+      "cn/docs/2.for-users/4.resources/faq.md",
+      "cn/docs/3.for-admin/features/announcement.md",
+      "cn/docs/3.for-admin/install/guides/docker.md",
+      "cn/docs/4.for-developers/api/streaming/channel/main.md",
+      "de/docs/1.about-misskey.md",
+      "de/docs/2.for-users/3.features/mfm.md",
+      "de/docs/2.for-users/3.features/share-form.md",
+      "de/docs/2.for-users/3.features/theme.md",
+      "de/docs/2.for-users/4.resources/self-xss.md",
+      "de/docs/3.for-admin/install/guides/2.service.md",
+      "de/docs/4.for-developers/plugin/create-plugin.md",
+      "en/docs/2.for-users/3.features/webhook.md",
+      "en/docs/3.for-admin/install/resources/troubleshooting.md",
+      "en/docs/4.for-developers/api/token/50.app.md",
+      "en/docs/5.releases.md",
+      "es/contact-faq/6.mention-spam.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "es/docs/3.for-admin/features/cli.md",
+      "es/docs/3.for-admin/features/managing-emojis.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "es/docs/9.misskey-and-misskey-servers.md",
+      "id/docs/3.for-admin/install/guides/1.index.md",
+      "ko/docs/2.for-users/2.onboarding/2.get-started.md",
+      "ko/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/3.for-admin/features/search.md",
+      "ko/docs/3.for-admin/install/guides/2.service.md",
+      "ko/docs/3.for-admin/install/guides/manual.md",
+      "ko/docs/4.for-developers/api/permission.md",
+      "ko/docs/4.for-developers/plugin/plugin-api-reference.md",
+      "ko/docs/5.releases.md",
+      "th/docs/3.for-admin/features/1.index.md",
+      "tw/docs/3.for-admin/install/guides/bash.md",
+      "tw/docs/3.for-admin/install/resources/nginx.md",
+      "tw/docs/8.mi-card.md"
+    ]
+  },
+  {
+    "feature": "markdown:strong",
+    "sourceCount": 463,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "blog/2026-07-31-release.md",
+      "cn/docs/2.for-users/4.resources/faq.md",
+      "cn/docs/3.for-admin/features/announcement.md",
+      "de/docs/2.for-users/3.features/share-form.md",
+      "de/docs/2.for-users/4.resources/self-xss.md",
+      "en/docs/3.for-admin/install/resources/troubleshooting.md",
+      "en/docs/5.releases.md",
+      "es/contact-faq/6.mention-spam.md",
+      "es/docs/3.for-admin/features/managing-emojis.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "ko/docs/3.for-admin/install/guides/manual.md",
+      "ko/docs/4.for-developers/plugin/plugin-api-reference.md",
+      "ko/docs/5.releases.md",
+      "tw/docs/3.for-admin/install/guides/bash.md",
+      "tw/docs/8.mi-card.md"
+    ]
+  },
+  {
+    "feature": "markdown:table",
+    "sourceCount": 39,
+    "selected": [
+      "de/docs/2.for-users/3.features/share-form.md"
+    ]
+  },
+  {
+    "feature": "markdown:tableCell",
+    "sourceCount": 39,
+    "selected": [
+      "de/docs/2.for-users/3.features/share-form.md"
+    ]
+  },
+  {
+    "feature": "markdown:tableRow",
+    "sourceCount": 39,
+    "selected": [
+      "de/docs/2.for-users/3.features/share-form.md"
+    ]
+  },
+  {
+    "feature": "markdown:textComponent",
+    "sourceCount": 83,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "de/docs/2.for-users/3.features/mfm.md",
+      "de/docs/2.for-users/3.features/share-form.md",
+      "en/docs/5.releases.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "es/docs/9.misskey-and-misskey-servers.md",
+      "ko/docs/5.releases.md",
+      "tw/docs/3.for-admin/install/guides/bash.md",
+      "tw/docs/3.for-admin/install/resources/nginx.md"
+    ]
+  },
+  {
+    "feature": "markdown:thematicBreak",
+    "sourceCount": 39,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "en/docs/3.for-admin/install/resources/troubleshooting.md"
+    ]
+  },
+  {
+    "feature": "mdc-runtime:binding",
+    "sourceCount": 1,
+    "selected": [
+      "tw/docs/3.for-admin/install/guides/bash.md"
+    ]
+  },
+  {
+    "feature": "mdc-syntax:containerComponent",
+    "sourceCount": 674,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "blog/2023-12-19-mac202319.md",
+      "blog/2024-12-31-2024recap.md",
+      "cn/docs/2.for-users/3.features/embed.md",
+      "cn/docs/2.for-users/3.features/note.md",
+      "cn/docs/3.for-admin/features/announcement.md",
+      "cn/docs/3.for-admin/install/guides/docker.md",
+      "de/docs/1.about-misskey.md",
+      "de/docs/2.for-users/3.features/mfm.md",
+      "de/docs/2.for-users/3.features/share-form.md",
+      "de/docs/3.for-admin/install/guides/2.service.md",
+      "de/docs/4.for-developers/plugin/create-plugin.md",
+      "en/docs/2.for-users/3.features/webhook.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "es/docs/3.for-admin/features/managing-emojis.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "es/docs/9.misskey-and-misskey-servers.md",
+      "id/docs/3.for-admin/install/guides/1.index.md",
+      "ko/docs/2.for-users/2.onboarding/2.get-started.md",
+      "ko/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/3.for-admin/features/search.md",
+      "ko/docs/3.for-admin/install/guides/2.service.md",
+      "ko/docs/3.for-admin/install/guides/manual.md",
+      "ko/docs/4.for-developers/api/permission.md",
+      "ko/docs/4.for-developers/plugin/plugin-api-reference.md",
+      "tw/docs/3.for-admin/install/guides/bash.md",
+      "tw/docs/8.mi-card.md"
+    ]
+  },
+  {
+    "feature": "mdc-syntax:textComponent",
+    "sourceCount": 83,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "de/docs/2.for-users/3.features/mfm.md",
+      "de/docs/2.for-users/3.features/share-form.md",
+      "en/docs/5.releases.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "es/docs/9.misskey-and-misskey-servers.md",
+      "ko/docs/5.releases.md",
+      "tw/docs/3.for-admin/install/guides/bash.md",
+      "tw/docs/3.for-admin/install/resources/nginx.md"
+    ]
+  },
+  {
+    "feature": "mdc:multiline-bound-prop",
+    "sourceCount": 89,
+    "selected": [
+      "cn/docs/4.for-developers/api/streaming/channel/main.md",
+      "en/docs/2.for-users/3.features/webhook.md"
+    ]
+  },
+  {
+    "feature": "mfm-argument:bg@color",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "mfm-argument:border@color",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "mfm-argument:border@noclip",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "mfm-argument:border@radius",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "mfm-argument:border@style",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "mfm-argument:border@width",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "mfm-argument:bounce@speed",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "mfm-argument:fg@color",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "mfm-argument:flip@h",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "mfm-argument:flip@v",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "mfm-argument:font@cursive",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "mfm-argument:font@fantasy",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "mfm-argument:font@monospace",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "mfm-argument:font@serif",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "mfm-argument:jelly@speed",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "mfm-argument:jump@speed",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "mfm-argument:position@x",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "mfm-argument:position@y",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "mfm-argument:rainbow@speed",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "mfm-argument:rotate@deg",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "mfm-argument:scale@x",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "mfm-argument:scale@y",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "mfm-argument:shake@speed",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "mfm-argument:spin@alternate",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "mfm-argument:spin@left",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "mfm-argument:spin@speed",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "mfm-argument:spin@x",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "mfm-argument:spin@y",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "mfm-argument:tada@speed",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "mfm-argument:twitch@speed",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "mfm-function:bg",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "mfm-function:blur",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "mfm-function:border",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "mfm-function:bounce",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "mfm-function:fg",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "mfm-function:flip",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "mfm-function:font",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "mfm-function:jelly",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "mfm-function:jump",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "mfm-function:position",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "mfm-function:rainbow",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "mfm-function:rotate",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "mfm-function:ruby",
+    "sourceCount": 12,
+    "selected": [
+      "es/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "mfm-function:scale",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "mfm-function:shake",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "mfm-function:sparkle",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "mfm-function:spin",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "mfm-function:tada",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "mfm-function:twitch",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "mfm-function:unixtime",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "mfm-function:x2",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "mfm-function:x3",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "mfm-function:x4",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "mfm-node:bold",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "mfm-node:center",
+    "sourceCount": 12,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "mfm-node:emojiCode",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "mfm-node:fn",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "mfm-node:hashtag",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "mfm-node:link",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "mfm-node:mention",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "mfm-node:plain",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "mfm-node:quote",
+    "sourceCount": 11,
+    "selected": [
+      "ko/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "mfm-node:search",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "mfm-node:small",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "mfm-node:text",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "mfm-node:unicodeEmoji",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "mfm-node:url",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "page-kind:blog",
+    "sourceCount": 112,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "blog/2023-12-19-mac202319.md",
+      "blog/2024-12-31-2024recap.md",
+      "blog/2026-07-31-release.md"
+    ]
+  },
+  {
+    "feature": "page-kind:docs",
+    "sourceCount": 1140,
+    "selected": [
+      "cn/docs/2.for-users/3.features/embed.md",
+      "cn/docs/2.for-users/3.features/note.md",
+      "cn/docs/2.for-users/3.features/timeline.md",
+      "cn/docs/2.for-users/4.resources/faq.md",
+      "cn/docs/3.for-admin/features/announcement.md",
+      "cn/docs/3.for-admin/install/guides/docker.md",
+      "cn/docs/4.for-developers/api/streaming/channel/main.md",
+      "de/docs/1.about-misskey.md",
+      "de/docs/2.for-users/3.features/mfm.md",
+      "de/docs/2.for-users/3.features/share-form.md",
+      "de/docs/2.for-users/3.features/theme.md",
+      "de/docs/2.for-users/4.resources/self-xss.md",
+      "de/docs/3.for-admin/install/guides/2.service.md",
+      "de/docs/4.for-developers/plugin/create-plugin.md",
+      "en/docs/2.for-users/3.features/webhook.md",
+      "en/docs/3.for-admin/install/resources/troubleshooting.md",
+      "en/docs/4.for-developers/api/token/50.app.md",
+      "en/docs/5.releases.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "es/docs/3.for-admin/features/cli.md",
+      "es/docs/3.for-admin/features/managing-emojis.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "es/docs/9.misskey-and-misskey-servers.md",
+      "id/docs/3.for-admin/install/guides/1.index.md",
+      "ko/docs/2.for-users/2.onboarding/2.get-started.md",
+      "ko/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/3.for-admin/features/search.md",
+      "ko/docs/3.for-admin/install/guides/2.service.md",
+      "ko/docs/3.for-admin/install/guides/manual.md",
+      "ko/docs/4.for-developers/api/permission.md",
+      "ko/docs/4.for-developers/plugin/plugin-api-reference.md",
+      "ko/docs/5.releases.md",
+      "th/docs/3.for-admin/features/1.index.md",
+      "tw/docs/3.for-admin/install/guides/bash.md",
+      "tw/docs/3.for-admin/install/resources/nginx.md",
+      "tw/docs/8.mi-card.md"
+    ]
+  },
+  {
+    "feature": "page-kind:static",
+    "sourceCount": 85,
+    "selected": [
+      "es/contact-faq/6.mention-spam.md"
+    ]
+  },
+  {
+    "feature": "render-location:embedded-faq",
+    "sourceCount": 91,
+    "selected": [
+      "es/contact-faq/6.mention-spam.md"
+    ]
+  },
+  {
+    "feature": "render-path:legacy-mdc",
+    "sourceCount": 38,
+    "selected": [
+      "de/docs/1.about-misskey.md",
+      "en/docs/5.releases.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "ko/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/3.for-admin/install/guides/2.service.md",
+      "ko/docs/5.releases.md",
+      "tw/docs/3.for-admin/install/guides/bash.md"
+    ]
+  },
+  {
+    "feature": "render-path:ox",
+    "sourceCount": 1402,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "blog/2023-12-19-mac202319.md",
+      "blog/2024-12-31-2024recap.md",
+      "blog/2026-07-31-release.md",
+      "cn/docs/2.for-users/3.features/embed.md",
+      "cn/docs/2.for-users/3.features/note.md",
+      "cn/docs/2.for-users/3.features/timeline.md",
+      "cn/docs/2.for-users/4.resources/faq.md",
+      "cn/docs/3.for-admin/features/announcement.md",
+      "cn/docs/3.for-admin/install/guides/docker.md",
+      "cn/docs/4.for-developers/api/streaming/channel/main.md",
+      "de/docs/2.for-users/3.features/mfm.md",
+      "de/docs/2.for-users/3.features/share-form.md",
+      "de/docs/2.for-users/3.features/theme.md",
+      "de/docs/2.for-users/4.resources/self-xss.md",
+      "de/docs/3.for-admin/install/guides/2.service.md",
+      "de/docs/4.for-developers/plugin/create-plugin.md",
+      "en/docs/2.for-users/3.features/webhook.md",
+      "en/docs/3.for-admin/install/resources/troubleshooting.md",
+      "en/docs/4.for-developers/api/token/50.app.md",
+      "es/contact-faq/6.mention-spam.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "es/docs/3.for-admin/features/cli.md",
+      "es/docs/3.for-admin/features/managing-emojis.md",
+      "es/docs/9.misskey-and-misskey-servers.md",
+      "id/docs/3.for-admin/install/guides/1.index.md",
+      "ko/docs/2.for-users/2.onboarding/2.get-started.md",
+      "ko/docs/3.for-admin/features/search.md",
+      "ko/docs/3.for-admin/install/guides/manual.md",
+      "ko/docs/4.for-developers/api/permission.md",
+      "ko/docs/4.for-developers/plugin/plugin-api-reference.md",
+      "th/docs/3.for-admin/features/1.index.md",
+      "tw/docs/3.for-admin/install/resources/nginx.md",
+      "tw/docs/8.mi-card.md"
+    ]
+  },
+  {
+    "feature": "rendered-attribute:a@ariaDescribedBy",
+    "sourceCount": 13,
+    "selected": [
+      "tw/docs/3.for-admin/install/resources/nginx.md"
+    ]
+  },
+  {
+    "feature": "rendered-attribute:a@ariaLabel",
+    "sourceCount": 13,
+    "selected": [
+      "tw/docs/3.for-admin/install/resources/nginx.md"
+    ]
+  },
+  {
+    "feature": "rendered-attribute:a@className",
+    "sourceCount": 13,
+    "selected": [
+      "tw/docs/3.for-admin/install/resources/nginx.md"
+    ]
+  },
+  {
+    "feature": "rendered-attribute:a@dataFootnoteBackref",
+    "sourceCount": 13,
+    "selected": [
+      "tw/docs/3.for-admin/install/resources/nginx.md"
+    ]
+  },
+  {
+    "feature": "rendered-attribute:a@dataFootnoteRef",
+    "sourceCount": 13,
+    "selected": [
+      "tw/docs/3.for-admin/install/resources/nginx.md"
+    ]
+  },
+  {
+    "feature": "rendered-attribute:a@href",
+    "sourceCount": 900,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "blog/2023-12-19-mac202319.md",
+      "blog/2024-12-31-2024recap.md",
+      "blog/2026-07-31-release.md",
+      "cn/docs/2.for-users/3.features/note.md",
+      "cn/docs/2.for-users/3.features/timeline.md",
+      "cn/docs/2.for-users/4.resources/faq.md",
+      "cn/docs/3.for-admin/features/announcement.md",
+      "cn/docs/3.for-admin/install/guides/docker.md",
+      "de/docs/1.about-misskey.md",
+      "de/docs/2.for-users/3.features/mfm.md",
+      "de/docs/2.for-users/3.features/share-form.md",
+      "de/docs/2.for-users/3.features/theme.md",
+      "de/docs/3.for-admin/install/guides/2.service.md",
+      "de/docs/4.for-developers/plugin/create-plugin.md",
+      "en/docs/2.for-users/3.features/webhook.md",
+      "en/docs/3.for-admin/install/resources/troubleshooting.md",
+      "en/docs/4.for-developers/api/token/50.app.md",
+      "en/docs/5.releases.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "id/docs/3.for-admin/install/guides/1.index.md",
+      "ko/docs/2.for-users/2.onboarding/2.get-started.md",
+      "ko/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/3.for-admin/features/search.md",
+      "ko/docs/3.for-admin/install/guides/2.service.md",
+      "ko/docs/3.for-admin/install/guides/manual.md",
+      "ko/docs/4.for-developers/plugin/plugin-api-reference.md",
+      "ko/docs/5.releases.md",
+      "tw/docs/3.for-admin/install/guides/bash.md",
+      "tw/docs/3.for-admin/install/resources/nginx.md",
+      "tw/docs/8.mi-card.md"
+    ]
+  },
+  {
+    "feature": "rendered-attribute:a@id",
+    "sourceCount": 25,
+    "selected": [
+      "de/docs/2.for-users/3.features/share-form.md",
+      "tw/docs/3.for-admin/install/resources/nginx.md"
+    ]
+  },
+  {
+    "feature": "rendered-attribute:a@name",
+    "sourceCount": 12,
+    "selected": [
+      "de/docs/2.for-users/3.features/share-form.md"
+    ]
+  },
+  {
+    "feature": "rendered-attribute:a@rel",
+    "sourceCount": 459,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "blog/2023-12-19-mac202319.md",
+      "blog/2024-12-31-2024recap.md",
+      "blog/2026-07-31-release.md",
+      "cn/docs/2.for-users/4.resources/faq.md",
+      "cn/docs/3.for-admin/install/guides/docker.md",
+      "de/docs/1.about-misskey.md",
+      "de/docs/2.for-users/3.features/mfm.md",
+      "de/docs/2.for-users/3.features/theme.md",
+      "de/docs/3.for-admin/install/guides/2.service.md",
+      "en/docs/3.for-admin/install/resources/troubleshooting.md",
+      "en/docs/5.releases.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "id/docs/3.for-admin/install/guides/1.index.md",
+      "ko/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/3.for-admin/features/search.md",
+      "ko/docs/3.for-admin/install/guides/2.service.md",
+      "ko/docs/3.for-admin/install/guides/manual.md",
+      "ko/docs/4.for-developers/plugin/plugin-api-reference.md",
+      "ko/docs/5.releases.md",
+      "tw/docs/3.for-admin/install/guides/bash.md",
+      "tw/docs/3.for-admin/install/resources/nginx.md",
+      "tw/docs/8.mi-card.md"
+    ]
+  },
+  {
+    "feature": "rendered-attribute:binding@value",
+    "sourceCount": 1,
+    "selected": [
+      "tw/docs/3.for-admin/install/guides/bash.md"
+    ]
+  },
+  {
+    "feature": "rendered-attribute:code@__ignoreMap",
+    "sourceCount": 278,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "blog/2023-12-19-mac202319.md",
+      "cn/docs/2.for-users/3.features/embed.md",
+      "cn/docs/3.for-admin/install/guides/docker.md",
+      "de/docs/2.for-users/3.features/mfm.md",
+      "de/docs/2.for-users/3.features/theme.md",
+      "de/docs/4.for-developers/plugin/create-plugin.md",
+      "en/docs/3.for-admin/install/resources/troubleshooting.md",
+      "en/docs/4.for-developers/api/token/50.app.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "es/docs/3.for-admin/features/managing-emojis.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "ko/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/3.for-admin/features/search.md",
+      "ko/docs/3.for-admin/install/guides/manual.md",
+      "ko/docs/4.for-developers/plugin/plugin-api-reference.md",
+      "tw/docs/3.for-admin/install/guides/bash.md",
+      "tw/docs/3.for-admin/install/resources/nginx.md"
+    ]
+  },
+  {
+    "feature": "rendered-attribute:code@className",
+    "sourceCount": 571,
+    "selected": [
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "cn/docs/2.for-users/3.features/embed.md",
+      "cn/docs/2.for-users/4.resources/faq.md",
+      "cn/docs/4.for-developers/api/streaming/channel/main.md",
+      "de/docs/2.for-users/3.features/mfm.md",
+      "de/docs/2.for-users/3.features/share-form.md",
+      "de/docs/2.for-users/3.features/theme.md",
+      "de/docs/4.for-developers/plugin/create-plugin.md",
+      "en/docs/2.for-users/3.features/webhook.md",
+      "en/docs/3.for-admin/install/resources/troubleshooting.md",
+      "en/docs/4.for-developers/api/token/50.app.md",
+      "en/docs/5.releases.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "es/docs/3.for-admin/features/cli.md",
+      "es/docs/3.for-admin/features/managing-emojis.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "ko/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/3.for-admin/features/search.md",
+      "ko/docs/3.for-admin/install/guides/manual.md",
+      "ko/docs/4.for-developers/plugin/plugin-api-reference.md",
+      "ko/docs/5.releases.md",
+      "tw/docs/3.for-admin/install/guides/bash.md",
+      "tw/docs/3.for-admin/install/resources/nginx.md"
+    ]
+  },
+  {
+    "feature": "rendered-attribute:emoji@name",
+    "sourceCount": 1,
+    "selected": [
+      "ko/docs/5.releases.md"
+    ]
+  },
+  {
+    "feature": "rendered-attribute:figcaption@className",
+    "sourceCount": 1,
+    "selected": [
+      "blog/2023-12-19-mac202319.md"
+    ]
+  },
+  {
+    "feature": "rendered-attribute:fukidashi@chara",
+    "sourceCount": 15,
+    "selected": [
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "blog/2023-12-19-mac202319.md",
+      "de/docs/1.about-misskey.md"
+    ]
+  },
+  {
+    "feature": "rendered-attribute:fukidashi@chara-name",
+    "sourceCount": 15,
+    "selected": [
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "blog/2023-12-19-mac202319.md",
+      "de/docs/1.about-misskey.md"
+    ]
+  },
+  {
+    "feature": "rendered-attribute:fukidashi@direction",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/1.about-misskey.md"
+    ]
+  },
+  {
+    "feature": "rendered-attribute:g-details@summary",
+    "sourceCount": 53,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "cn/docs/2.for-users/3.features/embed.md",
+      "ko/docs/2.for-users/2.onboarding/2.get-started.md",
+      "ko/docs/3.for-admin/install/guides/manual.md",
+      "tw/docs/8.mi-card.md"
+    ]
+  },
+  {
+    "feature": "rendered-attribute:h1@id",
+    "sourceCount": 1349,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "blog/2023-12-19-mac202319.md",
+      "blog/2024-12-31-2024recap.md",
+      "blog/2026-07-31-release.md",
+      "cn/docs/2.for-users/3.features/embed.md",
+      "cn/docs/2.for-users/3.features/note.md",
+      "cn/docs/2.for-users/3.features/timeline.md",
+      "cn/docs/2.for-users/4.resources/faq.md",
+      "cn/docs/3.for-admin/features/announcement.md",
+      "cn/docs/3.for-admin/install/guides/docker.md",
+      "cn/docs/4.for-developers/api/streaming/channel/main.md",
+      "de/docs/1.about-misskey.md",
+      "de/docs/2.for-users/3.features/mfm.md",
+      "de/docs/2.for-users/3.features/share-form.md",
+      "de/docs/2.for-users/3.features/theme.md",
+      "de/docs/2.for-users/4.resources/self-xss.md",
+      "de/docs/3.for-admin/install/guides/2.service.md",
+      "de/docs/4.for-developers/plugin/create-plugin.md",
+      "en/docs/2.for-users/3.features/webhook.md",
+      "en/docs/3.for-admin/install/resources/troubleshooting.md",
+      "en/docs/4.for-developers/api/token/50.app.md",
+      "en/docs/5.releases.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "es/docs/3.for-admin/features/cli.md",
+      "es/docs/3.for-admin/features/managing-emojis.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "es/docs/9.misskey-and-misskey-servers.md",
+      "id/docs/3.for-admin/install/guides/1.index.md",
+      "ko/docs/2.for-users/2.onboarding/2.get-started.md",
+      "ko/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/3.for-admin/features/search.md",
+      "ko/docs/3.for-admin/install/guides/2.service.md",
+      "ko/docs/3.for-admin/install/guides/manual.md",
+      "ko/docs/4.for-developers/api/permission.md",
+      "ko/docs/4.for-developers/plugin/plugin-api-reference.md",
+      "ko/docs/5.releases.md",
+      "th/docs/3.for-admin/features/1.index.md",
+      "tw/docs/3.for-admin/install/guides/bash.md",
+      "tw/docs/3.for-admin/install/resources/nginx.md",
+      "tw/docs/8.mi-card.md"
+    ]
+  },
+  {
+    "feature": "rendered-attribute:h2@className",
+    "sourceCount": 13,
+    "selected": [
+      "tw/docs/3.for-admin/install/resources/nginx.md"
+    ]
+  },
+  {
+    "feature": "rendered-attribute:h2@id",
+    "sourceCount": 899,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "blog/2023-12-19-mac202319.md",
+      "blog/2024-12-31-2024recap.md",
+      "blog/2026-07-31-release.md",
+      "cn/docs/2.for-users/3.features/embed.md",
+      "cn/docs/2.for-users/3.features/note.md",
+      "cn/docs/2.for-users/3.features/timeline.md",
+      "cn/docs/2.for-users/4.resources/faq.md",
+      "cn/docs/3.for-admin/features/announcement.md",
+      "cn/docs/3.for-admin/install/guides/docker.md",
+      "cn/docs/4.for-developers/api/streaming/channel/main.md",
+      "de/docs/1.about-misskey.md",
+      "de/docs/2.for-users/3.features/mfm.md",
+      "de/docs/2.for-users/3.features/share-form.md",
+      "de/docs/2.for-users/3.features/theme.md",
+      "de/docs/2.for-users/4.resources/self-xss.md",
+      "de/docs/3.for-admin/install/guides/2.service.md",
+      "de/docs/4.for-developers/plugin/create-plugin.md",
+      "en/docs/2.for-users/3.features/webhook.md",
+      "en/docs/3.for-admin/install/resources/troubleshooting.md",
+      "en/docs/4.for-developers/api/token/50.app.md",
+      "en/docs/5.releases.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "es/docs/3.for-admin/features/managing-emojis.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "es/docs/9.misskey-and-misskey-servers.md",
+      "id/docs/3.for-admin/install/guides/1.index.md",
+      "ko/docs/2.for-users/2.onboarding/2.get-started.md",
+      "ko/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/3.for-admin/features/search.md",
+      "ko/docs/3.for-admin/install/guides/2.service.md",
+      "ko/docs/3.for-admin/install/guides/manual.md",
+      "ko/docs/4.for-developers/plugin/plugin-api-reference.md",
+      "ko/docs/5.releases.md",
+      "tw/docs/3.for-admin/install/guides/bash.md",
+      "tw/docs/3.for-admin/install/resources/nginx.md",
+      "tw/docs/8.mi-card.md"
+    ]
+  },
+  {
+    "feature": "rendered-attribute:h3@id",
+    "sourceCount": 448,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "blog/2024-12-31-2024recap.md",
+      "blog/2026-07-31-release.md",
+      "cn/docs/2.for-users/3.features/note.md",
+      "cn/docs/2.for-users/4.resources/faq.md",
+      "cn/docs/3.for-admin/features/announcement.md",
+      "cn/docs/4.for-developers/api/streaming/channel/main.md",
+      "de/docs/1.about-misskey.md",
+      "de/docs/2.for-users/3.features/mfm.md",
+      "de/docs/2.for-users/3.features/share-form.md",
+      "de/docs/2.for-users/3.features/theme.md",
+      "de/docs/3.for-admin/install/guides/2.service.md",
+      "de/docs/4.for-developers/plugin/create-plugin.md",
+      "en/docs/2.for-users/3.features/webhook.md",
+      "en/docs/3.for-admin/install/resources/troubleshooting.md",
+      "en/docs/5.releases.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "es/docs/3.for-admin/features/managing-emojis.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "es/docs/9.misskey-and-misskey-servers.md",
+      "ko/docs/2.for-users/2.onboarding/2.get-started.md",
+      "ko/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/3.for-admin/features/search.md",
+      "ko/docs/3.for-admin/install/guides/2.service.md",
+      "ko/docs/4.for-developers/plugin/plugin-api-reference.md",
+      "ko/docs/5.releases.md",
+      "tw/docs/3.for-admin/install/guides/bash.md",
+      "tw/docs/8.mi-card.md"
+    ]
+  },
+  {
+    "feature": "rendered-attribute:h4@id",
+    "sourceCount": 131,
+    "selected": [
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "de/docs/2.for-users/3.features/share-form.md",
+      "de/docs/2.for-users/3.features/theme.md",
+      "de/docs/4.for-developers/plugin/create-plugin.md",
+      "en/docs/5.releases.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "es/docs/9.misskey-and-misskey-servers.md",
+      "ko/docs/3.for-admin/features/search.md",
+      "ko/docs/3.for-admin/install/guides/manual.md",
+      "ko/docs/4.for-developers/plugin/plugin-api-reference.md",
+      "ko/docs/5.releases.md"
+    ]
+  },
+  {
+    "feature": "rendered-attribute:h5@id",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/2.for-users/3.features/theme.md"
+    ]
+  },
+  {
+    "feature": "rendered-attribute:img@alt",
+    "sourceCount": 87,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "blog/2023-12-19-mac202319.md",
+      "blog/2024-12-31-2024recap.md",
+      "blog/2026-07-31-release.md",
+      "cn/docs/2.for-users/3.features/embed.md",
+      "de/docs/1.about-misskey.md",
+      "de/docs/2.for-users/4.resources/self-xss.md",
+      "es/docs/9.misskey-and-misskey-servers.md"
+    ]
+  },
+  {
+    "feature": "rendered-attribute:img@src",
+    "sourceCount": 87,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "blog/2023-12-19-mac202319.md",
+      "blog/2024-12-31-2024recap.md",
+      "blog/2026-07-31-release.md",
+      "cn/docs/2.for-users/3.features/embed.md",
+      "de/docs/1.about-misskey.md",
+      "de/docs/2.for-users/4.resources/self-xss.md",
+      "es/docs/9.misskey-and-misskey-servers.md"
+    ]
+  },
+  {
+    "feature": "rendered-attribute:instance@host",
+    "sourceCount": 1,
+    "selected": [
+      "ko/docs/5.releases.md"
+    ]
+  },
+  {
+    "feature": "rendered-attribute:kbd@className",
+    "sourceCount": 12,
+    "selected": [
+      "cn/docs/2.for-users/3.features/note.md"
+    ]
+  },
+  {
+    "feature": "rendered-attribute:li@id",
+    "sourceCount": 13,
+    "selected": [
+      "tw/docs/3.for-admin/install/resources/nginx.md"
+    ]
+  },
+  {
+    "feature": "rendered-attribute:mfm-preview@text",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "rendered-attribute:mi-web-embed@src",
+    "sourceCount": 13,
+    "selected": [
+      "cn/docs/2.for-users/3.features/embed.md"
+    ]
+  },
+  {
+    "feature": "rendered-attribute:mk-index@:sort",
+    "sourceCount": 27,
+    "selected": [
+      "th/docs/3.for-admin/features/1.index.md"
+    ]
+  },
+  {
+    "feature": "rendered-attribute:mk-schema-viewer-item-object@:schema",
+    "sourceCount": 13,
+    "selected": [
+      "en/docs/2.for-users/3.features/webhook.md"
+    ]
+  },
+  {
+    "feature": "rendered-attribute:mk-schema-viewer@:schema",
+    "sourceCount": 76,
+    "selected": [
+      "cn/docs/4.for-developers/api/streaming/channel/main.md"
+    ]
+  },
+  {
+    "feature": "rendered-attribute:ol@start",
+    "sourceCount": 18,
+    "selected": [
+      "cn/docs/3.for-admin/features/announcement.md"
+    ]
+  },
+  {
+    "feature": "rendered-attribute:pre@className",
+    "sourceCount": 238,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "blog/2023-12-19-mac202319.md",
+      "cn/docs/2.for-users/3.features/embed.md",
+      "cn/docs/3.for-admin/install/guides/docker.md",
+      "de/docs/2.for-users/3.features/theme.md",
+      "de/docs/4.for-developers/plugin/create-plugin.md",
+      "en/docs/3.for-admin/install/resources/troubleshooting.md",
+      "en/docs/4.for-developers/api/token/50.app.md",
+      "es/docs/3.for-admin/features/managing-emojis.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "ko/docs/3.for-admin/features/search.md",
+      "ko/docs/3.for-admin/install/guides/manual.md",
+      "ko/docs/4.for-developers/plugin/plugin-api-reference.md",
+      "tw/docs/3.for-admin/install/guides/bash.md",
+      "tw/docs/3.for-admin/install/resources/nginx.md"
+    ]
+  },
+  {
+    "feature": "rendered-attribute:pre@code",
+    "sourceCount": 278,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "blog/2023-12-19-mac202319.md",
+      "cn/docs/2.for-users/3.features/embed.md",
+      "cn/docs/3.for-admin/install/guides/docker.md",
+      "de/docs/2.for-users/3.features/mfm.md",
+      "de/docs/2.for-users/3.features/theme.md",
+      "de/docs/4.for-developers/plugin/create-plugin.md",
+      "en/docs/3.for-admin/install/resources/troubleshooting.md",
+      "en/docs/4.for-developers/api/token/50.app.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "es/docs/3.for-admin/features/managing-emojis.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "ko/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/3.for-admin/features/search.md",
+      "ko/docs/3.for-admin/install/guides/manual.md",
+      "ko/docs/4.for-developers/plugin/plugin-api-reference.md",
+      "tw/docs/3.for-admin/install/guides/bash.md",
+      "tw/docs/3.for-admin/install/resources/nginx.md"
+    ]
+  },
+  {
+    "feature": "rendered-attribute:pre@language",
+    "sourceCount": 238,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "blog/2023-12-19-mac202319.md",
+      "cn/docs/2.for-users/3.features/embed.md",
+      "cn/docs/3.for-admin/install/guides/docker.md",
+      "de/docs/2.for-users/3.features/theme.md",
+      "de/docs/4.for-developers/plugin/create-plugin.md",
+      "en/docs/3.for-admin/install/resources/troubleshooting.md",
+      "en/docs/4.for-developers/api/token/50.app.md",
+      "es/docs/3.for-admin/features/managing-emojis.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "ko/docs/3.for-admin/features/search.md",
+      "ko/docs/3.for-admin/install/guides/manual.md",
+      "ko/docs/4.for-developers/plugin/plugin-api-reference.md",
+      "tw/docs/3.for-admin/install/guides/bash.md",
+      "tw/docs/3.for-admin/install/resources/nginx.md"
+    ]
+  },
+  {
+    "feature": "rendered-attribute:pre@meta",
+    "sourceCount": 238,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "blog/2023-12-19-mac202319.md",
+      "cn/docs/2.for-users/3.features/embed.md",
+      "cn/docs/3.for-admin/install/guides/docker.md",
+      "de/docs/2.for-users/3.features/theme.md",
+      "de/docs/4.for-developers/plugin/create-plugin.md",
+      "en/docs/3.for-admin/install/resources/troubleshooting.md",
+      "en/docs/4.for-developers/api/token/50.app.md",
+      "es/docs/3.for-admin/features/managing-emojis.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "ko/docs/3.for-admin/features/search.md",
+      "ko/docs/3.for-admin/install/guides/manual.md",
+      "ko/docs/4.for-developers/plugin/plugin-api-reference.md",
+      "tw/docs/3.for-admin/install/guides/bash.md",
+      "tw/docs/3.for-admin/install/resources/nginx.md"
+    ]
+  },
+  {
+    "feature": "rendered-attribute:pre@style",
+    "sourceCount": 238,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "blog/2023-12-19-mac202319.md",
+      "cn/docs/2.for-users/3.features/embed.md",
+      "cn/docs/3.for-admin/install/guides/docker.md",
+      "de/docs/2.for-users/3.features/theme.md",
+      "de/docs/4.for-developers/plugin/create-plugin.md",
+      "en/docs/3.for-admin/install/resources/troubleshooting.md",
+      "en/docs/4.for-developers/api/token/50.app.md",
+      "es/docs/3.for-admin/features/managing-emojis.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "ko/docs/3.for-admin/features/search.md",
+      "ko/docs/3.for-admin/install/guides/manual.md",
+      "ko/docs/4.for-developers/plugin/plugin-api-reference.md",
+      "tw/docs/3.for-admin/install/guides/bash.md",
+      "tw/docs/3.for-admin/install/resources/nginx.md"
+    ]
+  },
+  {
+    "feature": "rendered-attribute:section@className",
+    "sourceCount": 13,
+    "selected": [
+      "tw/docs/3.for-admin/install/resources/nginx.md"
+    ]
+  },
+  {
+    "feature": "rendered-attribute:section@dataFootnotes",
+    "sourceCount": 13,
+    "selected": [
+      "tw/docs/3.for-admin/install/resources/nginx.md"
+    ]
+  },
+  {
+    "feature": "rendered-attribute:span@class",
+    "sourceCount": 238,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "blog/2023-12-19-mac202319.md",
+      "cn/docs/2.for-users/3.features/embed.md",
+      "cn/docs/3.for-admin/install/guides/docker.md",
+      "de/docs/2.for-users/3.features/theme.md",
+      "de/docs/4.for-developers/plugin/create-plugin.md",
+      "en/docs/3.for-admin/install/resources/troubleshooting.md",
+      "en/docs/4.for-developers/api/token/50.app.md",
+      "es/docs/3.for-admin/features/managing-emojis.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "ko/docs/3.for-admin/features/search.md",
+      "ko/docs/3.for-admin/install/guides/manual.md",
+      "ko/docs/4.for-developers/plugin/plugin-api-reference.md",
+      "tw/docs/3.for-admin/install/guides/bash.md",
+      "tw/docs/3.for-admin/install/resources/nginx.md"
+    ]
+  },
+  {
+    "feature": "rendered-attribute:span@emptyLinePlaceholder",
+    "sourceCount": 157,
+    "selected": [
+      "blog/2023-12-19-mac202319.md",
+      "cn/docs/2.for-users/3.features/embed.md",
+      "de/docs/2.for-users/3.features/theme.md",
+      "de/docs/4.for-developers/plugin/create-plugin.md",
+      "en/docs/3.for-admin/install/resources/troubleshooting.md",
+      "es/docs/3.for-admin/features/managing-emojis.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "ko/docs/3.for-admin/install/guides/manual.md",
+      "ko/docs/4.for-developers/plugin/plugin-api-reference.md",
+      "tw/docs/3.for-admin/install/guides/bash.md",
+      "tw/docs/3.for-admin/install/resources/nginx.md"
+    ]
+  },
+  {
+    "feature": "rendered-attribute:span@line",
+    "sourceCount": 238,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "blog/2023-12-19-mac202319.md",
+      "cn/docs/2.for-users/3.features/embed.md",
+      "cn/docs/3.for-admin/install/guides/docker.md",
+      "de/docs/2.for-users/3.features/theme.md",
+      "de/docs/4.for-developers/plugin/create-plugin.md",
+      "en/docs/3.for-admin/install/resources/troubleshooting.md",
+      "en/docs/4.for-developers/api/token/50.app.md",
+      "es/docs/3.for-admin/features/managing-emojis.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "ko/docs/3.for-admin/features/search.md",
+      "ko/docs/3.for-admin/install/guides/manual.md",
+      "ko/docs/4.for-developers/plugin/plugin-api-reference.md",
+      "tw/docs/3.for-admin/install/guides/bash.md",
+      "tw/docs/3.for-admin/install/resources/nginx.md"
+    ]
+  },
+  {
+    "feature": "rendered-attribute:span@style",
+    "sourceCount": 238,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "blog/2023-12-19-mac202319.md",
+      "cn/docs/2.for-users/3.features/embed.md",
+      "cn/docs/3.for-admin/install/guides/docker.md",
+      "de/docs/2.for-users/3.features/theme.md",
+      "de/docs/4.for-developers/plugin/create-plugin.md",
+      "en/docs/3.for-admin/install/resources/troubleshooting.md",
+      "en/docs/4.for-developers/api/token/50.app.md",
+      "es/docs/3.for-admin/features/managing-emojis.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "ko/docs/3.for-admin/features/search.md",
+      "ko/docs/3.for-admin/install/guides/manual.md",
+      "ko/docs/4.for-developers/plugin/plugin-api-reference.md",
+      "tw/docs/3.for-admin/install/guides/bash.md",
+      "tw/docs/3.for-admin/install/resources/nginx.md"
+    ]
+  },
+  {
+    "feature": "rendered-attribute:th@colSpan",
+    "sourceCount": 13,
+    "selected": [
+      "cn/docs/2.for-users/3.features/timeline.md"
+    ]
+  },
+  {
+    "feature": "rendered-attribute:th@rowSpan",
+    "sourceCount": 13,
+    "selected": [
+      "cn/docs/2.for-users/3.features/timeline.md"
+    ]
+  },
+  {
+    "feature": "rendered-attribute:th@scope",
+    "sourceCount": 13,
+    "selected": [
+      "cn/docs/2.for-users/3.features/timeline.md"
+    ]
+  },
+  {
+    "feature": "rendered-attribute:tip@label",
+    "sourceCount": 66,
+    "selected": [
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "cn/docs/3.for-admin/install/guides/docker.md",
+      "ko/docs/3.for-admin/install/guides/manual.md"
+    ]
+  },
+  {
+    "feature": "rendered-attribute:video@autoPlay",
+    "sourceCount": 14,
+    "selected": [
+      "tw/docs/8.mi-card.md"
+    ]
+  },
+  {
+    "feature": "rendered-attribute:video@loop",
+    "sourceCount": 14,
+    "selected": [
+      "tw/docs/8.mi-card.md"
+    ]
+  },
+  {
+    "feature": "rendered-attribute:video@muted",
+    "sourceCount": 14,
+    "selected": [
+      "tw/docs/8.mi-card.md"
+    ]
+  },
+  {
+    "feature": "rendered-attribute:video@src",
+    "sourceCount": 14,
+    "selected": [
+      "tw/docs/8.mi-card.md"
+    ]
+  },
+  {
+    "feature": "structure:a>code",
+    "sourceCount": 52,
+    "selected": [
+      "de/docs/4.for-developers/plugin/create-plugin.md",
+      "en/docs/3.for-admin/install/resources/troubleshooting.md",
+      "en/docs/4.for-developers/api/token/50.app.md",
+      "en/docs/5.releases.md"
+    ]
+  },
+  {
+    "feature": "structure:a>em",
+    "sourceCount": 1,
+    "selected": [
+      "id/docs/3.for-admin/install/guides/1.index.md"
+    ]
+  },
+  {
+    "feature": "structure:a>img",
+    "sourceCount": 1,
+    "selected": [
+      "blog/2023-12-03-inside-misskey-hub-next.md"
+    ]
+  },
+  {
+    "feature": "structure:a>span",
+    "sourceCount": 1,
+    "selected": [
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md"
+    ]
+  },
+  {
+    "feature": "structure:a>strong",
+    "sourceCount": 44,
+    "selected": [
+      "en/docs/3.for-admin/install/resources/troubleshooting.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md"
+    ]
+  },
+  {
+    "feature": "structure:b>br",
+    "sourceCount": 1,
+    "selected": [
+      "cn/docs/2.for-users/4.resources/faq.md"
+    ]
+  },
+  {
+    "feature": "structure:b>h2",
+    "sourceCount": 1,
+    "selected": [
+      "cn/docs/2.for-users/4.resources/faq.md"
+    ]
+  },
+  {
+    "feature": "structure:b>h3",
+    "sourceCount": 1,
+    "selected": [
+      "cn/docs/2.for-users/4.resources/faq.md"
+    ]
+  },
+  {
+    "feature": "structure:b>p",
+    "sourceCount": 1,
+    "selected": [
+      "cn/docs/2.for-users/4.resources/faq.md"
+    ]
+  },
+  {
+    "feature": "structure:blockquote>p",
+    "sourceCount": 3,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md"
+    ]
+  },
+  {
+    "feature": "structure:code>span",
+    "sourceCount": 238,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "blog/2023-12-19-mac202319.md",
+      "cn/docs/2.for-users/3.features/embed.md",
+      "cn/docs/3.for-admin/install/guides/docker.md",
+      "de/docs/2.for-users/3.features/theme.md",
+      "de/docs/4.for-developers/plugin/create-plugin.md",
+      "en/docs/3.for-admin/install/resources/troubleshooting.md",
+      "en/docs/4.for-developers/api/token/50.app.md",
+      "es/docs/3.for-admin/features/managing-emojis.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "ko/docs/3.for-admin/features/search.md",
+      "ko/docs/3.for-admin/install/guides/manual.md",
+      "ko/docs/4.for-developers/plugin/plugin-api-reference.md",
+      "tw/docs/3.for-admin/install/guides/bash.md",
+      "tw/docs/3.for-admin/install/resources/nginx.md"
+    ]
+  },
+  {
+    "feature": "structure:danger>p",
+    "sourceCount": 131,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "cn/docs/3.for-admin/install/guides/docker.md",
+      "es/docs/3.for-admin/features/managing-emojis.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "id/docs/3.for-admin/install/guides/1.index.md",
+      "ko/docs/3.for-admin/install/guides/manual.md",
+      "tw/docs/3.for-admin/install/guides/bash.md"
+    ]
+  },
+  {
+    "feature": "structure:em>a",
+    "sourceCount": 1,
+    "selected": [
+      "blog/2026-07-31-release.md"
+    ]
+  },
+  {
+    "feature": "structure:em>strong",
+    "sourceCount": 13,
+    "selected": [
+      "en/docs/3.for-admin/install/resources/troubleshooting.md"
+    ]
+  },
+  {
+    "feature": "structure:figure>figcaption",
+    "sourceCount": 1,
+    "selected": [
+      "blog/2023-12-19-mac202319.md"
+    ]
+  },
+  {
+    "feature": "structure:figure>pre",
+    "sourceCount": 1,
+    "selected": [
+      "blog/2023-12-19-mac202319.md"
+    ]
+  },
+  {
+    "feature": "structure:figure>x--blog--2023-12-19-mac202319--figure1",
+    "sourceCount": 1,
+    "selected": [
+      "blog/2023-12-19-mac202319.md"
+    ]
+  },
+  {
+    "feature": "structure:fukidashi>p",
+    "sourceCount": 15,
+    "selected": [
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "blog/2023-12-19-mac202319.md",
+      "de/docs/1.about-misskey.md"
+    ]
+  },
+  {
+    "feature": "structure:g-details>blockquote",
+    "sourceCount": 1,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md"
+    ]
+  },
+  {
+    "feature": "structure:g-details>g-details",
+    "sourceCount": 1,
+    "selected": [
+      "ko/docs/2.for-users/2.onboarding/2.get-started.md"
+    ]
+  },
+  {
+    "feature": "structure:g-details>h2",
+    "sourceCount": 1,
+    "selected": [
+      "ko/docs/3.for-admin/install/guides/manual.md"
+    ]
+  },
+  {
+    "feature": "structure:g-details>h3",
+    "sourceCount": 1,
+    "selected": [
+      "blog/2023-12-03-inside-misskey-hub-next.md"
+    ]
+  },
+  {
+    "feature": "structure:g-details>h4",
+    "sourceCount": 1,
+    "selected": [
+      "blog/2023-12-03-inside-misskey-hub-next.md"
+    ]
+  },
+  {
+    "feature": "structure:g-details>p",
+    "sourceCount": 53,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "cn/docs/2.for-users/3.features/embed.md",
+      "ko/docs/2.for-users/2.onboarding/2.get-started.md",
+      "ko/docs/3.for-admin/install/guides/manual.md",
+      "tw/docs/8.mi-card.md"
+    ]
+  },
+  {
+    "feature": "structure:g-details>pre",
+    "sourceCount": 25,
+    "selected": [
+      "cn/docs/2.for-users/3.features/embed.md",
+      "ko/docs/3.for-admin/install/guides/manual.md"
+    ]
+  },
+  {
+    "feature": "structure:g-details>tip",
+    "sourceCount": 13,
+    "selected": [
+      "ko/docs/3.for-admin/install/guides/manual.md"
+    ]
+  },
+  {
+    "feature": "structure:g-details>ul",
+    "sourceCount": 1,
+    "selected": [
+      "blog/2023-12-03-inside-misskey-hub-next.md"
+    ]
+  },
+  {
+    "feature": "structure:g-details>warning",
+    "sourceCount": 13,
+    "selected": [
+      "ko/docs/3.for-admin/install/guides/manual.md"
+    ]
+  },
+  {
+    "feature": "structure:g-details>x--docs--mi-card--calculator",
+    "sourceCount": 13,
+    "selected": [
+      "tw/docs/8.mi-card.md"
+    ]
+  },
+  {
+    "feature": "structure:h1>a",
+    "sourceCount": 1,
+    "selected": [
+      "de/docs/3.for-admin/install/guides/2.service.md"
+    ]
+  },
+  {
+    "feature": "structure:h1>code",
+    "sourceCount": 78,
+    "selected": [
+      "cn/docs/4.for-developers/api/streaming/channel/main.md",
+      "en/docs/3.for-admin/install/resources/troubleshooting.md"
+    ]
+  },
+  {
+    "feature": "structure:h2>code",
+    "sourceCount": 15,
+    "selected": [
+      "ko/docs/4.for-developers/plugin/plugin-api-reference.md"
+    ]
+  },
+  {
+    "feature": "structure:h2>span",
+    "sourceCount": 1,
+    "selected": [
+      "es/docs/9.misskey-and-misskey-servers.md"
+    ]
+  },
+  {
+    "feature": "structure:h3>code",
+    "sourceCount": 80,
+    "selected": [
+      "cn/docs/4.for-developers/api/streaming/channel/main.md",
+      "ko/docs/4.for-developers/plugin/plugin-api-reference.md"
+    ]
+  },
+  {
+    "feature": "structure:h4>code",
+    "sourceCount": 13,
+    "selected": [
+      "ko/docs/4.for-developers/plugin/plugin-api-reference.md"
+    ]
+  },
+  {
+    "feature": "structure:instance>emoji",
+    "sourceCount": 1,
+    "selected": [
+      "ko/docs/5.releases.md"
+    ]
+  },
+  {
+    "feature": "structure:li>a",
+    "sourceCount": 248,
+    "selected": [
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "cn/docs/3.for-admin/features/announcement.md",
+      "de/docs/2.for-users/3.features/mfm.md",
+      "de/docs/3.for-admin/install/guides/2.service.md",
+      "en/docs/3.for-admin/install/resources/troubleshooting.md",
+      "en/docs/5.releases.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "ko/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/3.for-admin/features/search.md",
+      "ko/docs/3.for-admin/install/guides/2.service.md",
+      "ko/docs/5.releases.md",
+      "tw/docs/3.for-admin/install/resources/nginx.md"
+    ]
+  },
+  {
+    "feature": "structure:li>b",
+    "sourceCount": 13,
+    "selected": [
+      "en/docs/5.releases.md",
+      "ko/docs/5.releases.md"
+    ]
+  },
+  {
+    "feature": "structure:li>br",
+    "sourceCount": 66,
+    "selected": [
+      "en/docs/5.releases.md",
+      "es/docs/3.for-admin/features/managing-emojis.md",
+      "ko/docs/5.releases.md",
+      "tw/docs/3.for-admin/install/guides/bash.md",
+      "tw/docs/3.for-admin/install/resources/nginx.md"
+    ]
+  },
+  {
+    "feature": "structure:li>code",
+    "sourceCount": 268,
+    "selected": [
+      "cn/docs/2.for-users/3.features/embed.md",
+      "de/docs/2.for-users/3.features/mfm.md",
+      "de/docs/2.for-users/3.features/theme.md",
+      "en/docs/3.for-admin/install/resources/troubleshooting.md",
+      "en/docs/5.releases.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "es/docs/3.for-admin/features/cli.md",
+      "es/docs/3.for-admin/features/managing-emojis.md",
+      "ko/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/3.for-admin/install/guides/manual.md",
+      "ko/docs/5.releases.md",
+      "tw/docs/3.for-admin/install/guides/bash.md",
+      "tw/docs/3.for-admin/install/resources/nginx.md"
+    ]
+  },
+  {
+    "feature": "structure:li>em",
+    "sourceCount": 3,
+    "selected": [
+      "en/docs/5.releases.md"
+    ]
+  },
+  {
+    "feature": "structure:li>instance",
+    "sourceCount": 1,
+    "selected": [
+      "ko/docs/5.releases.md"
+    ]
+  },
+  {
+    "feature": "structure:li>ol",
+    "sourceCount": 39,
+    "selected": [
+      "en/docs/3.for-admin/install/resources/troubleshooting.md",
+      "en/docs/5.releases.md",
+      "ko/docs/5.releases.md",
+      "tw/docs/3.for-admin/install/resources/nginx.md"
+    ]
+  },
+  {
+    "feature": "structure:li>s",
+    "sourceCount": 13,
+    "selected": [
+      "en/docs/5.releases.md",
+      "ko/docs/5.releases.md"
+    ]
+  },
+  {
+    "feature": "structure:li>span",
+    "sourceCount": 25,
+    "selected": [
+      "ko/docs/5.releases.md",
+      "tw/docs/3.for-admin/install/guides/bash.md"
+    ]
+  },
+  {
+    "feature": "structure:li>strong",
+    "sourceCount": 165,
+    "selected": [
+      "blog/2026-07-31-release.md",
+      "cn/docs/3.for-admin/features/announcement.md",
+      "en/docs/5.releases.md",
+      "es/docs/3.for-admin/features/managing-emojis.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "ko/docs/3.for-admin/install/guides/manual.md",
+      "ko/docs/5.releases.md"
+    ]
+  },
+  {
+    "feature": "structure:li>sup",
+    "sourceCount": 13,
+    "selected": [
+      "tw/docs/3.for-admin/install/resources/nginx.md"
+    ]
+  },
+  {
+    "feature": "structure:li>ul",
+    "sourceCount": 145,
+    "selected": [
+      "blog/2023-12-19-mac202319.md",
+      "cn/docs/3.for-admin/features/announcement.md",
+      "de/docs/2.for-users/3.features/theme.md",
+      "en/docs/3.for-admin/install/resources/troubleshooting.md",
+      "en/docs/5.releases.md",
+      "es/docs/3.for-admin/features/managing-emojis.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "ko/docs/3.for-admin/features/search.md",
+      "ko/docs/5.releases.md"
+    ]
+  },
+  {
+    "feature": "structure:mfm-preview>h3",
+    "sourceCount": 1,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "structure:mfm-preview>mfm-preview",
+    "sourceCount": 1,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "structure:mfm-preview>p",
+    "sourceCount": 1,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "structure:mfm-preview>pre",
+    "sourceCount": 1,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "structure:mk-schema-viewer-item-object>h2",
+    "sourceCount": 13,
+    "selected": [
+      "en/docs/2.for-users/3.features/webhook.md"
+    ]
+  },
+  {
+    "feature": "structure:mk-schema-viewer-item-object>h3",
+    "sourceCount": 13,
+    "selected": [
+      "en/docs/2.for-users/3.features/webhook.md"
+    ]
+  },
+  {
+    "feature": "structure:mk-schema-viewer-item-object>mk-schema-viewer-item-object",
+    "sourceCount": 13,
+    "selected": [
+      "en/docs/2.for-users/3.features/webhook.md"
+    ]
+  },
+  {
+    "feature": "structure:mk-schema-viewer-item-object>p",
+    "sourceCount": 13,
+    "selected": [
+      "en/docs/2.for-users/3.features/webhook.md"
+    ]
+  },
+  {
+    "feature": "structure:mk-schema-viewer>h2",
+    "sourceCount": 76,
+    "selected": [
+      "cn/docs/4.for-developers/api/streaming/channel/main.md"
+    ]
+  },
+  {
+    "feature": "structure:mk-schema-viewer>h3",
+    "sourceCount": 13,
+    "selected": [
+      "cn/docs/4.for-developers/api/streaming/channel/main.md"
+    ]
+  },
+  {
+    "feature": "structure:mk-schema-viewer>mk-schema-viewer",
+    "sourceCount": 26,
+    "selected": [
+      "cn/docs/4.for-developers/api/streaming/channel/main.md"
+    ]
+  },
+  {
+    "feature": "structure:mk-schema-viewer>p",
+    "sourceCount": 76,
+    "selected": [
+      "cn/docs/4.for-developers/api/streaming/channel/main.md"
+    ]
+  },
+  {
+    "feature": "structure:ol>li",
+    "sourceCount": 110,
+    "selected": [
+      "cn/docs/3.for-admin/features/announcement.md",
+      "en/docs/3.for-admin/install/resources/troubleshooting.md",
+      "en/docs/5.releases.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "ko/docs/5.releases.md",
+      "tw/docs/3.for-admin/install/guides/bash.md",
+      "tw/docs/3.for-admin/install/resources/nginx.md"
+    ]
+  },
+  {
+    "feature": "structure:p>a",
+    "sourceCount": 824,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "blog/2023-12-19-mac202319.md",
+      "blog/2024-12-31-2024recap.md",
+      "blog/2026-07-31-release.md",
+      "cn/docs/2.for-users/3.features/note.md",
+      "cn/docs/2.for-users/3.features/timeline.md",
+      "cn/docs/2.for-users/4.resources/faq.md",
+      "cn/docs/3.for-admin/install/guides/docker.md",
+      "de/docs/1.about-misskey.md",
+      "de/docs/2.for-users/3.features/mfm.md",
+      "de/docs/2.for-users/3.features/share-form.md",
+      "de/docs/2.for-users/3.features/theme.md",
+      "de/docs/3.for-admin/install/guides/2.service.md",
+      "de/docs/4.for-developers/plugin/create-plugin.md",
+      "en/docs/2.for-users/3.features/webhook.md",
+      "en/docs/3.for-admin/install/resources/troubleshooting.md",
+      "en/docs/4.for-developers/api/token/50.app.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "id/docs/3.for-admin/install/guides/1.index.md",
+      "ko/docs/2.for-users/2.onboarding/2.get-started.md",
+      "ko/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/3.for-admin/features/search.md",
+      "ko/docs/3.for-admin/install/guides/2.service.md",
+      "ko/docs/3.for-admin/install/guides/manual.md",
+      "ko/docs/4.for-developers/plugin/plugin-api-reference.md",
+      "tw/docs/3.for-admin/install/guides/bash.md",
+      "tw/docs/3.for-admin/install/resources/nginx.md",
+      "tw/docs/8.mi-card.md"
+    ]
+  },
+  {
+    "feature": "structure:p>b",
+    "sourceCount": 36,
+    "selected": [
+      "cn/docs/2.for-users/4.resources/faq.md",
+      "es/docs/9.misskey-and-misskey-servers.md"
+    ]
+  },
+  {
+    "feature": "structure:p>binding",
+    "sourceCount": 1,
+    "selected": [
+      "tw/docs/3.for-admin/install/guides/bash.md"
+    ]
+  },
+  {
+    "feature": "structure:p>br",
+    "sourceCount": 187,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "cn/docs/2.for-users/4.resources/faq.md",
+      "cn/docs/3.for-admin/install/guides/docker.md",
+      "de/docs/1.about-misskey.md",
+      "de/docs/2.for-users/3.features/share-form.md",
+      "en/docs/3.for-admin/install/resources/troubleshooting.md",
+      "en/docs/4.for-developers/api/token/50.app.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "ko/docs/3.for-admin/features/search.md",
+      "ko/docs/4.for-developers/plugin/plugin-api-reference.md",
+      "tw/docs/3.for-admin/install/guides/bash.md"
+    ]
+  },
+  {
+    "feature": "structure:p>code",
+    "sourceCount": 400,
+    "selected": [
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "blog/2023-12-19-mac202319.md",
+      "cn/docs/2.for-users/3.features/embed.md",
+      "cn/docs/2.for-users/4.resources/faq.md",
+      "de/docs/2.for-users/3.features/share-form.md",
+      "de/docs/2.for-users/3.features/theme.md",
+      "en/docs/2.for-users/3.features/webhook.md",
+      "en/docs/3.for-admin/install/resources/troubleshooting.md",
+      "en/docs/4.for-developers/api/token/50.app.md",
+      "en/docs/5.releases.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "es/docs/3.for-admin/features/managing-emojis.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "ko/docs/3.for-admin/features/search.md",
+      "ko/docs/3.for-admin/install/guides/manual.md",
+      "ko/docs/4.for-developers/plugin/plugin-api-reference.md",
+      "ko/docs/5.releases.md",
+      "tw/docs/3.for-admin/install/guides/bash.md"
+    ]
+  },
+  {
+    "feature": "structure:p>comando",
+    "sourceCount": 1,
+    "selected": [
+      "es/docs/3.for-admin/features/cli.md"
+    ]
+  },
+  {
+    "feature": "structure:p>del",
+    "sourceCount": 1,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md"
+    ]
+  },
+  {
+    "feature": "structure:p>em",
+    "sourceCount": 31,
+    "selected": [
+      "blog/2026-07-31-release.md",
+      "en/docs/3.for-admin/install/resources/troubleshooting.md",
+      "id/docs/3.for-admin/install/guides/1.index.md"
+    ]
+  },
+  {
+    "feature": "structure:p>img",
+    "sourceCount": 87,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "blog/2023-12-19-mac202319.md",
+      "blog/2024-12-31-2024recap.md",
+      "blog/2026-07-31-release.md",
+      "cn/docs/2.for-users/3.features/embed.md",
+      "de/docs/1.about-misskey.md",
+      "de/docs/2.for-users/4.resources/self-xss.md",
+      "es/docs/9.misskey-and-misskey-servers.md"
+    ]
+  },
+  {
+    "feature": "structure:p>kbd",
+    "sourceCount": 12,
+    "selected": [
+      "cn/docs/2.for-users/3.features/note.md"
+    ]
+  },
+  {
+    "feature": "structure:p>ruby",
+    "sourceCount": 1,
+    "selected": [
+      "blog/2023-12-03-inside-misskey-hub-next.md"
+    ]
+  },
+  {
+    "feature": "structure:p>small",
+    "sourceCount": 19,
+    "selected": [
+      "en/docs/3.for-admin/install/resources/troubleshooting.md"
+    ]
+  },
+  {
+    "feature": "structure:p>span",
+    "sourceCount": 25,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md"
+    ]
+  },
+  {
+    "feature": "structure:p>strong",
+    "sourceCount": 387,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "cn/docs/2.for-users/4.resources/faq.md",
+      "de/docs/2.for-users/3.features/share-form.md",
+      "de/docs/2.for-users/4.resources/self-xss.md",
+      "en/docs/3.for-admin/install/resources/troubleshooting.md",
+      "en/docs/5.releases.md",
+      "es/contact-faq/6.mention-spam.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "ko/docs/4.for-developers/plugin/plugin-api-reference.md",
+      "ko/docs/5.releases.md",
+      "tw/docs/3.for-admin/install/guides/bash.md",
+      "tw/docs/8.mi-card.md"
+    ]
+  },
+  {
+    "feature": "structure:p>u",
+    "sourceCount": 25,
+    "selected": [
+      "de/docs/2.for-users/4.resources/self-xss.md",
+      "ko/docs/3.for-admin/install/guides/2.service.md"
+    ]
+  },
+  {
+    "feature": "structure:p>video",
+    "sourceCount": 14,
+    "selected": [
+      "tw/docs/8.mi-card.md"
+    ]
+  },
+  {
+    "feature": "structure:pre>code",
+    "sourceCount": 278,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "blog/2023-12-19-mac202319.md",
+      "cn/docs/2.for-users/3.features/embed.md",
+      "cn/docs/3.for-admin/install/guides/docker.md",
+      "de/docs/2.for-users/3.features/mfm.md",
+      "de/docs/2.for-users/3.features/theme.md",
+      "de/docs/4.for-developers/plugin/create-plugin.md",
+      "en/docs/3.for-admin/install/resources/troubleshooting.md",
+      "en/docs/4.for-developers/api/token/50.app.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "es/docs/3.for-admin/features/managing-emojis.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "ko/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/3.for-admin/features/search.md",
+      "ko/docs/3.for-admin/install/guides/manual.md",
+      "ko/docs/4.for-developers/plugin/plugin-api-reference.md",
+      "tw/docs/3.for-admin/install/guides/bash.md",
+      "tw/docs/3.for-admin/install/resources/nginx.md"
+    ]
+  },
+  {
+    "feature": "structure:ruby>rt",
+    "sourceCount": 1,
+    "selected": [
+      "blog/2023-12-03-inside-misskey-hub-next.md"
+    ]
+  },
+  {
+    "feature": "structure:section>h2",
+    "sourceCount": 13,
+    "selected": [
+      "tw/docs/3.for-admin/install/resources/nginx.md"
+    ]
+  },
+  {
+    "feature": "structure:section>ol",
+    "sourceCount": 13,
+    "selected": [
+      "tw/docs/3.for-admin/install/resources/nginx.md"
+    ]
+  },
+  {
+    "feature": "structure:span>span",
+    "sourceCount": 238,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "blog/2023-12-19-mac202319.md",
+      "cn/docs/2.for-users/3.features/embed.md",
+      "cn/docs/3.for-admin/install/guides/docker.md",
+      "de/docs/2.for-users/3.features/theme.md",
+      "de/docs/4.for-developers/plugin/create-plugin.md",
+      "en/docs/3.for-admin/install/resources/troubleshooting.md",
+      "en/docs/4.for-developers/api/token/50.app.md",
+      "es/docs/3.for-admin/features/managing-emojis.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "ko/docs/3.for-admin/features/search.md",
+      "ko/docs/3.for-admin/install/guides/manual.md",
+      "ko/docs/4.for-developers/plugin/plugin-api-reference.md",
+      "tw/docs/3.for-admin/install/guides/bash.md",
+      "tw/docs/3.for-admin/install/resources/nginx.md"
+    ]
+  },
+  {
+    "feature": "structure:strong>a",
+    "sourceCount": 27,
+    "selected": [
+      "en/docs/3.for-admin/install/resources/troubleshooting.md",
+      "ko/docs/3.for-admin/install/guides/manual.md"
+    ]
+  },
+  {
+    "feature": "structure:strong>code",
+    "sourceCount": 22,
+    "selected": [
+      "en/docs/3.for-admin/install/resources/troubleshooting.md"
+    ]
+  },
+  {
+    "feature": "structure:strong>span",
+    "sourceCount": 1,
+    "selected": [
+      "en/docs/5.releases.md"
+    ]
+  },
+  {
+    "feature": "structure:strong>strong",
+    "sourceCount": 2,
+    "selected": [
+      "en/docs/3.for-admin/install/resources/troubleshooting.md"
+    ]
+  },
+  {
+    "feature": "structure:strong>u",
+    "sourceCount": 12,
+    "selected": [
+      "es/contact-faq/6.mention-spam.md"
+    ]
+  },
+  {
+    "feature": "structure:sup>a",
+    "sourceCount": 13,
+    "selected": [
+      "tw/docs/3.for-admin/install/resources/nginx.md"
+    ]
+  },
+  {
+    "feature": "structure:table>tbody",
+    "sourceCount": 91,
+    "selected": [
+      "cn/docs/2.for-users/3.features/embed.md",
+      "cn/docs/2.for-users/3.features/note.md",
+      "cn/docs/2.for-users/3.features/timeline.md",
+      "de/docs/2.for-users/3.features/share-form.md"
+    ]
+  },
+  {
+    "feature": "structure:table>thead",
+    "sourceCount": 52,
+    "selected": [
+      "cn/docs/2.for-users/3.features/timeline.md",
+      "de/docs/2.for-users/3.features/share-form.md"
+    ]
+  },
+  {
+    "feature": "structure:tbody>tr",
+    "sourceCount": 91,
+    "selected": [
+      "cn/docs/2.for-users/3.features/embed.md",
+      "cn/docs/2.for-users/3.features/note.md",
+      "cn/docs/2.for-users/3.features/timeline.md",
+      "de/docs/2.for-users/3.features/share-form.md"
+    ]
+  },
+  {
+    "feature": "structure:td>a",
+    "sourceCount": 26,
+    "selected": [
+      "de/docs/2.for-users/3.features/share-form.md"
+    ]
+  },
+  {
+    "feature": "structure:td>b",
+    "sourceCount": 13,
+    "selected": [
+      "cn/docs/2.for-users/3.features/embed.md"
+    ]
+  },
+  {
+    "feature": "structure:td>br",
+    "sourceCount": 26,
+    "selected": [
+      "cn/docs/2.for-users/3.features/embed.md"
+    ]
+  },
+  {
+    "feature": "structure:td>code",
+    "sourceCount": 52,
+    "selected": [
+      "cn/docs/2.for-users/3.features/embed.md",
+      "de/docs/2.for-users/3.features/share-form.md"
+    ]
+  },
+  {
+    "feature": "structure:td>span",
+    "sourceCount": 4,
+    "selected": [
+      "de/docs/2.for-users/3.features/share-form.md"
+    ]
+  },
+  {
+    "feature": "structure:td>ul",
+    "sourceCount": 13,
+    "selected": [
+      "cn/docs/2.for-users/3.features/embed.md"
+    ]
+  },
+  {
+    "feature": "structure:thead>tr",
+    "sourceCount": 52,
+    "selected": [
+      "cn/docs/2.for-users/3.features/timeline.md",
+      "de/docs/2.for-users/3.features/share-form.md"
+    ]
+  },
+  {
+    "feature": "structure:tip>api-permissions",
+    "sourceCount": 1,
+    "selected": [
+      "ko/docs/4.for-developers/api/permission.md"
+    ]
+  },
+  {
+    "feature": "structure:tip>g-details",
+    "sourceCount": 13,
+    "selected": [
+      "ko/docs/2.for-users/2.onboarding/2.get-started.md"
+    ]
+  },
+  {
+    "feature": "structure:tip>h4",
+    "sourceCount": 13,
+    "selected": [
+      "ko/docs/3.for-admin/install/guides/manual.md"
+    ]
+  },
+  {
+    "feature": "structure:tip>p",
+    "sourceCount": 527,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "blog/2023-12-19-mac202319.md",
+      "blog/2024-12-31-2024recap.md",
+      "cn/docs/2.for-users/3.features/embed.md",
+      "cn/docs/2.for-users/3.features/note.md",
+      "de/docs/1.about-misskey.md",
+      "de/docs/2.for-users/3.features/mfm.md",
+      "de/docs/2.for-users/3.features/share-form.md",
+      "de/docs/4.for-developers/plugin/create-plugin.md",
+      "en/docs/2.for-users/3.features/webhook.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "es/docs/9.misskey-and-misskey-servers.md",
+      "ko/docs/2.for-users/2.onboarding/2.get-started.md",
+      "ko/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/3.for-admin/features/search.md",
+      "ko/docs/3.for-admin/install/guides/manual.md",
+      "ko/docs/4.for-developers/plugin/plugin-api-reference.md",
+      "tw/docs/8.mi-card.md"
+    ]
+  },
+  {
+    "feature": "structure:tip>pre",
+    "sourceCount": 39,
+    "selected": [
+      "de/docs/2.for-users/3.features/mfm.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/2.for-users/3.features/mfm.md"
+    ]
+  },
+  {
+    "feature": "structure:tip>ul",
+    "sourceCount": 104,
+    "selected": [
+      "cn/docs/3.for-admin/install/guides/docker.md",
+      "ko/docs/3.for-admin/install/guides/manual.md"
+    ]
+  },
+  {
+    "feature": "structure:tr>td",
+    "sourceCount": 91,
+    "selected": [
+      "cn/docs/2.for-users/3.features/embed.md",
+      "cn/docs/2.for-users/3.features/note.md",
+      "cn/docs/2.for-users/3.features/timeline.md",
+      "de/docs/2.for-users/3.features/share-form.md"
+    ]
+  },
+  {
+    "feature": "structure:tr>th",
+    "sourceCount": 91,
+    "selected": [
+      "cn/docs/2.for-users/3.features/embed.md",
+      "cn/docs/2.for-users/3.features/note.md",
+      "cn/docs/2.for-users/3.features/timeline.md",
+      "de/docs/2.for-users/3.features/share-form.md"
+    ]
+  },
+  {
+    "feature": "structure:u>h2",
+    "sourceCount": 1,
+    "selected": [
+      "ko/docs/3.for-admin/install/guides/2.service.md"
+    ]
+  },
+  {
+    "feature": "structure:u>h3",
+    "sourceCount": 1,
+    "selected": [
+      "ko/docs/3.for-admin/install/guides/2.service.md"
+    ]
+  },
+  {
+    "feature": "structure:u>p",
+    "sourceCount": 1,
+    "selected": [
+      "ko/docs/3.for-admin/install/guides/2.service.md"
+    ]
+  },
+  {
+    "feature": "structure:u>strong",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/2.for-users/4.resources/self-xss.md"
+    ]
+  },
+  {
+    "feature": "structure:u>ul",
+    "sourceCount": 1,
+    "selected": [
+      "ko/docs/3.for-admin/install/guides/2.service.md"
+    ]
+  },
+  {
+    "feature": "structure:ul>li",
+    "sourceCount": 597,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "blog/2023-12-19-mac202319.md",
+      "blog/2026-07-31-release.md",
+      "cn/docs/2.for-users/3.features/embed.md",
+      "cn/docs/3.for-admin/features/announcement.md",
+      "cn/docs/3.for-admin/install/guides/docker.md",
+      "de/docs/1.about-misskey.md",
+      "de/docs/2.for-users/3.features/mfm.md",
+      "de/docs/2.for-users/3.features/theme.md",
+      "de/docs/2.for-users/4.resources/self-xss.md",
+      "de/docs/3.for-admin/install/guides/2.service.md",
+      "en/docs/3.for-admin/install/resources/troubleshooting.md",
+      "en/docs/5.releases.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "es/docs/3.for-admin/features/cli.md",
+      "es/docs/3.for-admin/features/managing-emojis.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "ko/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/3.for-admin/features/search.md",
+      "ko/docs/3.for-admin/install/guides/2.service.md",
+      "ko/docs/3.for-admin/install/guides/manual.md",
+      "ko/docs/5.releases.md",
+      "tw/docs/3.for-admin/install/guides/bash.md",
+      "tw/docs/3.for-admin/install/resources/nginx.md",
+      "tw/docs/8.mi-card.md"
+    ]
+  },
+  {
+    "feature": "structure:warning>p",
+    "sourceCount": 372,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "blog/2024-12-31-2024recap.md",
+      "cn/docs/2.for-users/3.features/embed.md",
+      "cn/docs/2.for-users/3.features/note.md",
+      "cn/docs/3.for-admin/features/announcement.md",
+      "cn/docs/3.for-admin/install/guides/docker.md",
+      "de/docs/2.for-users/3.features/share-form.md",
+      "de/docs/3.for-admin/install/guides/2.service.md",
+      "en/docs/2.for-users/3.features/webhook.md",
+      "es/docs/3.for-admin/features/managing-emojis.md",
+      "es/docs/9.misskey-and-misskey-servers.md",
+      "id/docs/3.for-admin/install/guides/1.index.md",
+      "ko/docs/3.for-admin/features/search.md",
+      "ko/docs/3.for-admin/install/guides/2.service.md",
+      "ko/docs/3.for-admin/install/guides/manual.md",
+      "ko/docs/4.for-developers/plugin/plugin-api-reference.md",
+      "tw/docs/8.mi-card.md"
+    ]
+  },
+  {
+    "feature": "structure:warning>ul",
+    "sourceCount": 26,
+    "selected": [
+      "cn/docs/3.for-admin/features/announcement.md"
+    ]
+  },
+  {
+    "feature": "table-align:default",
+    "sourceCount": 39,
+    "selected": [
+      "de/docs/2.for-users/3.features/share-form.md"
+    ]
+  },
+  {
+    "feature": "text-script:han",
+    "sourceCount": 1044,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "blog/2023-12-19-mac202319.md",
+      "blog/2024-12-31-2024recap.md",
+      "blog/2026-07-31-release.md",
+      "cn/docs/2.for-users/3.features/embed.md",
+      "cn/docs/2.for-users/3.features/note.md",
+      "cn/docs/2.for-users/3.features/timeline.md",
+      "cn/docs/2.for-users/4.resources/faq.md",
+      "cn/docs/3.for-admin/features/announcement.md",
+      "cn/docs/3.for-admin/install/guides/docker.md",
+      "cn/docs/4.for-developers/api/streaming/channel/main.md",
+      "de/docs/2.for-users/3.features/mfm.md",
+      "en/docs/5.releases.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "es/docs/9.misskey-and-misskey-servers.md",
+      "id/docs/3.for-admin/install/guides/1.index.md",
+      "ko/docs/5.releases.md",
+      "tw/docs/3.for-admin/install/guides/bash.md",
+      "tw/docs/3.for-admin/install/resources/nginx.md",
+      "tw/docs/8.mi-card.md"
+    ]
+  },
+  {
+    "feature": "text-script:hangul",
+    "sourceCount": 102,
+    "selected": [
+      "ko/docs/2.for-users/2.onboarding/2.get-started.md",
+      "ko/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/3.for-admin/features/search.md",
+      "ko/docs/3.for-admin/install/guides/2.service.md",
+      "ko/docs/3.for-admin/install/guides/manual.md",
+      "ko/docs/4.for-developers/api/permission.md",
+      "ko/docs/4.for-developers/plugin/plugin-api-reference.md",
+      "ko/docs/5.releases.md"
+    ]
+  },
+  {
+    "feature": "text-script:kana",
+    "sourceCount": 852,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "blog/2023-12-19-mac202319.md",
+      "blog/2024-12-31-2024recap.md",
+      "blog/2026-07-31-release.md",
+      "cn/docs/2.for-users/3.features/note.md",
+      "de/docs/1.about-misskey.md",
+      "de/docs/2.for-users/3.features/mfm.md",
+      "en/docs/5.releases.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "es/docs/9.misskey-and-misskey-servers.md",
+      "id/docs/3.for-admin/install/guides/1.index.md",
+      "ko/docs/5.releases.md",
+      "tw/docs/8.mi-card.md"
+    ]
+  },
+  {
+    "feature": "text-script:latin",
+    "sourceCount": 1324,
+    "selected": [
+      "blog/2021-12-01-inside-misskey-hub.md",
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "blog/2023-12-19-mac202319.md",
+      "blog/2024-12-31-2024recap.md",
+      "blog/2026-07-31-release.md",
+      "cn/docs/2.for-users/3.features/embed.md",
+      "cn/docs/2.for-users/3.features/note.md",
+      "cn/docs/2.for-users/3.features/timeline.md",
+      "cn/docs/2.for-users/4.resources/faq.md",
+      "cn/docs/3.for-admin/features/announcement.md",
+      "cn/docs/3.for-admin/install/guides/docker.md",
+      "de/docs/1.about-misskey.md",
+      "de/docs/2.for-users/3.features/mfm.md",
+      "de/docs/2.for-users/3.features/share-form.md",
+      "de/docs/2.for-users/3.features/theme.md",
+      "de/docs/2.for-users/4.resources/self-xss.md",
+      "de/docs/3.for-admin/install/guides/2.service.md",
+      "de/docs/4.for-developers/plugin/create-plugin.md",
+      "en/docs/2.for-users/3.features/webhook.md",
+      "en/docs/3.for-admin/install/resources/troubleshooting.md",
+      "en/docs/4.for-developers/api/token/50.app.md",
+      "en/docs/5.releases.md",
+      "es/contact-faq/6.mention-spam.md",
+      "es/docs/2.for-users/3.features/mfm.md",
+      "es/docs/3.for-admin/features/cli.md",
+      "es/docs/3.for-admin/features/managing-emojis.md",
+      "es/docs/3.for-admin/install/guides/ubuntu-manual.md",
+      "es/docs/9.misskey-and-misskey-servers.md",
+      "id/docs/3.for-admin/install/guides/1.index.md",
+      "ko/docs/2.for-users/2.onboarding/2.get-started.md",
+      "ko/docs/2.for-users/3.features/mfm.md",
+      "ko/docs/3.for-admin/features/search.md",
+      "ko/docs/3.for-admin/install/guides/2.service.md",
+      "ko/docs/3.for-admin/install/guides/manual.md",
+      "ko/docs/4.for-developers/plugin/plugin-api-reference.md",
+      "ko/docs/5.releases.md",
+      "th/docs/3.for-admin/features/1.index.md",
+      "tw/docs/3.for-admin/install/guides/bash.md",
+      "tw/docs/3.for-admin/install/resources/nginx.md",
+      "tw/docs/8.mi-card.md"
+    ]
+  },
+  {
+    "feature": "text-script:thai",
+    "sourceCount": 53,
+    "selected": [
+      "th/docs/3.for-admin/features/1.index.md"
+    ]
+  },
+  {
+    "feature": "variant:fukidashi@chara=doya_ai",
+    "sourceCount": 14,
+    "selected": [
+      "blog/2023-12-03-inside-misskey-hub-next.md",
+      "de/docs/1.about-misskey.md"
+    ]
+  },
+  {
+    "feature": "variant:fukidashi@chara=syuilo",
+    "sourceCount": 14,
+    "selected": [
+      "blog/2023-12-19-mac202319.md",
+      "de/docs/1.about-misskey.md"
+    ]
+  },
+  {
+    "feature": "variant:fukidashi@direction=right",
+    "sourceCount": 13,
+    "selected": [
+      "de/docs/1.about-misskey.md"
+    ]
+  },
+  {
+    "feature": "variant:th@colSpan=4",
+    "sourceCount": 13,
+    "selected": [
+      "cn/docs/2.for-users/3.features/timeline.md"
+    ]
+  },
+  {
+    "feature": "variant:th@rowSpan=2",
+    "sourceCount": 13,
+    "selected": [
+      "cn/docs/2.for-users/3.features/timeline.md"
+    ]
+  },
+  {
+    "feature": "variant:th@rowSpan=3",
+    "sourceCount": 13,
+    "selected": [
+      "cn/docs/2.for-users/3.features/timeline.md"
+    ]
+  },
+  {
+    "feature": "variant:th@scope=col",
+    "sourceCount": 13,
+    "selected": [
+      "cn/docs/2.for-users/3.features/timeline.md"
+    ]
+  },
+  {
+    "feature": "variant:th@scope=row",
+    "sourceCount": 13,
+    "selected": [
+      "cn/docs/2.for-users/3.features/timeline.md"
+    ]
+  },
+  {
+    "feature": "variant:video@autoPlay=true",
+    "sourceCount": 14,
+    "selected": [
+      "tw/docs/8.mi-card.md"
+    ]
+  },
+  {
+    "feature": "variant:video@loop=true",
+    "sourceCount": 14,
+    "selected": [
+      "tw/docs/8.mi-card.md"
+    ]
+  },
+  {
+    "feature": "variant:video@muted=true",
+    "sourceCount": 14,
+    "selected": [
+      "tw/docs/8.mi-card.md"
+    ]
+  }
+]
